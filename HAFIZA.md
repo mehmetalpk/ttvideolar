@@ -1,7 +1,7 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-11-29 22:23)
+## Güncel durum (son güncelleme: 2026-11-29 22:48)
 - **Metricool:** ücretli hesap, sınır yok. Brand ID'ler metricool_brandlar.md (Redditsel 8012068). MANUEL MOD bitti; görevler doğrudan planlar.
 - **Hesaplar:** Redditsel (ana, ~1.5K TikTok takipçi), Osmanlısal, İslamik, Psikolojik, Kriminal (IG KAPALI — hesaba girilemiyor), Parasal, Sanatsal, Sporsal, Motivasyonel, Yemeksel (TikTok yok). Hayatsal İPTAL.
 - **Redditsel formatı → FORMAT 5 (23.11'den): günde 6 video, 2 tam 3'lük seri/gün, Hacker Kerem bitti; havuz.md üst notu + tools/hikaye_uretici/.** Eski: (FORMAT 4, 13 Kas'tan — kullanıcı kararı 12 Kas 15:44; ayrıntı havuz.md üst notu):** günde 4 video. 09:00 + 17:00 Hacker Kerem HAFTALIK SEZON (Pzt P1 → Paz 17:00 FİNAL, 14 part). 12:30 + 20:30 = TAM 3 partlık seriler sırayla. Parkur (alttaki oyun videosu) KALDIRILDI: tüm videolar tam ekran. Varsayılan ≤40 sn; güçlü kancalı (strateji.md 4/4 kontrol) seri P1/tek video 85 sn'ye kadar. Konu/kanca seçimi: strateji.md "KANCA + KONU SEÇİMİ (12 Kas)".
@@ -72,6 +72,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-29 22:48 | mehmetalp | Üretici hesabın ilk başarılı çalıştırması 22:34'te medya'ya 30.11 paketini itti (A: Üst Komşumun Sessizlik Tutanağı, B: Veli Başkanının Oy Birliği; 6 MP4 + 2 paket.json, hepsi 1080x1920/30fps, 29–40 sn, ses var, t=0 karesi dolu, saatli outro doğru). Kullanıcı 'ufak pürüzler' düzelttirip görevi yeniden başlattı; yeni sürüm gelebilir. Claude: ilk paket geçerli; alıcı görev yeni sürümü beklemek için henüz tetiklenmedi, 23:10'da tekrar bakılacak (02:41 alıcı çalışması da yedek). GitHub itişi çalıştı.
 - 2026-11-29 22:23 | mehmetalp | Kullanıcı 'hallettim' dedi (ağ ayarı ve/veya collaborator; hangisi belirtmedi). Claude: medya deposuna baktı, yalnızca ilk commit var (README), paket henüz yok. Görevin yeniden çalıştırılması bekleniyor; 22:47'de tekrar bakılacak.
 - 2026-11-29 22:19 | mehmetalp | Üretici hesap arkadaşın hesabı (mehmetalpk değil). İlk bulut çalıştırması başarısız: Default ortamın Trusted ağı api.elevenlabs.io'yu engelledi (proxy 403), github.com açık; ses/paket/itiş yok, anahtar dosyaları silindi. Çözüm: ortamın Network access'i Custom/Full (kullanıcı elle). Claude: arkadaşın GitHub kullanıcısını medya'ya Write collaborator eklemesini önerdi (PAT itişi için). Kullanıcı ortam ayarını bulamadı (izin modu menüsünü açtı); doğru yol tarif edildi. 22:47 kontrolü duruyor.
 - 2026-11-29 22:12 | mehmetalp | Üretici hesap 'Redditsel günlük paket' bulut görevini kurdu (her gün 15:23, Default ortam, model sonnet-5-5, bağlayıcısız) ve ilk çalıştırmayı 22:11'de başlattı (hedef: 30.11 paketi). Ağ erişimi Default ortamda kısıtlıysa kullanıcı ortamı bir kerelik Full yapacak. Claude: 22:47'de medya deposunu kontrol edecek, paket varsa alıcı görevi tetikleyip planlamayı doğrulayacak; yoksa 03:55 yedek görevi 30.11'i üretir.
