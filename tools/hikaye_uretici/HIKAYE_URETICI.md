@@ -1,4 +1,4 @@
-# HİKÂYE ÜRETİCİ — Redditsel 3 partlık seriler (22 Kas 2026)
+# HİKÂYE ÜRETİCİ — Redditsel 3 partlık seriler (22 Kas 2026; son veri ayarı 29 Kas)
 Amaç: Reddit havuzuna bağımlı kalmadan her gece 2 yeni, tutma ihtimali yüksek 3 partlık seri yazmak.
 "Eğitim" = bu dosyadaki kalıp + örnekler. Haftalık analiz görevi en iyi/en kötü serileri "Örnek defteri"ne ekleyerek dosyayı büyütür.
 
@@ -13,6 +13,10 @@ Amaç: Reddit havuzuna bağımlı kalmadan her gece 2 yeni, tutma ihtimali yüks
 | Kek Topları (İrem) | 63K+ | 44K | Aile içi kayırma → sessiz kanıt → sofrada ifşa |
 | Amcanın Hediyeleri | 24K | 14K | ZAYIF: hakaret küçük, bedel yok, ifşa anı yok |
 | Hacker Kerem (uzun sezon) | P6+ 2–9K | — | Uzun sezon çöker; 3 partta bitir |
+| ⟳ Dedemin Mirası (özgün, İrem, 25.11) | 487K | 306K | Aile büyüğü + miras/para + kayıp mirasçı yeni olayı |
+| ⟳ Müdürün Çay Cezası (özgün, 28.11 ⏳) | 233K+ | 126K | Otorite cezalı kural koyar → kendisi geç kalır (P2 %65) |
+| ⟳ Terlik Cezası / Kombi Yasağı / Karne Harçlığı (özgün) | 198K / 183K / 181K⏳ | 103–124K | Somut nesne + ceza/para + otorite kancası |
+| ⟳ Hocanın Tavuk Zil Sesi / Kına Jürisi⏳ / Nişanlı (özgün) | 37K / 35K / 57K | 21–37K | ZAYIF: zararı belirsiz kural, düğün teması, karışık kanca |
 
 ÇEKİRDEK FORMÜL: **Kibirli/haksız biri + saçma kural ya da haksızlık + anlatıcının SAKİN ve kurala uygun karşılığı + herkesin önünde ifşa/ters tepme + küçük tatlı son.**
 İzleyici "haklı çıkma" anını bekler; o an P2 sonu ya da P3 başında patlamalı.
@@ -49,6 +53,9 @@ YASAK (Müge Anlı'nın karanlık tarafı): cinayet, kaybolma/kaçırma, şiddet
 10. ⟳ (22.11 veri ayarı) BONUS +1: Kötü karakter bir OTORİTE (hoca, müdür, yönetici, kaynana, aile büyüğü) ve P3'te KENDİ koyduğu kurala takılıyor (Hoca 621K, Tuvalet 183K). P1 kancası kuralı ve kuralı koyanı aynı cümlede söylüyorsa ("Hocamız geç kalanı derse almıyordu") ayrıca güçlü sayılır.
 11. ⟳ (22.11) CEZA −2: Anlatıcının karşı hamlesi masum üçüncü kişiye (çocuk, yaşlı, aile, komşular) yük oluyor ya da anlatıcının haklılığı tartışmalı (Amca 24K: yeğenlere gürültülü hediye). Anlatıcı her an açıkça haklı ve sempatik olmalı.
 12. ⟳ (22.11) P2 kancası rol tersine dönmesini ya da "tek istisna"yı müjdeliyor mu? ("Bir gün hocamız geç kaldı" P1'in %53'ü; "Bütün sokağı temizledim, bir ev hariç" %78'i; Amca P2 "Yeğenlerime davul ve trompet aldım" %34'ü) → 6. maddenin 1 puanı ancak böyleyse tam verilir.
+13. ⟳ (29.11 veri ayarı) BONUS +1: P1 kancasında SOMUT NESNE + CEZA/PARA birlikte (terlik→ceza, kombi→şifre, harçlık→karne, çay→ceza, miras→tarla). Bu hafta ≥100K P1'lerin 5/5'i bu kalıpta.
+14. ⟳ (29.11) CEZA −1: P1 kancası tırnaklı soyut söz ("'her şey yazılı olacak' dedi" 32K), çift olumsuz/karışık cümle ("olmayan nişanlımdan ayrıldığımı yaydı" 37K) ya da izleyiciye zararı hemen görünmeyen kural ("telefonu veliye teslim ediyordu" 21K). Ayrıca P2 kancası anlatıcının kendi eylemiyle açılıyorsa (Nişanlı P2 "Yengemden… istedim" %28) 6. madde puanı verilmez.
+15. ⟳ (29.11) Tema dengesi: düğün/kına haftada en fazla 1 seri (Düğün 60K, Kına 35K⏳ — eğilim); para/miras/aile büyüğü ve ev/iş otoritesi öncelikli. Ses (İrem/Emrullah) bu hafta fark yaratmadı; puanlanmaz.
 Not: Süre puanlanmaz — Hoca P1 48 sn 360K, Kar P1 21 sn 32K, Kek P1 30 sn 44K: belirleyici kanca. Toplam 10 üstünden; bonus/cezadan sonra eşik yine 8.
 Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri aynı mekânda olmasın (ör. ikisi de komşu değil).
 
@@ -71,7 +78,11 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - Kek Topları: görümcenin kek topları övülür → aynısını yapıp onun tabağının yanına koy → "Yediğiniz benimkilerdi".
 - ⟳ HAFTA 16–21.11 EN İYİ 1 — Kapıyı Kilitleyen Hoca (İrem, Reddit uyarlaması): 621K toplam (P1 360K 48 sn, P2 190K, P3 71K), takipçi 17.11'de tek günde +580. NEDEN: (a) kural tek cümle ve sayılı ("9:05'ten sonra kapı kilit"), (b) herkes okulda yaşamış, (c) P2 kancası tersine dönüşü müjdeliyor ("Bir gün hocamız geç kaldı"), (d) ifşayı toplu ve kurala uygun sınıf hamlesi tetikliyor, (e) kötü karakter otorite → ceza ona kendi kuralıyla geliyor. Final beğeni %2,1.
 - ⟳ HAFTA 16–21.11 EN İYİ 2 — Kar Küremeyi İstemeyen Komşu (Emrullah, Reddit uyarlaması): 65K (P1 31,6K 21 sn, P2 24,7K = P1'in %78'i, P3 8,5K). NEDEN: "harfiyen uydum" + görsel istisna ("Bütün sokağı temizledim, bir ev hariç") tek karede anlaşılıyor; kısa P1 de yetiyor. ZAYIF YANI: P3'te "doğa intikam alır" = ifşa anlatıcının hamlesi değil → P3 sert düştü (%34). Yeni seriler P3'te insan karşısında ifşa kursun.
+- ⟳ HAFTA 23–28.11 EN İYİ 1 — Dedemin Mirası (özgün, İrem, A hattı): 487K (P1 306K 30 sn, P2 113K, P3 69K), o gün +1.206 takipçi (haftanın en iyi günü). NEDEN: (a) miras/tarla/aile toplantısı Türkiye'de herkesin bildiği gerilim, (b) kancada aile büyüğü + somut eylem ("Dedem mirasını paylaştırmak için herkesi topladı"), (c) P2 kancası YENİ olay ("Mirasın ortasında kayıp bir mirasçı çıktı"), (d) final aile sofrasında ifşa + karma, (e) beğeni %1,9–2,2 → izleyici sonuna kadar kalıyor.
+- ⟳ HAFTA 23–28.11 EN İYİ 2 — Müdürün Çay Cezası (özgün, Emrullah, saatli A hattı; veri ⏳ 1 günlük): 233K (P1 126K, P2 82K = P1'in %65'i, P3 24K). NEDEN: kancada otorite + kural + ceza nesnesi aynı cümlede ("Müdürümüz geç kalana çay cezası koydu"), P2 kancası rol tersine dönmesi ("Müdürümüz kendi toplantısına geç kaldı"), 1 saatlik bekleme P2'yi taşıdı, final rakamlı karma ("47 çay"). ZAYIF YANI: P3 4 saat sonra → %19.
 ### Zayıf (kaçın)
+- ⟳ HAFTA 23–28.11 EN KÖTÜ 1 — Hocanın Tavuk Zil Sesi (özgün, Emrullah, A hattı): 37K (P1 21K, P2 9K, P3 7K). NEDEN: P1 kanca kuralı söylüyor ama izleyiciye zarar/haksızlık hemen görünmüyor ("Hocamız derste çalan telefonu veliye teslim ediyordu" — kural makul bile sayılabilir), anlatıcı öğrenci → otoriteye karşı mağduriyet zayıf, final ("hocanın annesi okula çağrıldı") ilk saniyede tahmin ediliyor, Hoca serisinin gölgesinde tekrar hissi.
+- ⟳ HAFTA 23–28.11 EN KÖTÜ 2 — Yengemin Uydurduğu Nişanlı (özgün, İrem, B hattı): 57K (P1 37K, P2 10,5K = %28, P3 10K). NEDEN: kanca çift olumsuz ve karışık ("Yengem olmayan nişanlımdan ayrıldığımı yaydı" — ilk okumada anlaşılmıyor), somut nesne/para yok, P2 kancası anlatıcının eylemi ("Yengemden sofrada telefon açmasını istedim") → yeni olay yok, en sert P2 düşüşü. (İzlenecek: Yengemin Kına Jürisi 35K⏳, P3 3K — düğün/yenge teması üst üste zayıf.)
 - ⟳ HAFTA 16–21.11 EN KÖTÜ 1 — Amcanın Gürültülü Hediyeleri (Emrullah, Reddit): 24K toplam (P1 14,5K, P2 5,0K, P3 4,6K). NEDEN: hakaret küçük (hediye beğenilmedi), anlatıcının intikamı çocuklara gürültülü oyuncak → sempati bölünüyor, kimse herkesin önünde rezil olmuyor, P2 kancası yeni olay değil sadece eylem. → Puanlamada madde 11 cezası.
 - ⟳ HAFTA 16–21.11 EN KÖTÜ 2 — Hacker Kerem S3 P6–P12 (kendi kurgu, uzun sezon): 7 partta toplam 40K (2,3–8,6K/part) vs aynı sezonun P2–P5'i 272K. NEDEN: kötü karakter/haksızlık yok, ev içi iç olaylar ("kanal kimin kavgası", "kaplumbağa"), izleyici önceki partları bilmeden anlamıyor, ifşa/karma anı yok. → 3 partta bitir; her part bağımsız anlaşılır kancayla açılsın.
 - Annem Gizli Ajan (taslak, kullanıcı reddetti 22.11 'bayat'): final ilk saniyede tahmin ediliyor, ifşa tesadüf (kamyonet geliyor), kötü karakter hafif, ton fazla tatlı/çocuksu.
@@ -102,6 +113,18 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (komşu) Komşu teyze kargolarımı teslim alıp açıyor → anlatıcının "meraklı komşuma" etiketli kutu planı ve apartman grubunda ifşa
 - (okul/veli) Okul aile birliği başkanı veli her kararı "oy birliğiyle" tek başına alıyor → veliler tüzüğü okuyup kendi kuralıyla oylama yapıyor — havuzda 30.11 B (Veli Başkanının Oy Birliği, İrem)
 - (düğün) Yengem kına gecesinde herkesin dansını puanlayıp jüri oldu → sıra kendisine gelince bütün masa puan kartı kaldırıyor — havuzda 28.11 B (Yengemin Kına Jürisi)
+
+### ⟳ 29.11 haftalık eklemesi (10 tohum; çekirdek: somut nesne + ceza/para + otorite kendi kuralına takılır; §5b ve yasaklar geçerli)
+- (miras/akraba) Amcam dedemin ceviz ağacına kilit ve "kilosu 20 lira" tabelası astı → eski aile fotoğrafı ağacın amcadan yaşlı olduğunu gösterir, amcanın kendi kantar defteri ona uygulanır (İrem) — havuzda 01.12 A (Amcamın Ceviz Ağacı)
+- (iş yeri) Muhasebe şefi 30 liralık fişi "mürekkep mavi değil" diye altı kez reddetti → fiş kontrolü rotasyonla anlatıcıya geçer, şefin laminat listesi şefin kendi formlarına uygulanır — havuzda 01.12 B (Muhasebenin Eksik İmzası)
+- (aile/bayram) Anneannem bayram sofrasında "telefonlar sepete" kuralı koydu, çalmayan cezayı bulaşıkla öder → sepetten yükselen dizi müziği anneannemin tabletinden
+- (apartman/site) Yönetici "misafir aracı otoparkta en fazla 1 saat, sonra 200 lira" kuralı koydu → kendi kayınbiraderinin karavanı üç haftadır otoparkta; anlatıcı otopark defterini harfiyen tutar
+- (iş yeri) İK "masalarda kişisel eşya yok, temiz masa denetimi" getirdi → denetim günü tek dolu masa müdürünki (40 parça kupa/biblo), denetim fotoğrafları toplantıda yansıtılır
+- (okul) Müdür "zil çalmadan kimse sınıftan çıkmaz" dedi → zil bozuk, müdürün kendi veli toplantısı öğretmenler harfiyen uyduğu için zil beklerken uzar; çözüm hademenin el zili
+- (akraba/para) Eniştem her aile yemeğinde "hesap benden" deyip kasada cüzdanını unutuyor → anlatıcı rezervasyonu onun "ben ayarlarım" sözüyle onun adına yaptırır, restoranın "rezervasyon sahibi öder" kuralı
+- (komşu) Bahçe katı komşusu apartmanın ortak bahçesini çitle "benim bahçem" yaptı → yönetim planındaki ortak alan maddesi + bahçede bütün apartmanın çay günü, çiti komşu kendisi söker
+- (düğün — haftada en fazla 1) Kuzenim düğün grubunda "herkes bej giyecek" kıyafet kuralı koydu, kendisi beyazla geldi → gelin anlatıcı kuralın aynısını mikrofondan okutur, kuzen gecenin "bej" fotoğraf köşesine yerleştirilir
+- (okul/üniversite) Hoca "kaynakçasız ödev sıfır" dedi → kendi ders notlarında tek kaynak yok; sınıf hocanın kuralıyla ders notlarına kaynakça ekleyip teslim eder, hoca kendi notunu yeniden yazar
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
 KURAL: Bunlar sadece durum/çatışma tipidir. Kaynak hikâyelerin olay sırası, dönüşü, finali, isimleri, şehirleri KULLANILMAZ; üretici kendi karakteri, kendi planı ve kendi komik sonuyla baştan kurar. Kaynaktaki ağır öğeler (kilitleme, aç bırakma, şiddet, sahte görüntü, gizli kamera, aldatma) ASLA alınmaz; sadece hafif, komik çekirdek kalır.
