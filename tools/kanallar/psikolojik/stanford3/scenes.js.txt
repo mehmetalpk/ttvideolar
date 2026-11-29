@@ -1,0 +1,26 @@
+function bookB(cx,cy,w,h,col,txt){x.fillStyle=col;rr(cx-w/2,cy-h/2,w,h,10);x.fill();x.fillStyle='#fff';x.font=`900 50px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,cx,cy);}
+function corridor(t){x.fillStyle=grad(0,H,['#3a3a44','#16161c']);x.fillRect(0,0,W,H);x.fillStyle='#24242c';x.fillRect(0,1000,W,H-1000);x.fillStyle='#4a4a56';x.fillRect(0,560,W,20);}
+function cellBars(x0,x1,y0,y1){x.fillStyle='#8a8f98';for(let px=x0;px<=x1;px+=60)x.fillRect(px,y0,14,y1-y0);x.fillRect(x0,y0,x1-x0+14,16);x.fillRect(x0,y1-16,x1-x0+14,16);}
+function guard(cx,base,s,t){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#6b5a3a';x.beginPath();x.moveTo(-60,0);x.lineTo(-52,-200);x.quadraticCurveTo(0,-236,52,-200);x.lineTo(60,0);x.fill();x.fillStyle='#e0b890';x.beginPath();x.arc(0,-262,44,0,7);x.fill();x.fillStyle='#3a2a1a';x.beginPath();x.arc(0,-276,48,Math.PI,0);x.fill();x.fillStyle='#111';rr(-40,-276,80,26,10);x.fill();x.fillStyle='rgba(180,220,255,0.6)';x.fillRect(-34,-272,26,12);x.fillRect(8,-272,26,12);x.fillStyle='#5a4a2a';x.fillRect(-50,-312,100,22);x.fillRect(-60,-296,120,10);x.strokeStyle='#222';x.lineWidth=14;x.beginPath();x.moveTo(60,-120);x.lineTo(110,-30+Math.sin(t*3)*10);x.stroke();x.restore();}
+function prisoner(cx,base,s,num,sad){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#e8e4da';x.beginPath();x.moveTo(-58,0);x.lineTo(-50,-200);x.quadraticCurveTo(0,-232,50,-200);x.lineTo(58,0);x.fill();x.fillStyle='#111';x.font=`900 40px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(num,0,-130);x.fillStyle='#e0b890';x.beginPath();x.arc(0,-262,44,0,7);x.fill();x.fillStyle='#8a2a2a';x.beginPath();x.arc(0,-272,46,Math.PI*1.05,Math.PI*1.95);x.lineTo(46,-262);x.quadraticCurveTo(0,-300,-46,-262);x.fill();x.fillStyle='#222';x.beginPath();x.arc(-15,-262,5,0,7);x.arc(15,-262,5,0,7);x.fill();x.strokeStyle='#222';x.lineWidth=4;x.beginPath();if(sad)x.arc(0,-232,12,3.4,6.0);else{x.moveTo(-10,-240);x.lineTo(10,-240);}x.stroke();x.restore();}
+function zim(cx,base,s){sil(cx,base,s,'#0a0a0a');}
+function coinFlip(cx,cy,r,t){const k=Math.cos(t*10);x.save();x.translate(cx,cy);x.scale(1,Math.abs(k)+0.05);x.fillStyle='#e6b800';x.beginPath();x.arc(0,0,r,0,7);x.fill();x.fillStyle='#8a6a00';x.font=`900 ${r}px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(k>0?'G':'M',0,4);x.restore();}
+function bagHead(cx,base,s){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#b89a6a';x.beginPath();x.moveTo(-50,-220);x.lineTo(-46,-310);x.lineTo(46,-310);x.lineTo(50,-220);x.fill();x.restore();}
+function chainL(x0,x1,y){x.strokeStyle='#bbb';x.lineWidth=6;for(let px=x0;px<x1;px+=30){x.beginPath();x.ellipse(px,y,16,9,0,0,7);x.stroke();}}
+function tape(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#2a2a2a';rr(-220,-130,440,260,20);x.fill();for(const ox of [-100,100]){x.save();x.translate(ox,-10);x.rotate(t*3);x.fillStyle='#ddd';x.beginPath();x.arc(0,0,60,0,7);x.fill();x.fillStyle='#2a2a2a';for(let i=0;i<6;i++){x.rotate(1.047);x.fillRect(16,-6,30,12);}x.restore();}x.fillStyle='#c9a46a';x.fillRect(-160,70,320,30);x.restore();}
+// 0 kanca tek itiraz
+shot(0,0,t=>{corridor(t);cellBars(80,1000,600,1000);sil(540,1040,2.4,'#2a5cff');sbubble(540,480,640,170,'DURDURUN!',1,84);bigText('TEK İTİRAZ',W/2,280,110,'#ffd23f',1);});
+// 1 6. gün Maslach koridorda
+shot(1,1,t=>{corridor(t);sil(220,1040,2,'#2a5cff');for(let i=0;i<3;i++){prisoner(520+i*170,1000,1.1,'',true);bagHead(520+i*170,1000,1.1);}yearStamp('6. GÜN','',eOut(cl(t*2)),360);if(t>2.6)badge(540,1400,'CHRISTINA MASLACH','#2a5cff',(t-2.6)*3);});
+// 2 torba, zincir, korkunç dedi
+shot(2,2,t=>{corridor(t);for(let i=0;i<4;i++){prisoner(200+i*230,1000,1.2,'',true);bagHead(200+i*230,1000,1.2);}chainL(160,920,880);if(t>2.8)sbubble(540,420,700,170,'BU KORKUNÇ!',eOut(cl((t-2.8)*2)),90);});
+// 3 iki hafta -> 6 gün
+shot(3,3,t=>{bgPsi('#2a1f5c','#0e0a24');const days=14;for(let i=0;i<days;i++){const cx=170+(i%7)*124,cy=600+Math.floor(i/7)*150;x.fillStyle=i<6?'#ffd23f':'#3a3a54';rr(cx-50,cy-55,100,110,14);x.fill();x.fillStyle=i<6?'#111':'#aaa';x.font=`900 50px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(String(i+1),cx,cy);if(i>=6&&t>1.2)stampX(cx,cy,0.35,cl((t-1.2-(i-6)*0.08)*3));}bigText('14 GÜN → 6 GÜN',W/2,330,100,'#fff',back(cl(t*2.5)));});
+// 4 iyi insanlar kötüleşir
+shot(4,4,t=>{bgDoc('#2a2016','#0c0906');const k=eOut(cl(t/2));x.save();x.globalAlpha=1-k;prisoner(540,1000,1.6,'',false);x.restore();x.save();x.globalAlpha=k;guard(540,1000,1.6,t);x.restore();bookB(540,330,620,120,'#e63946','DERS KİTABI');});
+// 5 kayıtlar: yönlendirildi, rol yaptı
+shot(5,5,t=>{x.fillStyle='#14161c';x.fillRect(0,0,W,H);tape(540,700,1.3,t);if(t>1.2)stampT('YÖNLENDİRİLDİ',540,400,cl((t-1.2)*3),'#c1121f',80);if(t>3.6)badge(540,1400,'"ROL YAPTIM"','#6a7480',(t-3.6)*3);});
+// 6 en tartışmalı, ortam mı beklenti mi
+shot(6,6,t=>{bgPsi('#2a1f5c','#0e0a24');qmarks(540,760,t,3);badge(540,360,'EN TARTIŞMALI DENEY','#c1121f',t*3);if(t>3)badge(300,1400,'ORTAM?','#2a9d8f',(t-3)*3);if(t>3.6)badge(780,1400,'BEKLENTİ?','#5b6cff',(t-3.6)*3);});
+// 7 outro
+shot(7,7,t=>outro(t,0,'#2a2a34','#0a0a10'));
