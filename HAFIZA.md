@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 01:10 | mehmetalp | Büyüme sorgulaması Soru 8 cevabı: +2 hesap nişi için TikTok araştırması ARKA PLANDA hemen başlatıldı (A ölçütleri: yüzsüz, ≤40 sn, İngilizce pazar, son 30–60 günde büyüyen küçük hesaplar, düşük telif riski; Story/Tarih/Geography ile çakışmayan); çıktı 5 aday + 2 öneri. Sorgulama araştırmayı beklemeden sürüyor.
 - 2026-11-30 01:06 | mehmetalp | Büyüme sorgulaması Soru 7 cevabı: hesap açma kullanıcı + arkadaş bölüşür (A); Claude Story/Tarih/Geography için kullanıcı adı adayları hazırlar (müsaitlik kontrolü yapılmadı). Sıradaki soru: +2 hesap için Claude in Chrome TikTok niş araştırması (ölçüt).
 - 2026-11-30 01:03 | mehmetalp | Büyüme sorgulaması Soru 6 cevabı: yeni İngilizce hesaplar TikTok + Instagram + YouTube Shorts'ta yayın yapacak (A). Hesapları kimin açacağı ve kullanıcı adları henüz belirsiz; sıradaki soru bu.
 - 2026-11-30 01:00 | mehmetalp | Büyüme sorgulaması Soru 5 cevabı: 1–2 günlük hazırlık, sonra doğrudan üretim; kalite yayın sırasında ayarlanacak (Claude'un 1 haftalık hazırlık önerisi kabul edilmedi; kullanıcı kararı). Tahmini yayına alma ~2 Aralık. Sıradaki soru: hangi ağlarda yayın (TikTok/IG/YT) ve hesapları kimin açacağı.
