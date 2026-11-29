@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 01:06 | mehmetalp | Büyüme sorgulaması Soru 7 cevabı: hesap açma kullanıcı + arkadaş bölüşür (A); Claude Story/Tarih/Geography için kullanıcı adı adayları hazırlar (müsaitlik kontrolü yapılmadı). Sıradaki soru: +2 hesap için Claude in Chrome TikTok niş araştırması (ölçüt).
 - 2026-11-30 01:03 | mehmetalp | Büyüme sorgulaması Soru 6 cevabı: yeni İngilizce hesaplar TikTok + Instagram + YouTube Shorts'ta yayın yapacak (A). Hesapları kimin açacağı ve kullanıcı adları henüz belirsiz; sıradaki soru bu.
 - 2026-11-30 01:00 | mehmetalp | Büyüme sorgulaması Soru 5 cevabı: 1–2 günlük hazırlık, sonra doğrudan üretim; kalite yayın sırasında ayarlanacak (Claude'un 1 haftalık hazırlık önerisi kabul edilmedi; kullanıcı kararı). Tahmini yayına alma ~2 Aralık. Sıradaki soru: hangi ağlarda yayın (TikTok/IG/YT) ve hesapları kimin açacağı.
 - 2026-11-30 00:58 | mehmetalp | Büyüme sorgulaması Soru 4 cevabı: 5 İngilizce hesap AYNI ANDA açılacak; üretim hattı yeniden kurgulanıp tamamen diğer (Ultra) Claude hesabına taşınacak; ElevenLabs kredisi bitince yenisi alınır (sorun değil). Kapatılacak 5 Türkçe hesap henüz belirtilmedi. Sıradaki soru: yayına alma tarihi ve hazırlık haftası.
