@@ -1,0 +1,10 @@
+[intense] İki yüz otuz üç yıllık banka, bir sterline satıldı. || 233 yıllık banka, 1 sterline satıldı.
+
+[serious] Yirmi altı Şubat bin dokuz yüz doksan beş. Barings iflas etti. || 26 Şubat 1995. Barings iflas etti.
+[curious] Birkaç gün sonra Hollandalı ING, bankayı bütün borçlarıyla birlikte sembolik bir sterline aldı. || Birkaç gün sonra Hollandalı ING, bankayı bütün borçlarıyla birlikte sembolik 1 sterline aldı.
+[serious] Kaçak Nick Leeson ise Frankfurt Havalimanı'nda yakalandı.
+[intense] Singapur'a iade edildi ve altı buçuk yıl hapse mahkûm oldu. || Singapur'a iade edildi ve 6,5 yıl hapse mahkûm oldu.
+[curious] Soruşturma, asıl hatanın kontrolsüzlük olduğunu söyledi. Yıllarca kimse tek bir adamın hesabına bakmamıştı.
+[serious] Sence suç sadece Leeson'ın mı, yoksa ona sınırsız güvenen bankanın mı?
+
+[softly] Yatırım tavsiyesi değildir. Kaçırmamak için takip et.

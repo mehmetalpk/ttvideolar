@@ -1,0 +1,23 @@
+function mm(cx,cy,s,rot=0){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#fffaf0';rr(-60,-50,120,100,40);x.fill();x.fillStyle='#f0e6d6';rr(-60,10,120,40,20);x.fill();x.restore();}
+function plate(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#dfe6ee';x.beginPath();x.ellipse(0,0,200,60,0,0,7);x.fill();x.fillStyle='#f4f8fb';x.beginPath();x.ellipse(0,-6,150,40,0,0,7);x.fill();x.restore();}
+function kid(cx,base,s,col='#ff9ad5',pose=0,t=0){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=col;rr(-70,-200,140,200,50);x.fill();x.fillStyle='#f0c8a0';x.beginPath();x.arc(0,-260,70,0,7);x.fill();x.fillStyle='#4a2a10';x.beginPath();x.arc(0,-275,74,Math.PI*1.02,Math.PI*1.98);x.lineTo(70,-250);x.quadraticCurveTo(0,-300,-70,-250);x.fill();x.fillStyle='#222';if(pose===1){x.lineWidth=6;x.strokeStyle='#222';x.beginPath();x.moveTo(-34,-262);x.lineTo(-14,-262);x.moveTo(14,-262);x.lineTo(34,-262);x.stroke();}else{x.beginPath();x.arc(-24,-262,8,0,7);x.arc(24,-262,8,0,7);x.fill();}x.strokeStyle='#222';x.lineWidth=5;x.beginPath();if(pose===2){x.arc(0,-225,14,0,7);}else x.arc(0,-232,16,0.2,2.9);x.stroke();x.restore();}
+function clockS(cx,cy,r,p){x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,r,0,7);x.fill();x.fillStyle='rgba(255,77,77,0.85)';x.beginPath();x.moveTo(cx,cy);x.arc(cx,cy,r-12,-Math.PI/2,-Math.PI/2+p*Math.PI*2);x.fill();x.strokeStyle='#222';x.lineWidth=8;x.beginPath();x.arc(cx,cy,r,0,7);x.stroke();}
+function teen(cx,base,s,col){kid(cx,base,s,col,0,0);}
+function house2(cx,base,s,rich){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=rich?'#e8d8b0':'#8a8f98';x.fillRect(-160,-220,320,220);x.fillStyle=rich?'#b33a3a':'#5a5f68';x.beginPath();x.moveTo(-190,-220);x.lineTo(0,-360);x.lineTo(190,-220);x.fill();x.fillStyle=rich?'#ffd23f':'#3a3f48';x.fillRect(-110,-170,70,70);x.fillRect(40,-170,70,70);x.fillStyle='#5a3418';x.fillRect(-35,-100,70,100);x.restore();}
+function adult(cx,base,s,col,smile){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=col;rr(-90,-300,180,300,60);x.fill();x.fillStyle='#e8b890';x.beginPath();x.arc(0,-380,80,0,7);x.fill();x.fillStyle='#2a1a10';x.beginPath();x.arc(0,-395,84,Math.PI*1.02,Math.PI*1.98);x.lineTo(84,-370);x.quadraticCurveTo(0,-420,-84,-370);x.fill();x.fillStyle='#222';x.beginPath();x.arc(-28,-380,9,0,7);x.arc(28,-380,9,0,7);x.fill();x.strokeStyle='#222';x.lineWidth=6;x.beginPath();if(smile)x.arc(0,-350,22,0.2,2.9);else{x.moveTo(-20,-340);x.lineTo(20,-340);}x.stroke();x.restore();}
+// 0 kanca
+shot(0,0,t=>{bgPsi('#2a1f5c','#0e0a24');kid(380,1080,1.3,'#ff9ad5',0,t);plate(760,1000,0.9);mm(760,950,0.9);if(t>0.4){bigText('?',580,620+Math.sin(t*4)*14,150,'#ffd23f',back(cl((t-0.4)*2.5)));}bigText('BELKİ SADECE',W/2,270,100,'#fff',1);bigText('GÜVENMEDİ',W/2,400,120,'#ffd23f',1);});
+// 1 2018 900+ çocuk
+shot(1,1,t=>{bgPsi('#3a1030','#12040e');for(let i=0;i<60;i++){const p=cl((t-0.3-i*0.02)*4);if(p<=0)continue;const cx=120+(i%10)*93,cy=620+Math.floor(i/10)*80;x.fillStyle=['#5fd3a0','#ff9ad5','#ffd23f','#5b6cff'][i%4];x.beginPath();x.arc(cx,cy,22*p,0,7);x.fill();}yearStamp('2018','900+ ÇOCUK',eOut(cl(t*2)),330);});
+// 2 aile geliri hesaba katılınca bağ kayboldu
+shot(2,2,t=>{bgDoc('#1c2440','#070a14');house2(300,1000,1.1,true);house2(780,1000,1.1,false);const k=cl((t-1.2)/1.4);x.strokeStyle='rgba(255,255,255,'+(1-k)+')';x.lineWidth=14;x.setLineDash([30,20]);x.beginPath();x.moveTo(300,560);x.lineTo(780,560);x.stroke();x.setLineDash([]);badge(540,300,'AİLE GELİRİ','#2a9d8f',t*3);if(t>2.2)stampT('BAĞ KAYBOLDU',540,1400,cl((t-2.2)*3),'#e63946',72);});
+// 3 Rochester söz verildi
+shot(3,3,t=>{bgPsi();adult(330,1080,1.1,'#5b6cff',true);kid(760,1080,1.0,'#5fd3a0',0,t);sbubble(360,420,420,150,'SÖZ!',eOut(cl(t*2)),80);badge(540,1400,'ROCHESTER','#5b6cff',(t-0.6)*3);});
+// 4 sözünü tutan: 12 dakika
+shot(4,4,t=>{bgPsi('#123a2a','#04120c');kid(330,1080,1.0,'#5fd3a0',0,t);mm(330,700,0.7);clockS(760,640,170,cl(t/2.2)*0.8);if(t>1.2)badge(540,1400,'SÖZ TUTULDU','#2a9d8f',(t-1.2)*3);counter(0,12,t/2,540,330,150,'#5fe08a',' DK');});
+// 5 tutmayan: 3 dakika
+shot(5,5,t=>{bgPsi('#3a1020','#12040a');kid(330,1080,1.0,'#ff9ad5',2,t);clockS(760,640,170,cl(t/1.2)*0.2);stampX(760,640,1.3,cl((t-0.4)*3));if(t>0.8)badge(540,1400,'SÖZ TUTULMADI','#e63946',(t-0.8)*3);counter(0,3,t/1.2,540,330,150,'#ff6b6b',' DK');});
+// 6 mesele güven
+shot(6,6,t=>{bgPsi('#2a1f5c','#0e0a24');const q=eOut(cl(t/1.6));[[1,'GÜVEN VAR','#5fe08a',330,'12 DK'],[0.25,'GÜVEN YOK','#ff6b6b',750,'3 DK']].forEach(([v,l,c,cx,n])=>{const hh=480*v*q;x.fillStyle=c;rr(cx-120,980-hh,240,hh,20);x.fill();bigText(n,cx,940-hh,70,'#fff',q);bigText(l,cx,1360,60,'#fff',1);});bigText('SABIR + GÜVEN',W/2,280,110,'#ffd23f',back(cl((t-1.8)*2.5)));});
+// 7 outro
+shot(7,7,t=>outro(t,0));

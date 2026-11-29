@@ -1,0 +1,10 @@
+[intense] Hırsızlar iki yüz altmış sekiz kasayı tek gecede boşalttı. || Hırsızlar 268 kasayı tek gecede boşalttı.
+
+[serious] Pazartesi sabahı banka açıldığında, kasa odasının zemininde kocaman bir delik vardı.
+[curious] Ne kadar çalındığı hiç bilinmedi. Kasa sahiplerinin çoğu içinde ne olduğunu söylemedi.
+[serious] Tahminler yüz elli bin sterlinden dört milyon sterline kadar uzanıyor. || Tahminler 150 bin sterlinden 4 milyon sterline kadar uzanıyor.
+[intense] Sonunda çete yakalandı. Dört kişi hapse girdi, en ağır ceza on iki yıldı. || Sonunda çete yakalandı. Dört kişi hapse girdi, en ağır ceza 12 yıldı.
+[curious] Haberler birden kesilince, kasalardaki gizli belgelerle ilgili söylentiler yayıldı.
+[serious] Bu söylentiler hiç kanıtlanmadı. Ama çalınanların tam listesi bugün hâlâ yok.
+
+[softly] Kaçırmamak için takip et.

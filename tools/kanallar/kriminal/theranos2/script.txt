@@ -1,0 +1,10 @@
+[intense] Mucize makine çalışmıyordu, sonuçlar başka cihazdan geliyordu.
+
+[serious] Theranos'un içinde çalışanlar, testlerin çoğunun başka firmaların değiştirilmiş cihazlarında yapıldığını gördü.
+[curious] Kendi makineleri olan Edison'un sonuçları ise sık sık hatalıydı.
+[serious] Sorun dile getirenler gizlilik sözleşmeleri ve avukatlarla susturulmaya çalışıldı.
+[intense] Genç bir çalışan, Tyler Shultz, yine de konuştu.
+[curious] Ekim iki bin on beşte Wall Street Journal muhabiri John Carreyrou her şeyi yazdı. || Ekim 2015'te Wall Street Journal muhabiri John Carreyrou her şeyi yazdı.
+[serious] Şirket haberi yalanladı. Ama devlet müfettişleri laboratuvarın kapısındaydı.
+
+[softly] Devamı üçüncü partta. Kaçırmamak için takip et. || Devamı 3. partta. Kaçırmamak için takip et.

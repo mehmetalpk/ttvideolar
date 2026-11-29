@@ -1,0 +1,10 @@
+[intense] Bekleyemeyen çocuk, belki söze güvenmedi.
+
+[serious] İki bin on sekizde, dokuz yüzden fazla çocukla yapılan yeni çalışma şunu buldu. || 2018'de, 900'den fazla çocukla yapılan yeni çalışma şunu buldu.
+[curious] Ailenin geliri ve evdeki koşullar hesaba katılınca, beklemeyle başarı arasındaki bağ neredeyse kayboldu.
+[serious] Başka bir deneyde, Rochester'da çocuklara önce küçük bir söz verildi.
+[curious] Sözünü tutan araştırmacıyla çocuklar ortalama on iki dakika bekledi. || Sözünü tutan araştırmacıyla çocuklar ortalama 12 dakika bekledi.
+[intense] Sözünü tutmayanla ise sadece üç dakika. || Sözünü tutmayanla ise sadece 3 dakika.
+[serious] Yani mesele sadece sabır değil. Çocuk, beklemeye değeceğine inanıyor mu?
+
+[softly] Kaçırmamak için takip et.

@@ -1,0 +1,11 @@
+[intense] Bir damla kanla yüzlerce test vaat etti.
+
+[serious] İki bin üç. On dokuz yaşındaki Elizabeth Holmes, Stanford'u bırakıp Theranos'u kurdu. || 2003. 19 yaşındaki Elizabeth Holmes, Stanford'u bırakıp Theranos'u kurdu.
+[curious] Vaadi büyüktü: parmak ucundan alınan birkaç damla kan, küçük bir makine, dakikalar içinde sonuç.
+[serious] Yatırımcılar sıraya girdi. Eski bakanlar şirketin yönetim kuruluna katıldı.
+[intense] İki bin on dörde gelindiğinde şirketin değeri dokuz milyar dolardı. || 2014'e gelindiğinde şirketin değeri 9 milyar dolardı.
+[curious] Testler ülkenin büyük eczane zincirinin mağazalarında yapılmaya başlandı.
+[serious] Holmes, dergi kapaklarında yeni Steve Jobs diye anlatılıyordu.
+[intense] Ama o küçük makine, söylendiği gibi çalışmıyordu.
+
+[softly] Devamı ikinci partta. Kaçırmamak için takip et. || Devamı 2. partta. Kaçırmamak için takip et.

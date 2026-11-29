@@ -1,0 +1,11 @@
+[intense] Tek bir çalışan, iki yüz otuz üç yıllık bankayı batırdı. || Tek bir çalışan, 233 yıllık bankayı batırdı.
+
+[serious] Barings, bin yedi yüz altmış ikide kurulan İngiltere'nin en eski yatırım bankalarından biriydi. || Barings, 1762'de kurulan İngiltere'nin en eski yatırım bankalarından biriydi.
+[curious] Kraliçenin bankası olarak bilinirdi.
+[serious] Bin dokuz yüz doksan iki. Yirmili yaşlarındaki Nick Leeson, Singapur ofisine gönderildi. || 1992. Yirmili yaşlarındaki Nick Leeson, Singapur ofisine gönderildi.
+[intense] Hem işlem yapıyordu, hem de kendi işlemlerinin kontrolünü. Kimse onu denetlemiyordu.
+[curious] Kâr ettikçe Londra'da yıldız oldu, primler yağdı.
+[serious] Ama kaybettiği her işlemi gizli bir hesaba saklıyordu. Hesabın numarası: sekiz, sekiz, sekiz, sekiz, sekiz. || Ama kaybettiği her işlemi gizli bir hesaba saklıyordu. Hesabın numarası: 88888.
+[intense] Ve o hesaptaki zarar, her ay büyüyordu.
+
+[softly] Devamı ikinci partta. Yatırım tavsiyesi değildir. Takip et. || Devamı 2. partta. Yatırım tavsiyesi değildir. Takip et.

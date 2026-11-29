@@ -1,0 +1,11 @@
+[intense] Yirmi dört öğrenci, sahte bir hapishaneye kapatıldı. || 24 öğrenci, sahte bir hapishaneye kapatıldı.
+
+[serious] Bin dokuz yüz yetmiş bir yazı, Stanford Üniversitesi. Gazetede bir ilan: iki haftalık deney, günlüğü on beş dolar. || 1971 yazı, Stanford Üniversitesi. Gazetede bir ilan: iki haftalık deney, günlüğü 15 dolar.
+[curious] Psikolog Philip Zimbardo, bodrum katı bir hapishaneye çevirdi.
+[serious] Öğrenciler yazı turayla ikiye ayrıldı: yarısı gardiyan, yarısı mahkûm.
+[intense] Mahkûmlar pazar sabahı evlerinden gerçek polislerce alındı.
+[curious] Gardiyanlara üniforma, cop ve aynalı güneş gözlüğü verildi. Mahkûmlara ise sadece bir numara.
+[serious] Zimbardo da hapishane müdürü oldu.
+[intense] Ama daha ikinci gün, mahkûmlar isyan etti.
+
+[softly] Devamı ikinci partta. Kaçırmamak için takip et. || Devamı 2. partta. Kaçırmamak için takip et.

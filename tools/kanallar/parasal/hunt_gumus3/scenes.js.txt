@@ -1,0 +1,26 @@
+function sbar(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#9aa4b0';x.beginPath();x.moveTo(-120,40);x.lineTo(120,40);x.lineTo(90,-40);x.lineTo(-90,-40);x.closePath();x.fill();x.fillStyle='#dfe6ee';x.fillRect(-80,-36,160,20);x.fillStyle='#6a7480';x.font=`900 26px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('Ag',0,16);x.restore();}
+function silverPile(cx,base,n,s){let k=0;for(let r=0;k<n;r++){const m=Math.max(1,6-r);for(let i=0;i<m&&k<n;i++,k++)sbar(cx+(i-(m-1)/2)*200*s,base-r*70*s,s);}}
+function cowboy(cx,base,s,col){sil(cx,base,s,col);x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=col;x.beginPath();x.ellipse(0,-205,90,18,0,0,7);x.fill();rr(-45,-260,90,60,20);x.fill();x.restore();}
+function palace(cx,base,s){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#d8cfb8';x.fillRect(-420,-300,840,300);x.fillStyle='#4a5a7a';x.beginPath();x.moveTo(-440,-300);x.lineTo(0,-420);x.lineTo(440,-300);x.fill();x.fillStyle='#7a8aa8';for(let i=0;i<7;i++)x.fillRect(-370+i*110,-250,60,140);x.fillStyle='#5a3418';x.fillRect(-50,-120,100,120);x.restore();}
+function qmarks(cx,cy,t,n=3){for(let i=0;i<n;i++){const a=t*1.5+i*2.1;bigText('?',cx+Math.cos(a)*170,cy-120+Math.sin(a)*60-i*30,90+i*10,'#ffd23f',1,Math.sin(a)*0.3);}}
+function exch(t){x.fillStyle=grad(0,H,['#1c2440','#070a14']);x.fillRect(0,0,W,H);x.fillStyle='#2a3352';for(let i=0;i<5;i++){x.fillRect(80+i*190,700,150,420);}x.fillStyle='#0d1222';for(let i=0;i<5;i++)for(let k=0;k<5;k++){x.fillStyle=(Math.sin(t*3+i+k)>0.3)?'#ff4d4d':'#5fe08a';x.fillRect(100+i*190,730+k*70,110,30);}}
+function ringPhone(cx,cy,s,t){x.save();x.translate(cx,cy);x.rotate(Math.sin(t*30)*0.08);x.scale(s,s);x.fillStyle='#c1121f';rr(-160,-40,320,140,30);x.fill();rr(-200,-110,400,90,45);x.fill();x.restore();for(let i=0;i<3;i++){x.strokeStyle='rgba(255,210,63,'+(0.8-i*0.2)+')';x.lineWidth=8;x.beginPath();x.arc(cx,cy,180+i*50+((t*120)%50),-2.4,-0.7);x.stroke();}}
+function derrick(cx,base,s,t){x.save();x.translate(cx,base);x.scale(s,s);x.strokeStyle='#2a2a2a';x.lineWidth=12;x.beginPath();x.moveTo(-120,0);x.lineTo(0,-460);x.lineTo(120,0);for(let i=1;i<6;i++){const y=-i*76,w=120-i*20;x.moveTo(-w,y);x.lineTo(w,y);}x.stroke();x.restore();}
+function bankB(cx,base,s,lbl){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#d8dee6';x.fillRect(-170,-300,340,300);x.fillStyle='#9aa4b0';x.beginPath();x.moveTo(-200,-300);x.lineTo(0,-400);x.lineTo(200,-300);x.fill();x.fillStyle='#b8c0ca';for(let i=0;i<4;i++)x.fillRect(-140+i*80,-260,36,230);x.fillStyle='#1c2430';x.font=`900 44px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(lbl,0,-330);x.restore();}
+function court(t){x.fillStyle=grad(0,H,['#3a2416','#120a06']);x.fillRect(0,0,W,H);x.fillStyle='#5a3a22';x.fillRect(140,820,800,260);x.fillStyle='#7a5232';x.fillRect(120,800,840,40);}
+// 0 kanca
+shot(0,0,t=>{bgMoney();bankB(260,1040,0.9,'BANKA');bankB(820,1040,0.9,'BANKA');cowboy(470,1060,1.4,'#000');cowboy(610,1060,1.4,'#000');const p=eOut(cl(t/1.2));for(let i=0;i<8;i++){const k=cl(p*1.6-i*0.08);if(k<=0)continue;markNote(260+(540-260)*k+i*20,760+Math.sin(i)*80-200*k*(1-k),0.5,i*0.4,'$');}bigText('1,1 MİLYAR $',W/2,270,130,'#5fe08a',1);bigText('KURTARMA',W/2,410,110,'#fff',1);});
+// 1 piyasaya yayılmasın, petrol şirketine kredi
+shot(1,1,t=>{x.fillStyle=grad(0,H,['#f0c888','#b07a48']);x.fillRect(0,0,W,H);derrick(300,1040,1.2,t);derrick(560,1040,0.9,t);mapArrow(980,500,700,820,eOut(cl(t/1.2)),'#5fe08a');badge(540,300,'PETROL ŞİRKETİ','#2a9d8f',t*3);if(t>2.6)badge(540,1400,'DEV KREDİ','#5b6cff',(t-2.6)*3);});
+// 2 Minpeco mahkeme
+shot(2,2,t=>{court(t);cowboy(330,1060,1.5,'#000');cowboy(470,1060,1.5,'#000');gavel(780,700,1.2,t);badge(540,300,'MİNPECO · PERU','#c1121f',t*3);if(t>1.4)stampT('DAVA',540,520,cl((t-1.4)*3),'#ffd23f',90);});
+// 3 1988 jüri karar
+shot(3,3,t=>{court(t);people(6,540,1060,1.2,'#1a1008',110);yearStamp('1988','JÜRİ KARARI',eOut(cl(t*2)),420);if(t>2.4)stampT('SUÇLU',540,1400,cl((t-2.4)*3),'#c1121f',90);});
+// 4 iflas
+shot(4,4,t=>{bgMoney();downChart(t,cl(t/1.6));silverPile(540,1000,Math.max(1,10-Math.floor(t*3)),0.6);stampT('İFLAS',540,560,cl((t-1)*3),'#c1121f',130);bigText('MİLYARDERDİLER',W/2,280,100,'#fff',back(cl(t*2.5)));});
+// 5 1989 yasak
+shot(5,5,t=>{exch(t);yearStamp('1989','',eOut(cl(t*2)),330);stampX(540,820,2.2,cl((t-0.8)*3));if(t>1.6)badge(540,1400,'İŞLEM YASAĞI','#c1121f',(t-1.6)*3);});
+// 6 serveti kaybetti
+shot(6,6,t=>{bgDoc('#1c2430','#06080c');const p=eOut(cl(t/2.5));silverPile(540,960,Math.max(0,Math.round(15*(1-p))),0.6);cowboy(400,1060,1.6,'#000');cowboy(680,1060,1.6,'#000');bigText('GÜMÜŞ GİTTİ',W/2,300,120,'#ff4d4d',back(cl(t*2.5)));if(t>2.4)bigText('SERVET DE',W/2,440,100,'#fff',back(cl((t-2.4)*2.5)));});
+// 7 outro
+shot(7,7,t=>outro(t,0,'#1c2430','#06080c'));
