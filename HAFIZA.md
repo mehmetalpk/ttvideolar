@@ -1,7 +1,7 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-11-29 14:45)
+## Güncel durum (son güncelleme: 2026-11-29 14:55)
 - **Metricool:** ücretli hesap, sınır yok. Brand ID'ler metricool_brandlar.md (Redditsel 8012068). MANUEL MOD bitti; görevler doğrudan planlar.
 - **Hesaplar:** Redditsel (ana, ~1.5K TikTok takipçi), Osmanlısal, İslamik, Psikolojik, Kriminal (IG KAPALI — hesaba girilemiyor), Parasal, Sanatsal, Sporsal, Motivasyonel, Yemeksel (TikTok yok). Hayatsal İPTAL.
 - **Redditsel formatı → FORMAT 5 (23.11'den): günde 6 video, 2 tam 3'lük seri/gün, Hacker Kerem bitti; havuz.md üst notu + tools/hikaye_uretici/.** Eski: (FORMAT 4, 13 Kas'tan — kullanıcı kararı 12 Kas 15:44; ayrıntı havuz.md üst notu):** günde 4 video. 09:00 + 17:00 Hacker Kerem HAFTALIK SEZON (Pzt P1 → Paz 17:00 FİNAL, 14 part). 12:30 + 20:30 = TAM 3 partlık seriler sırayla. Parkur (alttaki oyun videosu) KALDIRILDI: tüm videolar tam ekran. Varsayılan ≤40 sn; güçlü kancalı (strateji.md 4/4 kontrol) seri P1/tek video 85 sn'ye kadar. Konu/kanca seçimi: strateji.md "KANCA + KONU SEÇİMİ (12 Kas)".
@@ -65,6 +65,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-29 14:55 | mehmetalp | Büyüme sorgulaması (grill me) Soru 2 cevabı: getiri yolu = YouTube (uzun + short) + marka sponsoru + affiliate; 'yasal yoldan gelsin yeter'. Araştırma/ölçüm: Redditsel YT ~295 abone (27.11), günde ~10 bin izlenme (kanal ~1 Kas'ta başlamış); YPP tam eşik 1.000 abone + 4.000 saat veya 10M Shorts/90 gün, 1 Şub 2027'den yeni başvurulara 8.000 saat / 20M; alt kademe 500 abone + 3M Shorts (reklam yok, fan funding/alışveriş); Temmuz 2026 'inauthentic content' netleştirmesi şablonlu/tekrarlı/AI içerikleri parasallaştırma dışı bırakıyor → format riski. Sıradaki soru: hedef süre.
 - 2026-11-29 14:45 | mehmetalp | 'Grill me' ile genel büyüme planı sorgulaması başladı. Hedef = Redditsel'den aylık getiri eşiği (kişisel konu konuşuldu, depoya yazılmadı). Araştırma: TikTok Creator Rewards açık ülkeler listesinde Türkiye YOK (3. taraf kaynaklar, Eyl-Tem 2026; TikTok Studio'dan teyit edilmeli) → getiri yolu açık soru: YouTube Shorts ortaklığı mı, marka/affiliate mi.
 - 2026-11-29 06:46 | mehmetalp | Telif denetimi: kullanıcı "durum bazlı mı aktardın" diye sordu; §10 transkriptlerle karşılaştırıldı, kaynağa fazla yakın ayrıntılar (replik, nesne/eşya, tek hikâyeye özgü detaylar) ve dayanaksız "ilgi/tepe" çıkarımları SİLİNDİ, bölüm 12 saf durum tipiyle yeniden yazıldı. KURAL: §10 durumları kaynak ayrıntısı taşımaz, ≥2 durum karıştırılır; bu bölümler için izlenme verisi yok.
 - 2026-11-29 06:42 | mehmetalp | AADemiTV'den 4 bölüm (Mahalle Terörü 5, Rezil İtiraflar 11, Berbat Randevular 3, Yediğiniz Kazıklar 4; her biri ~58 dk) mp3 olarak geldi, ElevenLabs Scribe ile yazıya çevrildi (STT anahtarı çalışma alanında, depoda YOK; transkriptler depoya KONMADI). Bölümlerin çoğu ağır çıktı; HIKAYE_URETICI.md §10'a yalnız hafif/komik soyut durumlar eklendi (12 durum: komşu/aidat/şikâyet/ev sahibi, kibar ret yanlış anlaşılması, kaynana kuralları, dil karışıklığı, fiş defteri vb.). En verimli: Mahalle Terörü. Bir sonraki yeni seri bu durumlardan ≥2'sini karıştırarak kurulabilir (§5b kuralları geçerli).
