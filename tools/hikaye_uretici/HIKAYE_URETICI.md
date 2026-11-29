@@ -143,3 +143,28 @@ Aynı kural: sadece durum tipi; olay/final/isim alınmaz. Kaynaktaki ağır öğ
 - Karma: en yüksek tepeler ZORBANIN BEDEL ÖDEDİĞİ anda ve SON İRONİDE (takıntılı büyüğün tam tersini yaşadığı an); ikincil tepeler her hikâyenin "karma geldi" cümlesinde.
 - Okul: en yüksek tepeler UTANÇ ANINDA (pantolon yırtılması) ve TIRMANMA ANINDA (hocanın eşi okulu bastı); ikincil tepeler yanlış anlaşılmanın ifşasında (form kelimesi) ve sınıf önünde mektup okunmasında.
 - KURAL EKLE: Her seride en az bir "görsel utanç/tırmanma" anı (birinin beklenmedik biçimde rezil olduğu, bir büyüğün olaya daldığı an) ve P3'te net rol tersine dönmesi. Bu anlar videoda dev yazı + yakın plan + 0,5 sn durakla verilir.
+
+## 10. İzleyici kanalı (AADemiTV) — "Mahalle Terörü 5", "Rezil İtiraflar 11", "Berbat Randevular 3", "Yediğiniz Kazıklar 4" — SOYUT durumlar (29 Kas)
+Aynı kural (§5b): sadece durum tipi; olay sırası, final, isim, şehir alınmaz. Dört bölümün çoğu ağır (ölüm/cenaze, darp, hırsızlık, aldatma, cinsel/tuvalet espirisi, borç mağduriyeti, hastane) → BUNLAR ASLA alınmaz; aşağıda yalnız hafif/komik çıkarılabilen tipler var. En verimli bölüm Mahalle Terörü (komşu/apartman ekseni bizim formata en uygun); Randevu ve Kazık bölümlerinde kullanılabilir durum az, romantik/ağır olanlar dışarıda.
+### Komşu / mahalle / apartman
+- İyilik gösterisi yapan otorite: Muhtar, apartman yöneticisi ya da mahalle ağası "yardım" adı altında kendi reklamını yapıyor (dağıttığı kutulara kendi resmi basılı, herkesin önünde konuşma). Karşı hamle: komşular kutuları aynı gün toplu iade edip "teşekkür tutanağı" tutuyor, reklam kendine dönüyor. (Cenaze, yoksulluk aşağılaması, yemek bahanesiyle hakaret ALINMAZ.)
+- Ödemeyen ama gösteriş yapan komşu: Ortak gider/aidat/ısınma payını "param yok" diyerek ödemeyen komşu yeni bir şey (araba, tabela, mutfak dolabı) alıyor. Komik çözüm: bina toplantısında fatura dökümü ve fotoğraflı "kim ne aldı" panosu. (Isıtmanın kesilmesi, çocuk üşümesi, tehdit/silah, icra ALINMAZ.)
+- Kim önce pes eder inadı: Herkes "ben ödemem, o ödesin" diye inat ediyor, sonunda herkes aynı anda ödemeye gidiyor ve kuyrukta karşılaşıyor (hafif, kimse zarar görmez; yalnız asansör/pano inadı).
+- Şikâyet kralı komşu: Her şeyi belediyeye/yönetime şikâyet eden yaşlı komşu (balkon, çamaşır ipi, paspas, ayakkabılık). Karşı hamle: gelen memurlar önce onun kendi usulsüz balkonunu/tabelasını bulur. (İftira, fuhuş/bahis/madde suçlaması, bina güvenliği tehdidi ALINMAZ.)
+- Fırsatçı ev sahibi ironisi: Şikâyet yüzünden denetim yapılıyor, bina "sağlam" çıkınca ev sahibi bunu kira zammı gerekçesi yapıyor; kiracı belgeyi tersine çeviriyor (yasal zam sınırı, yazılı sözleşme).
+- Kibar reddin yanlış anlaşılması: "Şimdi olmaz, okuyor" cümlesini komşu "söz verildi, bekliyoruz" diye anlıyor; sülale hazırlığa başlıyor. İfşa: yazılı/herkesin önünde net, kibar cevap (evlilik teklifi/şiddet YOK; ör. çocuğuna eş ayarlama yerine "kız okusun" ısrarının komedisi).
+- Ev alma komşu al: Yeni taşınan ile kapı komşusu arasında otopark/asansör/paspas sınırı; komik ters köşe: ikisinin aynı hobiye (örn. balkon bitkileri) tutkun çıkması.
+- Misafir ikramı eleştirmeni: Gösterişli misafir gelinin/komşunun ikramına laf atıyor ("sade", "vejetaryen mi") ve sonra kendi mutfağındaki rezil ortaya çıkıyor (yoksulluk alayı YOK; sadece tat/ikram).
+### Utanç / aile
+- Yeni gelin–kaynana ilk gün düzeni: Kaynana yeni evlilere "evin kuralları" listesi veriyor; gelin kuralları kaynananın kendisine uyguluyor (cinsellik, gerdek, hakaret YOK; sadece liste/kural/tutanak).
+- Dil ve kelime karışıklığı sofrası: Yeni gelen (yabancı/uzak şehirli gelin, damat, öğrenci) Türkçedeki bir kelimeyi yanlış anlıyor, sofrada herkes başka bir şey sanıyor. İfşa: kelimenin gerçek anlamı (§9 "kelime yanlış anlaşılması" ile aynı aile; en az 2 durum karıştırma kuralı için eşleştir).
+- Şehre yeni gelen öğrencinin rezil günü: Klima kumandası, kombi, metro kartı, asansör düğmeleri, ev sahibinin "kapıyı iki kere çevir" kuralı; komik tırmanma: yanlış basılan düğmenin tüm apartmana yansıması.
+- Aksesuar arızası: En kötü anda dağılan peruk/takma kirpik/saç tokası/ayakkabı tabanı; arkadaşların kurtarma operasyonu (vücut/hastalık/engel alayı YOK).
+### Arkadaş / akraba / para
+- Fiş defteri arkadaşı: "Seni ben besledim" diye her ikramı not eden, sonra "borç" faturası çıkaran arkadaş; karşı hamle: öbürü kendi fişlerini ve yaptığı işleri defterle karşılıyor, hesap sıfırlanıyor (para satın alma, aşağılama, ağır borç YOK; küçük ikramlar).
+- Randevuyu ertelemeci: Karşı taraf hep "yarın görüşürüz" diyor, sonunda aynı yerde iki ayrı masada birbirini bekliyorlar (romantik/flört YOK; ev/iş görüşmesi, usta, kargo randevusu).
+- Her şeye annesine soran: Bir akraba/arkadaş her kararı (hatta menü) telefonla annesine soruyor; anne sonunda doğrudan toplantıya katılıyor (komik, aşağılama YOK).
+### Karma örüntüsü
+- Bu bölümlerde de tepeler "kötü karakterin bedelini ödediği an" ve "ters köşe/ifşa" cümlesi (§8–9 ile uyumlu). Mahalle serilerinde ifşa aracı = yazılı belge (tutanak, fatura dökümü, pano, sözleşme, fiş defteri).
+### Bu bölümlerin gözlemi
+- Mahalle eksenini (apartman, aidat, şikâyet) en çok ilgi çeken tema olarak işaretle: yorum katılımı yüksek ("ev alma komşu al" kalıbı). Aile/akraba (§8) + mahalle (§10) ekseni birleşebilir: ör. "aidat inadı + kibar ret yanlış anlaşılması".
