@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 01:44 | mehmetalp | Streamer hesabı günde 1 video (oylamalı bölüm); 10 slotluk planda 1 slot boş kalır, mitoloji günde 2 video.
 - 2026-11-30 01:42 | mehmetalp | Streamer hesabı: günde tek oylamalı bölüm (izleyici oyu ertesi bölümü belirler). Günün 2. videosunun ne olacağı açık.
 - 2026-11-30 01:40 | mehmetalp | +2 hesap nişleri seçildi: (1) sıfırdan başlayan genç streamer, iki seçenekli oyun tarzı etkileşimli hikâye (izleyici oyları/yorumları sonraki videoyu belirler), (2) mitoloji. Folklor korku elendi. Streamer serisinin bölüm/oylama düzeni açık.
 - 2026-11-30 02:45 | Claude (araştırma alt-oturumu) | 2. tur niş araştırması bitti (~80 profil, 23 niş, tam rapor oturum dışı dosyada, repoya konmadı). Öneri +2 hesap: 1) karanlık folklor korku kısaları (en güçlü büyüme sinyali; riskler: kalabalık, YouTube şablonlu içerik riski, zayıf sponsor yolu; farklılaşma için tek bölge/kültür), 2) mitoloji/efsane (en güvenli, YouTube/sponsor uyumu en iyi, tavan daha düşük). Yedek: hayat dersi/bilgelik meseli çizgi filmi (kazanan hepsini alıyor, klonlar ~300 izlenme), spor draması kurgu (yalnızca tamamen kurgusal karakter). Elenen: para/iş meseli, stickman komedi, flört, yemek bilimi, film/oyun lore, 3D tıbbi. Sınırlar: 30–60 gün büyüme eğrisi yok, süre/ses doğrulanmadı, sağkalım yanlılığı olabilir. Kullanıcı kararı bekleniyor.
