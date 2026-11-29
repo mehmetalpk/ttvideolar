@@ -1,7 +1,7 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-11-29 21:16)
+## Güncel durum (son güncelleme: 2026-11-29 21:22)
 - **Metricool:** ücretli hesap, sınır yok. Brand ID'ler metricool_brandlar.md (Redditsel 8012068). MANUEL MOD bitti; görevler doğrudan planlar.
 - **Hesaplar:** Redditsel (ana, ~1.5K TikTok takipçi), Osmanlısal, İslamik, Psikolojik, Kriminal (IG KAPALI — hesaba girilemiyor), Parasal, Sanatsal, Sporsal, Motivasyonel, Yemeksel (TikTok yok). Hayatsal İPTAL.
 - **Redditsel formatı → FORMAT 5 (23.11'den): günde 6 video, 2 tam 3'lük seri/gün, Hacker Kerem bitti; havuz.md üst notu + tools/hikaye_uretici/.** Eski: (FORMAT 4, 13 Kas'tan — kullanıcı kararı 12 Kas 15:44; ayrıntı havuz.md üst notu):** günde 4 video. 09:00 + 17:00 Hacker Kerem HAFTALIK SEZON (Pzt P1 → Paz 17:00 FİNAL, 14 part). 12:30 + 20:30 = TAM 3 partlık seriler sırayla. Parkur (alttaki oyun videosu) KALDIRILDI: tüm videolar tam ekran. Varsayılan ≤40 sn; güçlü kancalı (strateji.md 4/4 kontrol) seri P1/tek video 85 sn'ye kadar. Konu/kanca seçimi: strateji.md "KANCA + KONU SEÇİMİ (12 Kas)".
@@ -52,6 +52,7 @@
 - 12 Kas Metricool raporu (1–12 Kas, PDF): raporlar/2026-11-12_metricool_analiz.pdf · özet raporlar/2026-11-12_metricool_analiz.md (YouTube bölümleri geçersiz).
 
 ## Açık konular
+- Üretim taşıma: başka Claude hesabı üretimi alacak; geçiş tarihi, manifest biçimi ve MP4 depolama (medya dalı) netleşecek. Geçişe kadar bu hesabın 03:55 görevi üretmeye devam eder.
 - Yeni çizim dili kararı (01/02/06): kullanıcı seçecek; seçilirse önce yazı tiplerini depoya al, sonra karakter/mekân kütüphanesi ve 1 haftalık deneme.
 - Getiri yolu: TikTok Creator Rewards TR'de yok görünüyor (TikTok Studio'dan teyit). Hedef getiri için YouTube Shorts ortaklığı eşikleri doğrulanacak; 'büyüme planı' sorgulaması (grill me) sürüyor, kararlar bitince özetlenecek.
 - FORMAT 5 testi 23–29 Kas (6 video/gün, 2 seri). 29.11 analizinde ölç: kıyas tabanı strateji.md (16–21.11: ~188K/gün, ~235 takipçi/gün; hit hariç ~56K/gün, ~119/gün). Özgün vs Reddit ve A vs B hattı da ilk kez 29.11'de.
@@ -66,6 +67,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-29 21:22 | mehmetalp | KARAR: yeni stillerden 02 Kalın Kontur ve 01 Düz Vektör+ denenecek. Video üretimi başka bir Claude hesabına taşınacak: o hesap MP4 + stok satırını GitHub'a push eder, bu hesap Metricool planlamasını yapar (mevcut stok/<hesap>/ + gece planlama düzeni). Önerilenler: MP4'ler main yerine ayrı 'medya' dalına (depo geçmişi şimdiden ~1,3 GB), günlük manifest (dosya, seri/part, tam saat, başlıklar, açıklama, P3 CTA), geçişten önce 1 gün deneme. gorevler.md'deki eski B saatleri (17:00/19:00/21:00) 17:00/18:00/22:00 olarak düzeltildi. Geçiş tarihi açık.
 - 2026-11-29 21:16 | mehmetalp | Yeni çizim dili önerisi: '50 Çizim Tarzı' motorundan 3 stil (01 Düz Vektör+, 02 Kalın Kontur, 06 Çıkartma) geldi; Claude anahtar karelerini render edip değerlendirdi. Bulgular: (1) dosyalar Google Fonts ister, çalışma ortamında engelli → yazı tipleri npm @fontsource ile depoya konmalı; (2) üçü de tek hikâyeye (Emre/Ferit) sabit demo, günde 6 farklı hikâye için karakter/mekân/eşya kütüphanesi gerekir (01 en hazırı, head() parametreli); (3) hepsi 1080x1920 dikey sabit, YT uzun video için yatay düzen ayrıca gerekir; (4) çizim süresi 02 ≈ 13 ms/kare, 01 ≈ 14, 06 ≈ 31. Öneri: Redditsel için 02, sakin hesaplar için 01, 06 şimdilik değil. Karar bekleniyor; stil değişikliği YouTube 'şablonlu içerik' riskini tek başına çözmez.
 - 2026-11-29 14:55 | mehmetalp | Büyüme sorgulaması (grill me) Soru 2 cevabı: getiri yolu = YouTube (uzun + short) + marka sponsoru + affiliate; 'yasal yoldan gelsin yeter'. Araştırma/ölçüm: Redditsel YT ~295 abone (27.11), günde ~10 bin izlenme (kanal ~1 Kas'ta başlamış); YPP tam eşik 1.000 abone + 4.000 saat veya 10M Shorts/90 gün, 1 Şub 2027'den yeni başvurulara 8.000 saat / 20M; alt kademe 500 abone + 3M Shorts (reklam yok, fan funding/alışveriş); Temmuz 2026 'inauthentic content' netleştirmesi şablonlu/tekrarlı/AI içerikleri parasallaştırma dışı bırakıyor → format riski. Sıradaki soru: hedef süre.
 - 2026-11-29 14:45 | mehmetalp | 'Grill me' ile genel büyüme planı sorgulaması başladı. Hedef = Redditsel'den aylık getiri eşiği (kişisel konu konuşuldu, depoya yazılmadı). Araştırma: TikTok Creator Rewards açık ülkeler listesinde Türkiye YOK (3. taraf kaynaklar, Eyl-Tem 2026; TikTok Studio'dan teyit edilmeli) → getiri yolu açık soru: YouTube Shorts ortaklığı mı, marka/affiliate mi.
