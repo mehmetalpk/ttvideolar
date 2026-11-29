@@ -110,3 +110,9 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-11-29 | Halam ortak yazlığın bütün yazını kendine yazdı (Halamın Yazlık Takvimi) [Part 1] | özgün | komedi/seri | İrem | 37.9 sn | 17:00 | -2685520763890414504 | hat B
 - 2026-11-29 | Halamın kuralıyla yazlığa babaannemi yazdım (Halamın Yazlık Takvimi) [Part 2] | özgün | komedi/seri | İrem | 35.0 sn | 18:00 | -3680977464330468149 | hat B
 - 2026-11-29 | Halamı yazlığın kapısında babaannem karşıladı (Halamın Yazlık Takvimi) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 33.4 sn | 22:00 | 8089765492028359225 | hat B
+- 2026-11-30 | Üst komşum akşam ondan sonra sesi yasakladı (Üst Komşumun Sessizlik Tutanağı) [Part 1] | özgün | komedi/seri | Emrullah | 33.5 sn | 10:30 | -6909042184818833835 | hat A
+- 2026-11-30 | Sessizlik kuralını koyan komşu gece koşu bandına çıktı (Üst Komşumun Sessizlik Tutanağı) [Part 2] | özgün | komedi/seri | Emrullah | 34.7 sn | 11:30 | 5121109471127093282 | hat A
+- 2026-11-30 | Üst komşum kendi tutanağıyla yedi bin lira borçlandı (Üst Komşumun Sessizlik Tutanağı) [Part 3 FİNAL] | özgün | komedi/seri | Emrullah | 36.1 sn | 15:30 | -2438678188650970675 | hat A
+- 2026-11-30 | Veli başkanımız tek başına oy birliği yaptı (Veli Başkanının Oy Birliği) [Part 1] | özgün | komedi/seri | İrem | 32.0 sn | 17:00 | 7463661854053647827 | hat B
+- 2026-11-30 | Veli başkanını kendi tüzüğüyle oylamaya soktum (Veli Başkanının Oy Birliği) [Part 2] | özgün | komedi/seri | İrem | 37.8 sn | 18:00 | -6443213579131334835 | hat B
+- 2026-11-30 | Veli başkanımız kendi tüzüğüyle başkanlıktan düştü (Veli Başkanının Oy Birliği) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 34.2 sn | 22:00 | 2994033354328196240 | hat B
