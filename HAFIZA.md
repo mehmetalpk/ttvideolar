@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 01:55 | mehmetalp | Hesaplar müsait zamanda açılacak. TikTok kullanıcı adı müsaitliği Chrome'da kontrol edildi (YouTube/Instagram bakılmadı). MÜSAİT: Story talesfromtheloft; Tarih historyrewindhq; Geography geoshortsdaily; Streamer noobtostreamer, chatpicksstory; Mitoloji mythsofolympushq, legendsinbites. DOLU: storytimewithus, tinystorytime, dailylifestories, historyin60s, pastinaminute, historyunfolded, timelinetales, pastforwardhq, chronoclips, worldinmaps, mapfactsdaily, geoglimpse, atlasbites, mythbites, mythicbyte.
 - 2026-11-30 01:44 | mehmetalp | Streamer hesabı günde 1 video (oylamalı bölüm); 10 slotluk planda 1 slot boş kalır, mitoloji günde 2 video.
 - 2026-11-30 01:42 | mehmetalp | Streamer hesabı: günde tek oylamalı bölüm (izleyici oyu ertesi bölümü belirler). Günün 2. videosunun ne olacağı açık.
 - 2026-11-30 01:40 | mehmetalp | +2 hesap nişleri seçildi: (1) sıfırdan başlayan genç streamer, iki seçenekli oyun tarzı etkileşimli hikâye (izleyici oyları/yorumları sonraki videoyu belirler), (2) mitoloji. Folklor korku elendi. Streamer serisinin bölüm/oylama düzeni açık.
