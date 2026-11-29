@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../lib.js"></script><script src="../common.js"></script><script src="../extra.js"></script><script src="../helpers_final.js"></script><script src="../p23.js"></script><script src="../p4x.js"></script><script src="../p56.js"></script><script src="../p78.js"></script><script src="../tuv.js"></script><script src="../s3.js"></script><script src="../hoca.js"></script><script src="../amca.js"></script><script src="../d19.js"></script><script src="../kar.js"></script><script src="../t20.js"></script><script src="../d21.js"></script><script src="../cop.js"></script><script src="../d23.js"></script><script src="../d24.js"></script><script src="../d25.js"></script><script src="../d26.js"></script><script src="../d27.js"></script><script src="../d28.js"></script><script src="../d29.js"></script><script src="timing.js"></script>
+<script>
+TIM=TIMDATA;
+const st=i=>TIM[i].s, en=i=>TIM[i].e, mid=i=>(en(i-1)+st(i))/2;
+const W2=(si,w)=>wt(si,w);
+const PP=(T,si,w)=>prog(T,wt(si,w)-0.1,wt(si,w)+0.15);
+const B=(tx,y,sz,col,t,d=0)=>bigText(tx,540,y,sz,col,prog(t,d,d+0.2),-0.03);
+const sc=[];
+function wallItems(n,T,noRail){if(n>=1){mirrorK(230,700,0.75);nailHead(230,560,1);}if(n>=2){wallClock(820,640,0.8,10,10);nailHead(820,540,1);}if(n>=3){kiralik(540,880,0.85);nailHead(540,795,1);}
+ if(n>=4&&!noRail){curtainRail(540,590,0.9);}if(n>=6){shelfK(820,1000,0.9);}if(n>=8){shelfK(250,1020,0.8);}if(n>=9){feritPhoto(540,1130,0.75);}}
+function thumbs(p){for(let i=0;i<9;i++){const q=cl(p*9-i);if(q<=0)continue;const cx=240+(i%3)*300,cy=700+Math.floor(i/3)*330;x.save();x.translate(cx,cy);x.rotate((i%2?0.04:-0.04));x.scale(back(q)*0.95,back(q)*0.95);x.fillStyle='#fff';rr(-130,-150,260,300,10);x.fill();x.save();rr(-115,-135,230,230,6);x.clip();x.fillStyle='#f1e8d8';x.fillRect(-120,-140,240,240);nailHead(0,-20,2.5);x.restore();x.font=`900 40px ${F}`;x.textAlign='center';x.fillStyle='#c0392b';x.fillText('ÇİVİ '+(i+1),0,130);x.restore();}}
+// 0 HOOK
+sc.push({a:0,f(t,T){x.save();shake(t,0,1.0,6);aptWall();x.save();zoom(540,950,1.0+0.03*t);x.translate(0,200);wallItems(9,T,true);x.translate(0,-200);ferit(540,1250,150,{eyeBig:1.3,mouthOpen:0.6,brow:0.7,red:0.5});x.restore();vignette(0.35);
+ hook([['EV SAHİBİM KENDİ',100,'#fff'],['KONTRATINA',110,'#fff'],['1.800 LİRA BORÇLANDI! 💸',86,YEL]],250);copBadge(t,3,true);}});
+// 1 Nazan okudu
+sc.push({a:mid(1),f(t,T){aptWall();x.save();zoom(540,950,1.05+0.04*t);nazan(380,900,180,{lookDown:1,mouthOpen:0.3});contract(800,1200,0.7,0.08,0);x.restore();
+ B('NAZAN HANIM',290,100,'#fff',t);B('YÜKSEK SESLE OKUDU 📢',410,85,YEL,t,0.3);}});
+// 2 okuma
+sc.push({a:mid(2),f(t,T){const w=W2(2,'iki');radial(540,900,1300,'#4a3a2a','#0e0a04');x.save();zoom(540,1050,1.1+0.05*t);contract(540,1080,1.45,-0.03,T>w-0.1?[3,5]:[3]);x.restore();
+ B('"HER ÇİVİ İÇİN..."',290,95,'#fff',t);if(T>w-0.15)bigText('"...200 LİRA KESİLİR."',540,410,88,YEL,PP(T,2,'iki'),-0.03);}});
+// 3 kiracı yazmıyor
+sc.push({a:mid(3),f(t,T){const w=W2(3,'Her');radial(540,900,1300,'#2a4a3a','#040e08');x.save();zoom(540,1050,1.25+0.04*t);contract(540,1080,1.45,-0.03,[3]);x.restore();
+ B('"KİRACI" YAZMIYOR ❌',290,95,'#ff5a5a',t);if(T>w-0.15)bigText('"HER ÇİVİ" YAZIYOR! ✅',540,410,92,YEL,PP(T,3,'Her'),-0.03);}});
+// 4 taşınma günü fotoğrafı
+sc.push({a:mid(4),f(t,T){const w=W2(4,'delik');radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,1000,1.0+0.05*t);photoPhone(540,1050,1.7,-0.04,()=>{hole(-60,-60,1.6);hole(60,-100,1.6);if(T>w-0.1){x.strokeStyle='#ff3b3b';x.lineWidth=8;[[-60,-60],[60,-100]].forEach(h=>{x.beginPath();x.arc(h[0],h[1],34,0,7);x.stroke();});}},'📅 TAŞINMA GÜNÜ');x.restore();
+ B('TAŞINDIĞIM GÜNÜN FOTOSU 📸',290,76,'#fff',t);if(T>w-0.15)bigText('2 DELİK O GÜN DE VARDI!',540,410,80,YEL,PP(T,4,'delik'),-0.03);}});
+// 5 dokuz çivi fotoğrafı
+sc.push({a:mid(5),f(t,T){radial(540,900,1300,'#3a3a5a','#08080f');thumbs(prog(t,0,1.8));
+ B('SONRA 9 ÇİVİNİN',290,100,'#fff',t);B('FOTOĞRAFLARI 📸',410,95,YEL,t,0.3);}});
+// 6 9 çivi 1800
+sc.push({a:mid(6),f(t,T){const w=W2(6,'bin');x.save();shake(T,w,w+0.5,8);radial(540,900,1300,'#5a1a1a','#140404');x.save();zoom(540,950,1.05+0.05*t);ferit(540,1000,190,{eyeBig:1.4,mouthOpen:0.7,brow:0.8,red:0.4+0.4*prog(t,0,1.5)});x.restore();x.restore();
+ B('9 ÇİVİ × 200',290,110,'#fff',t);if(T>w-0.15)bigText('= 1.800 LİRA! 💸',540,420,115,'#ff5a5a',PP(T,6,'bin'),-0.03);}});
+// 7 Nazan güldü
+sc.push({a:mid(7),f(t,T){const w=W2(7,'Kontratı');aptWall();x.save();zoom(540,950,1.05+0.04*t);nazan(330,920,170,{smile:0.9,mouthOpen:0.5+0.3*Math.abs(Math.sin(T*10)),eyeOpen:0.4});ferit(780,960,150,{sad:0.6,red:0.6,lookDown:1});x.restore();
+ B('NAZAN HANIM GÜLDÜ 😂',290,90,'#fff',t);if(T>w-0.15)bigText('"KONTRATI SEN YAZDIN!"',540,410,86,YEL,PP(T,7,'Kontratı'),-0.03);}});
+// 8 depozito iade
+sc.push({a:mid(8),f(t,T){const w=W2(8,'silindi');radial(540,900,1300,'#2a5a3a','#04100a');x.save();zoom(540,950,1.05+0.04*t);ogul(540,860,180,{smile:0.9,mouthOpen:0.3});depoBills(540,1350,1.0,T);x.restore();
+ B('DEPOZİTO TAM İADE! 💰',290,90,YEL,t);if(T>w-0.15)bigText('ESKİ DELİKLER SİLİNDİ ✅',540,410,82,'#fff',PP(T,8,'silindi'),-0.03);}});
+// 9 yeni kiracılar
+sc.push({a:mid(9),f(t,T){const w=W2(9,'çivileri');aptWall();x.save();zoom(540,950,1.0+0.03*t);x.translate(0,60);wallItems(9,T,true);x.translate(0,-60);burak(330,1250,130,{smile:0.9,mouthOpen:0.3});elifk(750,1260,125,{smile:0.9});x.restore();
+ B('YENİ KİRACILAR SEVİNDİ 🥳',290,80,'#fff',t);if(T>w-0.15)bigText('"ÇİVİLERİ BİZ KULLANIRIZ!"',540,410,78,YEL,PP(T,9,'çivileri'),-0.03);}});
+// 10 yeni madde
+sc.push({a:mid(10),f(t,T){const w=W2(10,'Kiracı');aptWall();x.save();zoom(540,980,1.0+0.04*t);nazan(260,950,140,{smile:0.6,lookDown:1});sheetX(700,1080,1.0,0.04,'YENİ KONTRAT',['','MADDE 8:','Kiracı istediği','kadar tablo','asar. 🖼️'],{tc:'#1f7a3a',sig:prog(T,w,w+1.5)});x.restore();
+ B('YENİ KONTRATA MADDE ✍️',290,82,'#fff',t);if(T>w-0.15)bigText('"İSTEDİĞİ KADAR TABLO!"',540,410,80,YEL,PP(T,10,'Kiracı'),-0.03);}});
+// 11 soru
+sc.push({a:mid(11),f(t,T){aptWall();x.save();zoom(540,950,1.05+0.04*t);framesFloor(540,1350,0.8);ogul(540,860,170,{smile:0.7});x.restore();
+ B('SİZİN EV SAHİBİNİZ DE',290,86,'#fff',t);B('DELİK SAYAR MI? 👇',410,95,YEL,t,0.3);}});
+sc.push({a:en(11)+0.1,noCap:true,f(t,T){aptWall({dark:true});bigText('TAKİP ET',540,600,150,YEL,prog(t,0,0.25),-0.04);eyesIcon(540,820,1.0,T);followBtn(540,1000,T,1.3*back(prog(t,0.15,0.45)));}});
+setup(sc,TIM,en(11)+0.1+1.5);
+</script></body></html>

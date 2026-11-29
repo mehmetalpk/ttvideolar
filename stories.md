@@ -104,3 +104,9 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-11-28 | Yengem kına gecesinde dansları puanladı (Yengemin Kına Jürisi) [Part 1] | özgün | komedi/seri | İrem | 35.6 sn | 17:00 | 6044097714185783571 | hat B
 - 2026-11-28 | Kınada bütün masalara puan kartı dağıttım (Yengemin Kına Jürisi) [Part 2] | özgün | komedi/seri | İrem | 28.6 sn | 19:00 | 604916739811328295 | hat B
 - 2026-11-28 | Kınada bütün salon yengeme puan verdi (Yengemin Kına Jürisi) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 34.1 sn | 21:00 | -2533569238219796915 | hat B
+- 2026-11-29 | Ev sahibim duvara çivi çakmayı yasakladı (Ev Sahibimin Çivi Yasağı) [Part 1] | özgün | komedi/seri | Emrullah | 36.4 sn | 10:30 | -7219742868409987970 | hat A
+- 2026-11-29 | Ev sahibim benim evime dokuz çivi çaktı (Ev Sahibimin Çivi Yasağı) [Part 2] | özgün | komedi/seri | Emrullah | 37.4 sn | 11:30 | -7235820351222037613 | hat A
+- 2026-11-29 | Ev sahibim kendi kontratına 1.800 lira borçlandı (Ev Sahibimin Çivi Yasağı) [Part 3 FİNAL] | özgün | komedi/seri | Emrullah | 37.7 sn | 15:30 | 8781074546369711484 | hat A
+- 2026-11-29 | Halam ortak yazlığın bütün yazını kendine yazdı (Halamın Yazlık Takvimi) [Part 1] | özgün | komedi/seri | İrem | 37.9 sn | 17:00 | -2685520763890414504 | hat B
+- 2026-11-29 | Halamın kuralıyla yazlığa babaannemi yazdım (Halamın Yazlık Takvimi) [Part 2] | özgün | komedi/seri | İrem | 35.0 sn | 18:00 | -3680977464330468149 | hat B
+- 2026-11-29 | Halamı yazlığın kapısında babaannem karşıladı (Halamın Yazlık Takvimi) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 33.4 sn | 22:00 | 8089765492028359225 | hat B

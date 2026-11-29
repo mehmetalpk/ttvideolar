@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../lib.js"></script><script src="../common.js"></script><script src="../extra.js"></script><script src="../helpers_final.js"></script><script src="../p23.js"></script><script src="../p4x.js"></script><script src="../p56.js"></script><script src="../p78.js"></script><script src="../tuv.js"></script><script src="../s3.js"></script><script src="../hoca.js"></script><script src="../amca.js"></script><script src="../d19.js"></script><script src="../kar.js"></script><script src="../t20.js"></script><script src="../d21.js"></script><script src="../cop.js"></script><script src="../d23.js"></script><script src="../d24.js"></script><script src="../d25.js"></script><script src="../d26.js"></script><script src="../d27.js"></script><script src="../d28.js"></script><script src="../d29.js"></script><script src="timing.js"></script>
+<script>
+TIM=TIMDATA;
+const st=i=>TIM[i].s, en=i=>TIM[i].e, mid=i=>(en(i-1)+st(i))/2;
+const W2=(si,w)=>wt(si,w);
+const PP=(T,si,w)=>prog(T,wt(si,w)-0.1,wt(si,w)+0.15);
+const B=(tx,y,sz,col,t,d=0)=>bigText(tx,540,y,sz,col,prog(t,d,d+0.2),-0.03);
+const sc=[];
+function occ(si,w,k){const ws=TIM[si].w.filter(q=>q[0].toLowerCase().includes(w));return (ws[k]||ws[ws.length-1])[1];}
+// 0 HOOK
+sc.push({a:0,f(t,T){x.save();shake(t,0,1.0,5);seaBg(T);x.save();zoom(540,1000,1.04+0.04*t);umbrellaB(870,1250,0.8);fusun(500,1060,170,{smile:0.7,brow:0.3,fan:T});x.restore();x.restore();vignette(0.3);
+ hook([['HALAM ORTAK',110,'#fff'],['YAZLIĞIN BÜTÜN YAZINI',86,'#fff'],['KENDİNE YAZDI! ☀️',110,YEL]],250);copBadge(t,1);}});
+// 1 takvim aile grubunda
+sc.push({a:mid(1),f(t,T){const w=W2(1,'aile');yazlikFront(T,{morning:1});x.save();zoom(540,1000,1.0+0.03*t);if(T>w-0.1)phoneUI(540,1180,0.95*back(PP(T,1,'aile')),'SÜLALE ☀️',[{n:'Füsun Hala',t:'📅 YAZLIK TAKVİMİ|güncellendi!',p:1,nc:'#ff9a5a'}],T);x.restore();
+ B('DEDEMDEN KALAN YAZLIK 🏖️',290,82,'#fff',t);if(T>w-0.15)bigText('TAKVİM AİLE GRUBUNDA 📱',540,410,80,YEL,PP(T,1,'aile'),-0.03);}});
+// 2 Füsun x3
+sc.push({a:mid(2),f(t,T){radial(540,900,1300,'#2a6a9a','#04101a');const ps=[0,1,2].map(k=>prog(T,occ(2,'füsun',k)-0.1,occ(2,'füsun',k)+0.2));x.save();zoom(540,980,1.0+0.03*t);calWall(540,990,0.85,['FÜSUN','FÜSUN','FÜSUN'],{p:ps,nsz:80});x.restore();
+ B('HAZİRAN, TEMMUZ, AĞUSTOS',290,76,'#fff',t);if(ps[2]>0)bigText('HEPSİ FÜSUN! 😤',540,410,105,'#ff5a5a',ps[2],-0.03);}});
+// 3 önce büyükler
+sc.push({a:mid(3),f(t,T){const w=W2(3,'Büyüğe');radial(540,900,1300,'#6a3a1a','#140804');x.save();zoom(540,920,1.06+0.04*t);fusun(540,940,200,{angry:0.5,mouthOpen:0.3+0.3*Math.abs(Math.sin(T*9)),fan:T});x.restore();
+ B('"ÖNCE BÜYÜKLER!"',290,105,'#fff',t);if(T>w-0.15)bigText('"BÜYÜĞE SAYGI!" ☝️',540,410,100,YEL,PP(T,3,'Büyüğe'),-0.03);}});
+// 4 izin temmuz, 4 yıl
+sc.push({a:mid(4),f(t,T){const w=W2(4,'Dört');radial(540,900,1300,'#2a3a5a','#04060f');x.save();zoom(540,920,1.05+0.04*t);kiz(540,900,200,{sad:0.7,lookDown:1});x.restore();
+ B('İZNİM HEP TEMMUZDA 📅',290,88,'#fff',t);if(T>w-0.15)bigText('4 YILDIR DENİZ YOK! 😢',540,410,88,'#ff5a5a',PP(T,4,'Dört'),-0.03);}});
+// 5 eylülde gel
+sc.push({a:mid(5),f(t,T){const w=W2(5,'soğuk');seaBg(T,{cold:true});x.save();zoom(540,950,1.05+0.04*t);fusun(540,960,190,{smile:0.6,brow:0.4,mouthOpen:0.3,fan:T});x.restore();
+ B('"EYLÜLDE GEL KIZIM" 🍂',290,90,'#fff',t);if(T>w-0.15)bigText('"DENİZ SOĞUK AMA OLSUN" 🥶',540,410,76,YEL,PP(T,5,'soğuk'),-0.03);}});
+// 6 annem babam
+sc.push({a:mid(6),f(t,T){const w=W2(6,'Babam');homeBay();x.save();zoom(540,950,1.0+0.04*t);anneB(310,960,150,{sad:0.4,lookDown:1});babaB(770,960,150,{brow:0.4,mouthOpen:T>w?0.3:0});x.restore();
+ B('ANNEM SESSİZ 🤐',290,100,'#fff',t);if(T>w-0.15)bigText('BABAM: "KÜSMESİN"',540,410,96,YEL,PP(T,6,'Babam'),-0.03);}});
+// 7 peki hala
+sc.push({a:mid(7),f(t,T){const w=W2(7,'Kural');radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,900,1.06+0.04*t);kiz(540,880,200,{smile:0.35,eyeOpen:0.6,brow:-0.2});x.restore();
+ B('"PEKİ HALA." 😌',290,105,'#fff',t);if(T>w-0.15)bigText('"KURAL ÖNCE BÜYÜKLER?"',540,410,84,YEL,PP(T,7,'Kural'),-0.03);}});
+// 8 tabii
+sc.push({a:mid(8),f(t,T){const w=W2(8,'saygı');radial(540,900,1300,'#6a5a1a','#141004');x.save();zoom(540,920,1.06+0.05*t);fusun(540,940,200,{smile:0.9,brow:0.5,mouthOpen:0.4,fan:T});x.restore();
+ B('"TABİİ!" 😎',290,115,'#fff',t);if(T>w-0.15)bigText('"EN BÜYÜĞE SAYGI!" 👑',540,410,92,YEL,PP(T,8,'saygı'),-0.03);}});
+// 9 aile ağacı
+sc.push({a:mid(9),f(t,T){radial(540,900,1300,'#2a5a3a','#040e08');x.save();zoom(540,950,0.95+0.04*t);familyTree(540,950,0.85,prog(t,0.1,1.4),T);x.restore();
+ B('GÜLÜMSEDİM 😏',290,100,'#fff',t);B('AİLE AĞACINI AÇTIM 🌳',410,88,YEL,t,0.3);}});
+// 10 babaanneyi aradım
+sc.push({a:mid(10),f(t,T){radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,1000,1.0+0.04*t);ringWaves(540,1000,1,T);spkPhone(540,1050,1.4,T,'BABAANNEM 👵',false,Math.sin(T*30)*0.03);x.restore();
+ B('SONRA BABAANNEMİ',290,100,'#fff',t);B('ARADIM 📞',410,110,YEL,t,0.3);}});
+// 11 denize gitmek ister misin
+sc.push({a:mid(11),f(t,T){seaBg(T);x.save();zoom(540,950,1.0+0.05*t);kiz(320,960,160,{smile:0.8});hatice(790,960,150,{smile:0.5,eyeBig:1.2,brow:0.5});x.restore();
+ B('"BABAANNE, BU YAZ',290,92,'#fff',t);B('DENİZE GİTMEK İSTER MİSİN?" 🏖️',410,70,YEL,t,0.3);}});
+sc.push({a:en(11)+0.1,noCap:true,f(t,T){devamiSaat(t,T,'PART 2 • 18:00 👀','1 SAAT SONRA',()=>{seaBg(T);x.fillStyle='rgba(0,0,0,0.25)';x.fillRect(0,0,W,H);});}});
+setup(sc,TIM,en(11)+0.1+3.4);
+</script></body></html>

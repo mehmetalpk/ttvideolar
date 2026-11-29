@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../lib.js"></script><script src="../common.js"></script><script src="../extra.js"></script><script src="../helpers_final.js"></script><script src="../p23.js"></script><script src="../p4x.js"></script><script src="../p56.js"></script><script src="../p78.js"></script><script src="../tuv.js"></script><script src="../s3.js"></script><script src="../hoca.js"></script><script src="../amca.js"></script><script src="../d19.js"></script><script src="../kar.js"></script><script src="../t20.js"></script><script src="../d21.js"></script><script src="../cop.js"></script><script src="../d23.js"></script><script src="../d24.js"></script><script src="../d25.js"></script><script src="../d26.js"></script><script src="../d27.js"></script><script src="../d28.js"></script><script src="../d29.js"></script><script src="timing.js"></script>
+<script>
+TIM=TIMDATA;
+const st=i=>TIM[i].s, en=i=>TIM[i].e, mid=i=>(en(i-1)+st(i))/2;
+const W2=(si,w)=>wt(si,w);
+const PP=(T,si,w)=>prog(T,wt(si,w)-0.1,wt(si,w)+0.15);
+const B=(tx,y,sz,col,t,d=0)=>bigText(tx,540,y,sz,col,prog(t,d,d+0.2),-0.03);
+const sc=[];
+function wallItems(n,T,noRail){if(n>=1){mirrorK(230,700,0.75);nailHead(230,560,1);}if(n>=2){wallClock(820,640,0.8,10,10);nailHead(820,540,1);}if(n>=3){kiralik(540,880,0.85);nailHead(540,795,1);}
+ if(n>=4&&!noRail){curtainRail(540,590,0.9);}if(n>=6){shelfK(820,1000,0.9);}if(n>=8){shelfK(250,1020,0.8);}if(n>=9){feritPhoto(540,1130,0.75);}}
+function counter(n,p,col){x.save();x.translate(900,1500);const k=back(p);x.scale(k,k);x.fillStyle=col||'#d42a2a';x.beginPath();x.arc(0,0,110,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=10;x.stroke();x.font=`900 120px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.fillText(String(n),0,8);x.restore();}
+// 0 HOOK
+sc.push({a:0,f(t,T){x.save();shake(t,0,1.0,5);aptWall();x.save();zoom(540,950,1.0+0.03*t);x.translate(0,180);wallItems(9,T,true);x.translate(0,-180);ferit(260,1350,120,{smile:0.8,brow:0.4});hammer(430,1530,0.7,0.3);x.restore();counter(9,1);vignette(0.3);
+ hook([['EV SAHİBİM',110,'#fff'],['BENİM EVİME',105,'#fff'],['9 ÇİVİ ÇAKTI! 🔨',110,YEL]],250);copBadge(t,2);}});
+// 1 özet
+sc.push({a:mid(1),f(t,T){const w=W2(1,'iki');radial(540,900,1300,'#3a4a5a','#0a0e14');x.save();zoom(540,1000,1.0+0.04*t);contract(540,1000,1.2,-0.04,3);if(T<w-0.1)cross(540,1000,2.2);x.restore();
+ B('KİRACIYA ÇİVİ YASAKTI ❌',290,82,'#fff',t);if(T>w-0.15)bigText('2 ESKİ DELİĞE BİLE CEZA!',540,410,80,'#ff5a5a',PP(T,1,'iki'),-0.03);}});
+// 2 ayna 1
+sc.push({a:mid(2),f(t,T){const w=W2(2,'Tak');x.save();shake(T,w,w+0.4,9);aptWall();x.save();zoom(540,900,1.15);if(T>w-0.1)wallItems(1,T);else{mirrorK(230,700,0.75*prog(t,0,0.4));}ferit(640,1180,150,{smile:0.6,mouthOpen:0.3});hammer(860,1050,1.0,-0.6+Math.sin(T*14)*0.4);x.restore();x.restore();
+ B('ÖNCE KOCAMAN AYNA 🪞',290,86,'#fff',t);if(T>w-0.15){bigText('TAK TAK!',540,420,120,YEL,PP(T,2,'Tak'),-0.05);counter(1,PP(T,2,'Bir'));}}});
+// 3 saat + kiralık
+sc.push({a:mid(3),f(t,T){const w=W2(3,'KİRALIK');aptWall();x.save();zoom(540,900,1.1);wallItems(T>w-0.1?3:2,T);ferit(300,1300,130,{smile:0.6});x.restore();counter(T>w-0.1?3:2,1);
+ B('DUVAR SAATİ ⏰',290,95,'#fff',t);if(T>w-0.15)bigText('"KİRALIK" PANOSU!',540,410,95,'#ff5a5a',PP(T,3,'KİRALIK'),-0.03);}});
+// 4 perde rayı raflar sekiz
+sc.push({a:mid(4),f(t,T){const w=W2(4,'sekiz');aptWall();x.save();zoom(540,900,1.0+0.03*t);wallItems(T>w-0.1?8:5,T);x.restore();counter(T>w-0.1?8:5,1);
+ B('PERDE RAYI, RAFLAR...',290,85,'#fff',t);if(T>w-0.15)bigText('8 ÇİVİ!',540,410,130,YEL,PP(T,4,'sekiz'),-0.03);}});
+// 5 kendi fotoğrafı 9
+sc.push({a:mid(5),f(t,T){const w=W2(5,'Dokuz');aptWall();x.save();zoom(540,1130,1.0+0.25*prog(t,0,2.0));wallItems(9,T);x.restore();if(T>w-0.1)counter(9,PP(T,5,'Dokuz'));
+ B('EN SON KENDİ FOTOĞRAFI 🖼️',290,74,'#fff',t);if(T>w-0.15)bigText('9 ÇİVİ! 😳',540,410,120,'#ff5a5a',PP(T,5,'Dokuz'),-0.03);}});
+// 6 fotoğraf + defter
+sc.push({a:mid(6),f(t,T){const w=W2(6,'deftere');radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,950,1.0+0.04*t);if(T<w-0.1){ogul(540,880,190,{smile:0.3,eyeOpen:0.6});photoPhone(820,1250,0.9,0.15,()=>{mirrorK(0,-40,0.6);},'📸 ÇİVİ 1');flash(T,w-1.5);}else{nailDefter(540,1000,1.1,-0.04,Math.min(9,1+Math.floor((T-w)*8)));}x.restore();
+ B('HER ÇİVİ: 1 FOTOĞRAF 📸',290,82,'#fff',t);if(T>w-0.15)bigText('DEFTERE 1 ÇENTİK ✍️',540,410,88,YEL,PP(T,6,'deftere'),-0.03);}});
+// 7 kural mı olur
+sc.push({a:mid(7),f(t,T){radial(540,900,1300,'#5a2a2a','#140606');x.save();zoom(540,900,1.06+0.05*t);ferit(540,900,210,{smile:0.9,mouthOpen:0.3+0.3*Math.abs(Math.sin(T*9)),brow:0.4});x.restore();
+ B('"EV SAHİBİNE',290,100,'#fff',t);B('KURAL MI OLUR?" 😏',410,95,YEL,t,0.3);}});
+// 8 teslim günü
+sc.push({a:mid(8),f(t,T){const w=W2(8,'Nazan');aptWall();x.save();zoom(540,950,1.0+0.03*t);wallItems(9,T);x.fillStyle='rgba(0,0,0,0.15)';x.fillRect(0,0,W,H);salonCrowd(1250,110,{});x.restore();
+ B('TESLİM GÜNÜ 🔑',290,100,'#fff',t);if(T>w-0.15)bigText('SALON KALABALIK 👥',540,410,92,YEL,PP(T,8,'Nazan'),-0.03);}});
+// 9 400 lira kesiyorum
+sc.push({a:mid(9),f(t,T){const w=W2(9,'Dört');aptWall({holes:[[300,640],[760,600]]});x.save();zoom(540,950,1.05+0.04*t);ferit(560,960,180,{smile:0.7,brow:0.3,look:-1});magnifier(300,700,0.8,-0.3);x.restore();
+ B('BÜYÜTEÇLE ESKİ DELİKLER 🔍',290,74,'#fff',t);if(T>w-0.15)bigText('"400 LİRA KESİYORUM!"',540,410,86,'#ff5a5a',PP(T,9,'Dört'),-0.03);}});
+// 10 kontratı uzattım
+sc.push({a:mid(10),f(t,T){const w=W2(10,'uzattım');aptWall();x.save();zoom(540,950,1.0+0.04*t);nazan(320,900,160,{look:1,brow:0.3});const p=prog(T,w-0.2,w+0.4);contract(820-p*180,1150,0.75,0.1-p*0.1,0);x.restore();
+ B('KONTRATI AÇTIM 📜',290,95,'#fff',t);if(T>w-0.15)bigText('NAZAN HANIM\'A UZATTIM',540,410,80,YEL,PP(T,10,'uzattım'),-0.03);}});
+// 11 yedinci madde
+sc.push({a:mid(11),f(t,T){radial(540,900,1300,'#4a3a2a','#0e0a04');x.save();zoom(540,950,1.0+0.12*prog(t,0,2.0));ogul(280,880,150,{smile:0.4,eyeOpen:0.6,brow:-0.2});ferit(800,880,150,{eyeBig:1.3,mouthOpen:0.4,brow:0.6});contract(540,1350,0.7,-0.03,[3]);x.restore();vignette(0.5);
+ B('"YEDİNCİ MADDEYİ',290,95,'#fff',t);B('SİZ OKUR MUSUNUZ?" 📜',410,88,YEL,t,0.3);}});
+sc.push({a:en(11)+0.1,noCap:true,f(t,T){devamiSaat(t,T,'FİNAL • 15:30 👀','BUGÜN',()=>{aptWall({dark:true});});}});
+setup(sc,TIM,en(11)+0.1+2.6);
+</script></body></html>
