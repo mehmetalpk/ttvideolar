@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 02:02 | mehmetalp | KARAR (Soru 14): hesaplar kurulur kurulmaz üretim tek seferde diğer hesaba taşınır (kademe yok; Claude notu: 03:55 yedek görevleri ilk günlerde açık kalsın). Sıradaki soru: gelir hedefi hangi hesaplardan beklenecek (İngilizce mi, Redditsel mi).
 - 2026-11-30 01:56 | mehmetalp | KARAR (Soru 13): 30. gün kontrol noktası (her İngilizce hesap, TikTok): 1.000+ takipçi ve medyan izlenme ≥5K → ölçekle (video artır, YouTube'a yönel); 300–1.000 takipçi → 2 hafta daha sürdür, kalıbı değiştir; 300 altı ve medyan <1K → hesabı kapat, slotu yeni nişe ver. Sıradaki soru: üretimin taşınma sırası (kademe).
 - 2026-11-30 01:50 | mehmetalp | Kullanıcı ilk niş araştırmasını beğenmedi (Etimoloji/Psikoloji dahil elendi) ve daha derin/uzun araştırma istedi. Claude 2. tur araştırmayı arka planda başlattı: 20–25 aday niş → 10–12 → en az 4–5 küçük/yeni hesap ölçümü, puan matrisi, YouTube Shorts uygunluğu, doğrulama turu; hariç: Story/History/Geography/etimoloji/psikoloji/uzay/hayvan/quiz/optik illüzyon. +2 hesap nişi bu sonuca bağlı. Sorgulama sürüyor.
 - 2026-11-30 01:40 | mehmetalp | KARAR (Soru 12): Story hesabı günde 3 video = Redditsel usulü günde 1 adet 3 partlık seri; diğer 4 İngilizce hesap günde 2 video. Günlük toplam: İngilizce 11 + Redditsel 6 + 4 küçük Türkçe 4 ≈ 21 video. Sıradaki soru: +2 hesap nişleri (Etimoloji + Psikoloji önerisi).
