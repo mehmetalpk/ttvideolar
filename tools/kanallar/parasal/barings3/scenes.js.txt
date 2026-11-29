@@ -1,0 +1,23 @@
+function bankB(cx,base,s,lbl){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#d8dee6';x.fillRect(-170,-300,340,300);x.fillStyle='#9aa4b0';x.beginPath();x.moveTo(-200,-300);x.lineTo(0,-400);x.lineTo(200,-300);x.fill();x.fillStyle='#b8c0ca';for(let i=0;i<4;i++)x.fillRect(-140+i*80,-260,36,230);x.fillStyle='#1c2430';x.font=`900 44px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(lbl,0,-330);x.restore();}
+function trader(cx,base,s,col,t){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=col;x.beginPath();x.moveTo(-60,0);x.lineTo(-52,-200);x.quadraticCurveTo(0,-236,52,-200);x.lineTo(60,0);x.fill();x.fillStyle='#111';x.beginPath();x.arc(0,-262,44,0,7);x.fill();x.strokeStyle=col;x.lineWidth=18;x.beginPath();x.moveTo(50,-190);x.lineTo(110,-260-Math.abs(Math.sin(t*6))*40);x.stroke();x.restore();}
+function screenB(cx,cy,w,h,t,down){x.fillStyle='#0a0f0a';rr(cx-w/2,cy-h/2,w,h,16);x.fill();x.strokeStyle='#444';x.lineWidth=8;rr(cx-w/2,cy-h/2,w,h,16);x.stroke();x.strokeStyle=down?'#ff4d4d':'#5fe08a';x.lineWidth=8;x.beginPath();for(let i=0;i<=20;i++){const px=cx-w/2+20+i*(w-40)/20;const v=Math.sin(i*1.3+t*2)*0.15+(down?i/20:-i/20)*0.6;x.lineTo(px,cy+v*h*0.5);}x.stroke();}
+function ledger(cx,cy,s,txt,p){x.save();x.translate(cx,cy);x.scale(s,s);x.globalAlpha=cl(p*2);x.fillStyle='#f4ecd8';rr(-300,-200,600,400,10);x.fill();x.fillStyle='#c1121f';x.font=`900 110px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,0,-60);x.fillStyle='#999';for(let i=0;i<4;i++)x.fillRect(-240,40+i*36,480,8);x.restore();}
+function crown(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#ffd23f';x.beginPath();x.moveTo(-120,60);x.lineTo(-120,-40);x.lineTo(-60,10);x.lineTo(0,-70);x.lineTo(60,10);x.lineTo(120,-40);x.lineTo(120,60);x.fill();x.fillStyle='#c1121f';for(const ox of [-60,0,60]){x.beginPath();x.arc(ox,35,12,0,7);x.fill();}x.restore();}
+function lossBar(p,cy){const w=860;x.fillStyle='#2a2a2a';rr(110,cy-40,w,80,40);x.fill();x.fillStyle='#ff4d4d';rr(110,cy-40,Math.max(80,w*cl(p)),80,40);x.fill();}
+function poundCoin(cx,cy,r,t){x.save();x.translate(cx,cy);x.scale(Math.abs(Math.cos(t*2))*0.3+0.7,1);x.fillStyle='#e6b800';x.beginPath();x.arc(0,0,r,0,7);x.fill();x.strokeStyle='#8a6a00';x.lineWidth=r*0.08;x.beginPath();x.arc(0,0,r*0.85,0,7);x.stroke();x.fillStyle='#8a6a00';x.font=`900 ${r*1.1}px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('£1',0,6);x.restore();}
+// 0 kanca
+shot(0,0,t=>{bgMoney();bankB(330,1040,1.0,'BARINGS');poundCoin(780,780,150,t);mapArrow(520,800,640,790,1,'#ffd23f');bigText('233 YILLIK BANKA',W/2,270,95,'#fff',1);bigText('1 STERLİNE',W/2,400,120,'#ffd23f',1);});
+// 1 26 şubat iflas
+shot(1,1,t=>{bgDoc('#2a1a1a','#0c0606');bankB(540,1040,1.1,'BARINGS');stampT('İFLAS',540,800,cl((t-0.8)*3),'#c1121f',140);yearStamp('1995','26 ŞUBAT',eOut(cl(t*2)),330);});
+// 2 ING 1 sterlin
+shot(2,2,t=>{bgMoney();bankB(330,1040,1.0,'BARINGS');poundCoin(780,780,120,t);badge(540,330,'HOLLANDALI ING','#ff7a00',t*3);if(t>2.6)badge(540,1400,'BÜTÜN BORÇLARIYLA','#c1121f',(t-2.6)*3);});
+// 3 Frankfurt havalimanı yakalandı
+shot(3,3,t=>{x.fillStyle=grad(0,H,['#6a8ab0','#2a3a50']);x.fillRect(0,0,W,H);x.fillStyle='#1a2a3a';x.fillRect(0,860,W,200);plane(540,600,1.3,0);trader(300,1040,1.4,'#e63946',t);sil(500,1040,1.5,'#1d2a4a');sil(140,1040,1.5,'#1d2a4a');badge(540,300,'FRANKFURT','#2a5cff',t*3);if(t>1.4)stampT('YAKALANDI',540,1400,cl((t-1.4)*3),'#c1121f',90);});
+// 4 6,5 yıl
+shot(4,4,t=>{x.fillStyle='#101218';x.fillRect(0,0,W,H);trader(540,1040,1.8,'#e8e4da',t);bars(t);bigText('6,5 YIL',W/2,330,170,'#ffd23f',back(cl(t*2.5)));badge(540,1400,'SİNGAPUR','#c1121f',(t-0.8)*3);});
+// 5 kontrolsüzlük
+shot(5,5,t=>{bgDoc('#1c2440','#070a14');ledger(540,640,1.1,'88888',1);x.save();x.globalAlpha=0.9;for(let i=0;i<3;i++){sil(240+i*300,1040,1.6,'#3a4a6a');}x.restore();const a=Math.sin(t*2);for(let i=0;i<3;i++){x.fillStyle='#111';x.fillRect(205+i*300,850,70,14);}stampT('KONTROL YOK',540,330,cl((t-0.6)*3),'#c1121f',96);});
+// 6 sence suç kimde
+shot(6,6,t=>{bgMoney();trader(300,1040,1.6,'#e63946',t);bankB(780,1040,0.9,'BARINGS');bigText('?',540,700,220,'#ffd23f',back(cl(t*2))*(1+0.05*Math.sin(t*6)));badge(300,330,'LEESON?','#e63946',(t-0.6)*3);badge(780,330,'BANKA?','#5b6cff',(t-1.2)*3);});
+// 7 outro
+shot(7,7,t=>outro(t,0,'#1c2430','#06080c'));
