@@ -1,0 +1,26 @@
+function lab(t){x.fillStyle=grad(0,H,['#2e5566','#0e1e26']);x.fillRect(0,0,W,H);x.fillStyle='#1a3440';x.fillRect(0,1000,W,H-1000);x.fillStyle='#fff';x.fillRect(0,980,W,24);}
+function drop(cx,cy,s,col='#c1121f'){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle=col;x.beginPath();x.moveTo(0,-90);x.bezierCurveTo(40,-30,60,0,60,30);x.arc(0,30,60,0,Math.PI);x.bezierCurveTo(-60,0,-40,-30,0,-90);x.fill();x.fillStyle='rgba(255,255,255,0.45)';x.beginPath();x.ellipse(-22,20,10,20,0.3,0,7);x.fill();x.restore();}
+function boss(cx,base,s,t){sil(cx,base,s,'#0a0a0a');x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#0a0a0a';x.beginPath();x.arc(0,-196,18,0,7);x.fill();x.beginPath();x.moveTo(-32,-150);x.quadraticCurveTo(-46,-110,-38,-80);x.lineTo(-30,-120);x.fill();x.restore();}
+function machine(cx,cy,s,t,bad){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#f4f6f8';rr(-170,-220,340,440,30);x.fill();x.fillStyle='#1a1a1a';rr(-120,-170,240,150,16);x.fill();x.fillStyle=bad?'#ff4d4d':'#5fe08a';x.font=`900 40px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(bad?'HATA':'OK',0,-95+Math.sin(t*4)*2);x.fillStyle='#ccd';rr(-80,40,160,110,12);x.fill();x.fillStyle='#333';x.font=`900 34px ${F}`;x.fillText('EDISON',0,190);x.restore();}
+function tube(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#ddd';rr(-24,-90,48,180,20);x.fill();x.fillStyle='#c1121f';rr(-20,0,40,86,16);x.fill();x.fillStyle='#5b6cff';x.fillRect(-30,-100,60,30);x.restore();}
+function pharmacy(cx,base,s){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#f4ece4';x.fillRect(-300,-360,600,360);x.fillStyle='#c1121f';x.fillRect(-300,-420,600,70);x.fillStyle='#fff';x.font=`900 50px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('ECZANE',0,-385);x.fillStyle='#9ac8e8';x.fillRect(-250,-310,200,200);x.fillRect(50,-310,200,200);x.fillStyle='#5a3418';x.fillRect(-50,-160,100,160);x.fillStyle='#2a9d8f';x.fillRect(-20,-470,40,110);x.fillRect(-55,-435,110,40);x.restore();}
+function cover(cx,cy,s,rot,title){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#ffd23f';x.fillRect(-260,-360,520,720);x.fillStyle='#111';x.font=`900 80px ${F}`;x.textAlign='center';x.fillText('DERGİ',0,-270);x.restore();x.save();x.translate(cx,cy);x.rotate(rot);boss(0,360*s,3.2*s,0);x.fillStyle='#fff';x.font=`900 ${48*s}px ${F}`;x.textAlign='center';x.fillText(title,0,250*s);x.restore();}
+function devBox(cx,cy,s,lbl){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#8a929c';rr(-140,-120,280,240,20);x.fill();x.fillStyle='#2a2f36';rr(-100,-90,200,90,10);x.fill();x.fillStyle='#fff';x.font=`900 34px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(lbl,0,70);x.restore();}
+function doc(cx,cy,s,rot,txt){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#f4f4f4';x.fillRect(-180,-240,360,480);x.fillStyle='#bbb';for(let i=0;i<8;i++)x.fillRect(-140,-150+i*42,280,12);x.fillStyle='#c1121f';x.font=`900 46px ${F}`;x.textAlign='center';x.fillText(txt,0,-180);x.restore();}
+function inspector(cx,base,s){sil(cx,base,s,'#1d2a4a');x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#ffd23f';x.fillRect(-30,-110,60,40);x.restore();}
+// 0 kanca 9 milyar -> 0
+shot(0,0,t=>{noir();const v=9*(1-eOut(cl((t-0.3)/1.8)));bigText(v.toFixed(1).replace('.',',')+' MİLYAR $',W/2,600,120,v<1?'#ff4d4d':'#5fe08a',1);x.strokeStyle='#ff4d4d';x.lineWidth=14;x.beginPath();const pp=eOut(cl(t/2));for(let i=0;i<=20*pp;i++){const px=160+i*38,py=760+(i/20)*240+Math.sin(i*1.7)*20;i?x.lineTo(px,py):x.moveTo(px,py);}x.stroke();bigText('9 MİLYAR $',W/2,270,110,'#fff',1);bigText('SIFIRA İNDİ',W/2,400,110,'#ff4d4d',1);});
+// 1 müfettişler ciddi sorunlar
+shot(1,1,t=>{lab(t);machine(700,700,1.0,t,true);inspector(300,1000,1.8);doc(300,560,0.5,0.05,'RAPOR');if(t>2)stampT('CİDDİ SORUN',540,330,cl((t-2)*3),'#c1121f',90);});
+// 2 2018 suçlama, kapandı
+shot(2,2,t=>{bgDoc('#22252c','#0a0b0e');doc(540,760,1.0,-0.05,'SUÇLAMA');yearStamp('2018','',eOut(cl(t*2)),350);if(t>2.6)stampT('KAPANDI',540,1400,cl((t-2.6)*3),'#c1121f',100);});
+// 3 2022 jüri suçlu
+shot(3,3,t=>{x.fillStyle=grad(0,H,['#3a2416','#120a06']);x.fillRect(0,0,W,H);x.fillStyle='#5a3a22';x.fillRect(140,820,800,240);people(6,540,820,1.2,'#1a1008',120);boss(540,1060,1.6,t);yearStamp('2022','OCAK · JÜRİ',eOut(cl(t*2)),350);if(t>2.4)stampT('SUÇLU',540,1400,cl((t-2.4)*3),'#c1121f',100);});
+// 4 11 yıl 3 ay
+shot(4,4,t=>{x.fillStyle='#4a5266';x.fillRect(0,0,W,H);boss(540,1040,2.2,t);bars(t);bigText('11 YIL 3 AY',W/2,330,140,'#ffd23f',back(cl(t*2.5)));});
+// 5 mayıs 2023 cezaevine
+shot(5,5,t=>{x.fillStyle=grad(0,H,['#5a6a8a','#1a2030']);x.fillRect(0,0,W,H);x.fillStyle='#8a8f98';x.fillRect(560,480,460,560);x.fillStyle='#3a3f48';x.fillRect(700,700,180,340);const k=eOut(cl(t/1.8));boss(200+500*k,1040,1.6,t);yearStamp('2023','MAYIS',eOut(cl(t*2)),350);});
+// 6 geriye dava dosyası
+shot(6,6,t=>{bgDoc('#22252c','#0a0b0e');doc(540,700,1.1,-0.04,'DAVA DOSYASI');drop(540,560,0.5,'rgba(193,18,31,0.8)');if(t>3.6)badge(540,1400,'PARA VERİR MİYDİN?','#2a9d8f',(t-3.6)*3);});
+// 7 outro
+shot(7,7,t=>outro(t,0,'#16161c','#050508'));

@@ -1,0 +1,26 @@
+function lab(t){x.fillStyle=grad(0,H,['#2e5566','#0e1e26']);x.fillRect(0,0,W,H);x.fillStyle='#1a3440';x.fillRect(0,1000,W,H-1000);x.fillStyle='#fff';x.fillRect(0,980,W,24);}
+function drop(cx,cy,s,col='#c1121f'){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle=col;x.beginPath();x.moveTo(0,-90);x.bezierCurveTo(40,-30,60,0,60,30);x.arc(0,30,60,0,Math.PI);x.bezierCurveTo(-60,0,-40,-30,0,-90);x.fill();x.fillStyle='rgba(255,255,255,0.45)';x.beginPath();x.ellipse(-22,20,10,20,0.3,0,7);x.fill();x.restore();}
+function boss(cx,base,s,t){sil(cx,base,s,'#0a0a0a');x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#0a0a0a';x.beginPath();x.arc(0,-196,18,0,7);x.fill();x.beginPath();x.moveTo(-32,-150);x.quadraticCurveTo(-46,-110,-38,-80);x.lineTo(-30,-120);x.fill();x.restore();}
+function machine(cx,cy,s,t,bad){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#f4f6f8';rr(-170,-220,340,440,30);x.fill();x.fillStyle='#1a1a1a';rr(-120,-170,240,150,16);x.fill();x.fillStyle=bad?'#ff4d4d':'#5fe08a';x.font=`900 40px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(bad?'HATA':'OK',0,-95+Math.sin(t*4)*2);x.fillStyle='#ccd';rr(-80,40,160,110,12);x.fill();x.fillStyle='#333';x.font=`900 34px ${F}`;x.fillText('EDISON',0,190);x.restore();}
+function tube(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#ddd';rr(-24,-90,48,180,20);x.fill();x.fillStyle='#c1121f';rr(-20,0,40,86,16);x.fill();x.fillStyle='#5b6cff';x.fillRect(-30,-100,60,30);x.restore();}
+function pharmacy(cx,base,s){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#f4ece4';x.fillRect(-300,-360,600,360);x.fillStyle='#c1121f';x.fillRect(-300,-420,600,70);x.fillStyle='#fff';x.font=`900 50px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('ECZANE',0,-385);x.fillStyle='#9ac8e8';x.fillRect(-250,-310,200,200);x.fillRect(50,-310,200,200);x.fillStyle='#5a3418';x.fillRect(-50,-160,100,160);x.fillStyle='#2a9d8f';x.fillRect(-20,-470,40,110);x.fillRect(-55,-435,110,40);x.restore();}
+function cover(cx,cy,s,rot,title){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#ffd23f';x.fillRect(-260,-360,520,720);x.fillStyle='#111';x.font=`900 80px ${F}`;x.textAlign='center';x.fillText('DERGİ',0,-270);x.restore();x.save();x.translate(cx,cy);x.rotate(rot);boss(0,360*s,3.2*s,0);x.fillStyle='#fff';x.font=`900 ${48*s}px ${F}`;x.textAlign='center';x.fillText(title,0,250*s);x.restore();}
+function devBox(cx,cy,s,lbl){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#8a929c';rr(-140,-120,280,240,20);x.fill();x.fillStyle='#2a2f36';rr(-100,-90,200,90,10);x.fill();x.fillStyle='#fff';x.font=`900 34px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(lbl,0,70);x.restore();}
+function doc(cx,cy,s,rot,txt){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#f4f4f4';x.fillRect(-180,-240,360,480);x.fillStyle='#bbb';for(let i=0;i<8;i++)x.fillRect(-140,-150+i*42,280,12);x.fillStyle='#c1121f';x.font=`900 46px ${F}`;x.textAlign='center';x.fillText(txt,0,-180);x.restore();}
+function inspector(cx,base,s){sil(cx,base,s,'#1d2a4a');x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#ffd23f';x.fillRect(-30,-110,60,40);x.restore();}
+// 0 kanca
+shot(0,0,t=>{lab(t);machine(320,720,1.0,t,true);devBox(780,720,1.1,'BAŞKA CİHAZ');mapArrow(450,600,660,600,eOut(cl(t/1.2)),'#ffd23f');bigText('MUCİZE MAKİNE',W/2,270,105,'#fff',1);bigText('ÇALIŞMIYORDU',W/2,400,110,'#c1121f',1);});
+// 1 çalışanlar başka firmaların cihazlarını gördü
+shot(1,1,t=>{lab(t);for(let i=0;i<3;i++)devBox(220+i*320,760,0.9*back(cl((t-i*0.4)*2.5)),'TADİLATLI');badge(540,330,'BAŞKA FİRMALARIN CİHAZI','#c1121f',(t-0.3)*3);});
+// 2 Edison hatalı
+shot(2,2,t=>{lab(t);machine(540,700,1.3,t,Math.floor(t*3)%2===0);for(let i=0;i<3;i++)if(t>0.6+i*0.6)stampX(220+i*300,1400,0.6,cl((t-0.6-i*0.6)*3));bigText('SIK SIK HATA',W/2,290,110,'#c1121f',back(cl(t*2.5)));});
+// 3 gizlilik sözleşmesi, avukatlar
+shot(3,3,t=>{bgDoc('#22252c','#0a0b0e');doc(380,720,1.0,-0.08,'GİZLİLİK');for(let i=0;i<3;i++)sil(680+i*130,1040,1.6,'#0a0a10');stampT('SUS!',540,330,cl((t-0.6)*3),'#c1121f',110);if(t>2.4)badge(540,1400,'AVUKATLAR','#6a7480',(t-2.4)*3);});
+// 4 Tyler Shultz konuştu
+shot(4,4,t=>{bgDoc('#3a4a6a','#101420');sil(540,1040,2.4,'#5fd3a0');sbubble(540,420,520,160,'BU YANLIŞ!',eOut(cl(t*2)),80);badge(540,1400,'TYLER SHULTZ','#2a9d8f',(t-0.8)*3);});
+// 5 Ekim 2015 WSJ Carreyrou
+shot(5,5,t=>{bgDoc('#2a2016','#0c0906');newspaper(540,800,0.6,-0.04+Math.sin(t*2)*0.015,'THERANOS?');yearStamp('2015','EKİM',eOut(cl(t*2)),330);});
+// 6 yalanladı, müfettişler kapıda
+shot(6,6,t=>{lab(t);x.fillStyle='#e8eef2';x.fillRect(380,520,320,480);x.fillStyle='#5a3418';x.fillRect(420,560,240,440);for(let i=0;i<3;i++)inspector(150+i*120,1000,1.5);bigText('YALANLADI',W/2,290,110,'#fff',back(cl(t*2.5)));if(t>1.8)badge(540,1400,'MÜFETTİŞLER KAPIDA','#c1121f',(t-1.8)*3);});
+// 7 outro
+shot(7,7,t=>outro(t,3,'#16161c','#050508'));
