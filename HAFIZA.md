@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 00:44 | mehmetalp | Uzun vadeli plan için grill-me sorgulamasına kaldığı yerden devam (hedef ve getiri yolu 29.11'de alınmıştı: YouTube uzun+short, marka sponsoru, affiliate; yasal yoldan). Sıradaki soru: hedefe ulaşma süresi (3/6/12 ay). Kararlar bitince plan özeti yazılacak.
 - 2026-11-29 23:53 | mehmetalp | Üretici hesap 30.11 paketini yine güncelledi: surum 3 (altyazı düzeltmesi, commit b6e900b, süreler aynı 32–38 sn). Claude kareleri kontrol etti (altyazı balonu yüzleri örtmüyor, Türkçe harfler doğru) ve Metricool'daki 6 gönderinin medyasını updateScheduledPost ile v3'e çevirdi (saat/metin aynı; yeni dosyalar yüklendi). uretici_gelen.md'ye surum 3 satırları eklendi, 02:41 alıcı görev tekrar planlamaz.
 - 2026-11-29 23:20 | planlama (otomatik) | Alıcı görev medya 8f6c4d3'ten 30.11 A+B (surum 2) paketini aldı; kontrol temiz (6 MP4 1080x1920, 32–38 sn, t=0 kanca/PART rozeti/filigran okunur, saatler tabloyla aynı, P3'lerde Hikâyeni gönder satırı) → 6 video Metricool'a planlandı (TT+IG+YT, medya static.metricool'a işlendi). uretici_gelen.md oluşturuldu; iki seri Kullanıldı'ya taşındı.
 - 2026-11-29 23:14 | mehmetalp | Üretici hesap 23:07'de 30.11 paketini surum 2 + tr_fix:true olarak itti (commit 8f6c4d3; A/B 3'er MP4 1080x1920, 32–38 sn, kare kontrolü temiz: Türkçe harfler doğru, yüzler altyazıyla örtülmüyor). Claude kontrol etti, 30.11 slotları boştu; alıcı görevi tetikledi (planlama sürüyor). Doğrulama 23:26'da.
