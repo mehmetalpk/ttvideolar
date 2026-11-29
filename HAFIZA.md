@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 01:15 | mehmetalp | KARAR (Soru 9): Türkçe hesaplardan KALACAKLAR: Redditsel, Motivasyonel, İslamik, Osmanlısal, Yemeksel. KAPATILACAKLAR: Psikolojik, Kriminal, Parasal, Sanatsal, Sporsal. Kapatma yeni İngilizce hesaplar açıldığı gün tek seferde; Claude kapatılacak hesapların planlı videolarını Metricool'dan temizler, kalan stoğu arşivler (sosyal hesapları silmek/Metricool markasını kaldırmak kullanıcıdadır). Sıradaki soru: kalan 4 küçük Türkçe hesabın ve 5 İngilizce hesabın üretimi kimde.
 - 2026-11-30 01:10 | mehmetalp | Büyüme sorgulaması Soru 8 cevabı: +2 hesap nişi için TikTok araştırması ARKA PLANDA hemen başlatıldı (A ölçütleri: yüzsüz, ≤40 sn, İngilizce pazar, son 30–60 günde büyüyen küçük hesaplar, düşük telif riski; Story/Tarih/Geography ile çakışmayan); çıktı 5 aday + 2 öneri. Sorgulama araştırmayı beklemeden sürüyor.
 - 2026-11-30 01:06 | mehmetalp | Büyüme sorgulaması Soru 7 cevabı: hesap açma kullanıcı + arkadaş bölüşür (A); Claude Story/Tarih/Geography için kullanıcı adı adayları hazırlar (müsaitlik kontrolü yapılmadı). Sıradaki soru: +2 hesap için Claude in Chrome TikTok niş araştırması (ölçüt).
 - 2026-11-30 01:03 | mehmetalp | Büyüme sorgulaması Soru 6 cevabı: yeni İngilizce hesaplar TikTok + Instagram + YouTube Shorts'ta yayın yapacak (A). Hesapları kimin açacağı ve kullanıcı adları henüz belirsiz; sıradaki soru bu.
