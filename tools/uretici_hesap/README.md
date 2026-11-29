@@ -1,0 +1,93 @@
+# Üretici hesap devri (29 Kas 2026)
+
+Video üretimi ikinci bir Claude hesabına taşınıyor. Bu belge iki taraf için de protokoldür. Depo herkese açık: API anahtarı, e-posta adresi ve kazanç rakamı BURAYA YAZILMAZ.
+
+## Roller
+- **Üretici hesap (yeni):** hikâyeyi yazar, sesi üretir, videoyu çizer, günün "paketini" Gmail ile teslim eder. Metricool'a DOKUNMAZ.
+- **Planlama hesabı (bu depoyu yöneten):** paketi alır, kontrol eder, Metricool'a planlar, stok/hafıza/kuralları tutar, haftalık analizi yapar.
+
+## Günlük döngü
+1. Üretici, YARININ (ya da ertesi günün) paketini hazırlar: 2 hat × 3 part = 6 video + 2 manifest.
+2. Teslim: hat başına 1 e-posta (aşağıda). En geç 02:30 (Türkiye saati) — planlama tarafı 02:41'de ve 21:13'te posta kutusuna bakar.
+3. Planlama tarafı planlar. Yedek: 03:55 görevi, o gün için bir hattın hiçbir slotu doluysa o hattı eski usulle kendi üretir (havuz.md üst notu).
+4. Geç kalan paket: yayın saati geçmiş part PLANLANMAZ (seste "on bir buçukta" gibi saat söyleniyor; saat kaydırmak yanlış bilgi olur); o hat için kullanıcıya bildirilir.
+
+## Her gün üretilecek (FORMAT 5)
+| Hat | P1 | P2 | P3 (FİNAL) |
+|---|---|---|---|
+| A | 10:30 | 11:30 | 15:30 |
+| B | 17:00 | 18:00 | 22:00 |
+
+- Her hat bir 3 partlık seridir; aynı gün başlar ve biter. İki hat aynı gün FARKLI mekânda geçer. 3 seriden 1'i İrem sesiyle (diğerleri Emrullah).
+- **Outro (~2 sn), hem seste hem ekranda:**
+  - A hattı: P1 ses "[fast, warm] Devamı bir saat sonra, on bir buçukta. Kaçırmamak için takip et." ekran "PART 2 • 11:30 👀 + TAKİP ET" · P2 ses "[fast, warm] Final bugün üç buçukta. Kaçırmamak için takip et." ekran "FİNAL • 15:30 👀 + TAKİP ET"
+  - B hattı: P1 ses "…Devamı bir saat sonra, on sekizde…" ekran "PART 2 • 18:00 …" · P2 ses "…Final bugün akşam onda…" ekran "FİNAL • 22:00 …"
+  - P3 (iki hat): ses "[fast, warm] Kaçırmamak için takip et." ekran "+ TAKİP ET". Başka seriye/güne gönderme yapma.
+- Güncel kural değişiklikleri için havuz.md'nin en üstündeki "> " notları geçerlidir (en yenisi öncelikli). Bu belge ile çelişirse o not kazanır.
+
+## Sabit video kuralları
+- Her part ≤40 sn (güçlü kancalı P1 en çok 60). 1080×1920, 30 fps.
+- Kanca ≤8 kelime tek somut cümle, ilk karede (t=0) dev yazı, ses 0.0 sn'de. P2/P3 kancası YENİ somut olay; ilk 3 sn'de tek cümle özet.
+- İlk kare tam okunur, büyük yüz; üstte "PART n" rozeti. Altyazı kelime kelime, y≈1150. Filigran @redditselhikayeler üst-orta. Ses efekti YOK.
+- Yasak: #gerçekhikaye ve "gerçek/yaşanmış" ifadeleri; gerçek kişi/vaka/marka/kurum; şiddet, cinsellik, istismar, intihar, ölüm dramı. İsimler Türk ve kurgusal.
+- Videolarda ve açıklamalarda YouTube'a/profile yönlendirme YOK.
+- Hikâye üretimi: tools/hikaye_uretici/HIKAYE_URETICI.md (formül, puanlama, telif §5b, soyut durumlar). Kaynak: özgün (hikâye üretici) ya da Reddit uyarlaması; Reddit uyarlamasında kaynak satırı, özgünde yok.
+
+## Çizim stili: tools/stil/
+- Yeni deneme stilleri: `02_kalin_kontur.html` (kalın kontürlü çizgi film) ve `01_duz_vektor_plus.html` (düz vektör). Önce 02 ile başla; 01'i arada dene.
+- Yazı tipleri yerel: `fonts.css` + `fonts/` (Google Fonts sandbox'ta 403 verir). HTML dosyası `fonts.css`'i görecek konumda durmalı.
+- Sözleşme: `window.SCENES` (sahne süreleri, sn), `window.draw(i,t)`, `window.frame(i,t)` (base64 JPEG). `tools/render.js` bunu Playwright ile JPEG'lere, ffmpeg ile MP4'e çevirir. Modlar: `?sheet=1` (kontak sayfası), `?still=i,t`, `?bench=1`.
+- Dosyalar tek bir demo hikâyeye (Emre/Ferit Bey) sabitlenmiştir. Motor + karakter + mekân + yazı parçaları yeniden kullanılır; `STORY`, `expr()` ve "sahneler" bölümü HER HİKÂYE için yeniden yazılır.
+- Her videonun kontak sayfasına bak: t=0 okunuyor mu, altyazı y≈1150, saç tek parça, outro, filigran.
+
+## Ses
+ElevenLabs `eleven_v4`, `with-timestamps` uç noktası, İngilizce ses etiketleri, sayılar yazıyla. Sesler: Emrullah `QftNgZhlSOYKrYbk7WR7`, İrem `R0D8QjgVyRju4HRoCrIC`. İstekler SIRAYLA; 429'da 20 sn bekle (en çok 6 deneme). `atempo=1.2`, baş sessizliği kırp, outro ayrı −5 dB. API anahtarını kullanıcı üretici hesaba kendisi verir; depoya/komut satırı çıktısına/e-postaya yazılmaz.
+
+## Teslim protokolü (Gmail)
+Hat başına TEK e-posta, kullanıcının kendi posta kutusuna (adresi kullanıcı üretici hesaba verir):
+- **Konu:** `[REDDITSEL-PAKET] AAAA-AA-GG A` (B hattı için `B`). Düzeltme gerekirse yeni e-posta, konu sonuna ` v2`, ` v3`… (en yüksek sürüm geçerli).
+- **Ekler:** `A1.mp4`, `A2.mp4`, `A3.mp4` + `paket.json`. Her MP4 ≤7 MB olmalı (bir e-postada toplam ≤25 MB; alma tarafı tek ekte 12 MB'a kadar indirebilir). Sıkıştırma: `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 27 -maxrate 1600k -bufsize 3200k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart out.mp4`; hâlâ büyükse crf 30. Düz vektör çizim bu bitrate'te rahat taşınır.
+- **Gövde:** tek satır, "paket". Bilgi manifestte.
+
+### paket.json
+```json
+{
+  "paket_surumu": 1,
+  "tarih": "2026-11-30",
+  "hat": "A",
+  "seri": "Seri Adı",
+  "ses": "Emrullah",
+  "kaynak": "özgün",
+  "stil": "02_kalin_kontur",
+  "hazir": true,
+  "videolar": [
+    {
+      "dosya": "A1.mp4",
+      "part": 1,
+      "saat": "10:30",
+      "sure_sn": 37.4,
+      "tiktok_baslik": "Kanca cümlesi",
+      "yt_baslik": "Kanca cümlesi | Seri Adı Part 1 #shorts",
+      "metin": "Tam açıklama: kanca + soru 👇 + Part 1 — devamı 11:30'da 👀 + Takip etmeyi unutma ✅ + 6–8 hashtag",
+      "yt_etiketler": ["etiket1", "etiket2"]
+    }
+  ]
+}
+```
+- `hazir:false` ise alıcı planlamaz. `saat` değerleri yukarıdaki tabloyla ve seste/ekranda söylenen saatle AYNI olmalı.
+- Açıklama (`metin`) biçimi: kanca + soru 👇 + "Part n — devamı <saat>'da 👀" (P2: "Part 2 — FİNAL <saat>'da 👀"; P3: "Part 3 — FİNAL") + "Takip etmeyi unutma ✅" + 6–8 hashtag. #gerçekhikaye ve #reddithikayeleri (özgünde) YOK.
+- **"Hikâyeni gönder" testi (30.11'den 1 hafta):** her serinin P3 `metin` SONUNA tek satır: `Başından geçen bir olay mı var? DM'den ya da yorumlara yaz, bir sonraki seride çizelim 🎬`. P1/P2 ve ses/ekran yazıları değişmez.
+
+## Alma tarafı (planlama hesabı) ne yapar
+1. Konusu `[REDDITSEL-PAKET]` ile başlayan, işlenmemiş (uretici_gelen.md'de olmayan) e-postaları bulur, ekleri indirir.
+2. Kontrol: MP4 1080×1920, süre ≤40 sn (P1 ≤60), t=0 karesi okunur, saat/seri/part manifestle tutarlı, slot Metricool'da boş, yayın saati geçmemiş.
+3. MP4'leri depodaki `medya` dalına (yetim dal) iterek commit-SHA ham URL alır; tek createScheduledPost ile tiktok + instagram + youtube planlar (tiktokData isAigc:true; youtubeData type short, madeForKids:false, isAiGeneratedContent:true, category COMEDY; instagramData REEL, isAiGenerated:true). Metricool URL'i aldıktan sonra `medya` dalı boş bir commit'e force-push ile sıfırlanır (depo şişmesin; ana dal MP4 taşımaz).
+4. stories.md, havuz.md ("Kullanıldı"), HAFIZA.md ve uretici_gelen.md güncellenir; kullanıcıya kısa rapor.
+
+## Üretici ne zaman hikâye ister / ne bildirir
+- Havuz ve kullanılmış seri listesi üretici hesapta tutulur (başlangıç paketi kullanıcı tarafından yüklenir). Alma tarafı manifestteki `seri` adlarını stories.md'ye yazar; listeler haftada bir senkronlanır (kullanıcı güncel `stories.md` konu listesini üreticiye yapıştırır).
+- Üretici bir sorunla karşılaşırsa (kredi bitti, render hatası) teslim yerine kullanıcıya sohbette bildirir; eksik hat için 03:55 yedek görevi devreye girer.
+
+## Yedek yollar
+- Gmail yoksa: üretici hesap MP4'leri + paket.json'u sohbette kullanıcıya verir; kullanıcı bu sohbete yükler ("planla" der), planlama hesabı aynı adımları uygular.
+- Alternatif depo: üretici kendi herkese açık deposuna iterse alma tarafı ham URL'leri doğrudan kullanır (GitHub hesabı uygun değilse bu yol yok).
