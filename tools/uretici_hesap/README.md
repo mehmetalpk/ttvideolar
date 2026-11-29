@@ -3,12 +3,12 @@
 Video üretimi ikinci bir Claude hesabına taşınıyor. Bu belge iki taraf için de protokoldür. Depo herkese açık: API anahtarı, e-posta adresi ve kazanç rakamı BURAYA YAZILMAZ.
 
 ## Roller
-- **Üretici hesap (yeni):** hikâyeyi yazar, sesi üretir, videoyu çizer, günün "paketini" Gmail ile teslim eder. Metricool'a DOKUNMAZ.
+- **Üretici hesap (yeni):** hikâyeyi yazar, sesi üretir, videoyu çizer, günün "paketini" GitHub'daki `medya` deposuna iter. Metricool'a DOKUNMAZ.
 - **Planlama hesabı (bu depoyu yöneten):** paketi alır, kontrol eder, Metricool'a planlar, stok/hafıza/kuralları tutar, haftalık analizi yapar.
 
 ## Günlük döngü
 1. Üretici, YARININ (ya da ertesi günün) paketini hazırlar: 2 hat × 3 part = 6 video + 2 manifest.
-2. Teslim: hat başına 1 e-posta (aşağıda). En geç 02:30 (Türkiye saati) — planlama tarafı 02:41'de ve 21:41'te posta kutusuna bakar.
+2. Teslim: hat başına 1 itiş (aşağıda). En geç 02:30 (Türkiye saati) — planlama tarafı 02:41'de ve 21:41'de `medya` deposuna bakar.
 3. Planlama tarafı planlar. Yedek: 03:55 görevi, o gün için bir hattın hiçbir slotu doluysa o hattı eski usulle kendi üretir (havuz.md üst notu).
 4. Geç kalan paket: yayın saati geçmiş part PLANLANMAZ (seste "on bir buçukta" gibi saat söyleniyor; saat kaydırmak yanlış bilgi olur); o hat için kullanıcıya bildirilir.
 
@@ -41,18 +41,32 @@ Video üretimi ikinci bir Claude hesabına taşınıyor. Bu belge iki taraf içi
 - Her videonun kontak sayfasına bak: t=0 okunuyor mu, altyazı y≈1150, saç tek parça, outro, filigran.
 
 ## Ses
-ElevenLabs `eleven_v4`, `with-timestamps` uç noktası, İngilizce ses etiketleri, sayılar yazıyla. Sesler: Emrullah `QftNgZhlSOYKrYbk7WR7`, İrem `R0D8QjgVyRju4HRoCrIC`. İstekler SIRAYLA; 429'da 20 sn bekle (en çok 6 deneme). `atempo=1.2`, baş sessizliği kırp, outro ayrı −5 dB. API anahtarını kullanıcı üretici hesaba kendisi verir; depoya/komut satırı çıktısına/e-postaya yazılmaz.
+ElevenLabs `eleven_v4`, `with-timestamps` uç noktası, İngilizce ses etiketleri, sayılar yazıyla. Sesler: Emrullah `QftNgZhlSOYKrYbk7WR7`, İrem `R0D8QjgVyRju4HRoCrIC`. İstekler SIRAYLA; 429'da 20 sn bekle (en çok 6 deneme). `atempo=1.2`, baş sessizliği kırp, outro ayrı −5 dB. API anahtarını kullanıcı üretici hesaba kendisi verir; depoya/komut satırı çıktısına/loglara yazılmaz; aynısı GitHub erişim anahtarı için de geçerli.
 
-## Teslim protokolü (Gmail)
-Hat başına TEK e-posta, kullanıcının kendi posta kutusuna (adresi kullanıcı üretici hesaba verir):
-- **Konu:** `[REDDITSEL-PAKET] AAAA-AA-GG A` (B hattı için `B`). Düzeltme gerekirse yeni e-posta, konu sonuna ` v2`, ` v3`… (en yüksek sürüm geçerli).
-- **Ekler:** `A1.mp4`, `A2.mp4`, `A3.mp4` + `paket.json`. Her MP4 ≤7 MB olmalı (bir e-postada toplam ≤25 MB; alma tarafı tek ekte 12 MB'a kadar indirebilir). Sıkıştırma: `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 27 -maxrate 1600k -bufsize 3200k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart out.mp4`; hâlâ büyükse crf 30. Düz vektör çizim bu bitrate'te rahat taşınır.
-- **Gövde:** tek satır, "paket". Bilgi manifestte.
+## Teslim protokolü (GitHub `medya` deposu, git komut satırı)
+Üretici hesap bağlayıcı KULLANMAZ; `git` komut satırıyla herkese açık **`mehmetalpk/medya`** deposuna iter (yalnızca geçici medya; ana depo MP4 taşımaz). Kimlik: kullanıcının verdiği, yalnızca bu depoya `Contents: Read and write` yetkili ince ayarlı kişisel erişim anahtarı. Anahtar dosyada (chmod 600) durur; sohbete, loglara, commit'e, remote adresine yazılmaz (aşağıdaki `http.extraheader` yöntemi). Üretici sandbox'ından github.com'a erişilemezse üretici bunu kullanıcıya hemen söyler (yedek yollar).
+
+**Dizin:** `paket/AAAA-AA-GG/A/{A1.mp4,A2.mp4,A3.mp4,paket.json}` ve `paket/AAAA-AA-GG/B/...`. Her MP4 ≤8 MB (sıkıştırma: `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 27 -maxrate 1600k -bufsize 3200k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart out.mp4`; büyükse crf 30). Düzeltme: aynı klasörü yeniden it, `paket.json`'da `surum` artır.
+
+**İtiş (her hat için bir kez; geçmiş her seferinde sıfırlanır, depo şişmez, son 3 gün kalır):**
+```bash
+T=$(cat /home/claude/work/.gh_token)          # dosya yolu örnektir, anahtar ekrana basılmaz
+AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+rm -rf /tmp/medya && mkdir /tmp/medya && cd /tmp/medya && git init -q -b main
+git remote add origin https://github.com/mehmetalpk/medya.git
+git -c http.extraheader="$AUTH" fetch -q --depth 1 origin main 2>/dev/null && git checkout -q FETCH_HEAD -- .   # varsa önceki günleri al
+mkdir -p paket/AAAA-AA-GG/A && cp <dosyalar> paket/AAAA-AA-GG/A/
+ls paket | sort | head -n -3 | while read d; do rm -rf "paket/$d"; done                                      # 3 günden eskiyi sil
+git add -A && git -c user.name=uretici -c user.email=uretici@example.invalid commit -q -m "paket AAAA-AA-GG A"
+git -c http.extraheader="$AUTH" push -q -f origin HEAD:main
+```
+("push negotiation failed" uyarısı zararsız; sonunda `git ls-remote` ile commit'in uzakta olduğunu doğrula.) `paket.json` aynı commit'te ve `hazir:true` ise paket teslim sayılır.
 
 ### paket.json
 ```json
 {
   "paket_surumu": 1,
+  "surum": 1,
   "tarih": "2026-11-30",
   "hat": "A",
   "seri": "Seri Adı",
@@ -75,13 +89,13 @@ Hat başına TEK e-posta, kullanıcının kendi posta kutusuna (adresi kullanıc
 }
 ```
 - `hazir:false` ise alıcı planlamaz. `saat` değerleri yukarıdaki tabloyla ve seste/ekranda söylenen saatle AYNI olmalı.
-- Açıklama (`metin`) biçimi: kanca + soru 👇 + "Part n — devamı <saat>'da 👀" (P2: "Part 2 — FİNAL <saat>'da 👀"; P3: "Part 3 — FİNAL") + "Takip etmeyi unutma ✅" + 6–8 hashtag. #gerçekhikaye ve #reddithikayeleri (özgünde) YOK.
+- Açıklama (`metin`) biçimi: kanca + soru 👇 + "Part n — devamı <saat>'da 👀" (P2: "Part 2 — FİNAL <saat>'da 👀"; P3: "Part 3 — FİNAL") + "Takip etmeyi unutma ✅" + 6–8 hashtag. #gerçekhikaye ve (özgünde) #reddithikayeleri YOK.
 - **"Hikâyeni gönder" testi (30.11'den 1 hafta):** her serinin P3 `metin` SONUNA tek satır: `Başından geçen bir olay mı var? DM'den ya da yorumlara yaz, bir sonraki seride çizelim 🎬`. P1/P2 ve ses/ekran yazıları değişmez.
 
 ## Alma tarafı (planlama hesabı) ne yapar
-1. Konusu `[REDDITSEL-PAKET]` ile başlayan, işlenmemiş (uretici_gelen.md'de olmayan) e-postaları bulur, ekleri indirir.
+1. `medya` deposunu klonlar; `paket/*/*/paket.json` içinden işlenmemiş (uretici_gelen.md'de tarih|hat|surum yok) ve `hazir:true` olanları alır.
 2. Kontrol: MP4 1080×1920, süre ≤40 sn (P1 ≤60), t=0 karesi okunur, saat/seri/part manifestle tutarlı, slot Metricool'da boş, yayın saati geçmemiş.
-3. MP4'leri depodaki `medya` dalına (yetim dal) iterek commit-SHA ham URL alır; tek createScheduledPost ile tiktok + instagram + youtube planlar (tiktokData isAigc:true; youtubeData type short, madeForKids:false, isAiGeneratedContent:true, category COMEDY; instagramData REEL, isAiGenerated:true). Metricool URL'i aldıktan sonra `medya` dalı boş bir commit'e force-push ile sıfırlanır (depo şişmesin; ana dal MP4 taşımaz).
+3. Ham URL `https://raw.githubusercontent.com/mehmetalpk/medya/<commit-sha>/paket/<tarih>/<hat>/<dosya>` ile tek createScheduledPost: tiktok + instagram + youtube (tiktokData isAigc:true; youtubeData type short, madeForKids:false, isAiGeneratedContent:true, category COMEDY; instagramData REEL, isAiGenerated:true). Dosyalar `medya` deposunda üreticinin bir sonraki itişine kadar kalır; alma tarafı depoya yazmaz.
 4. stories.md, havuz.md ("Kullanıldı"), HAFIZA.md ve uretici_gelen.md güncellenir; kullanıcıya kısa rapor.
 
 ## Üretici ne zaman hikâye ister / ne bildirir
@@ -89,5 +103,4 @@ Hat başına TEK e-posta, kullanıcının kendi posta kutusuna (adresi kullanıc
 - Üretici bir sorunla karşılaşırsa (kredi bitti, render hatası) teslim yerine kullanıcıya sohbette bildirir; eksik hat için 03:55 yedek görevi devreye girer.
 
 ## Yedek yollar
-- Gmail yoksa: üretici hesap MP4'leri + paket.json'u sohbette kullanıcıya verir; kullanıcı bu sohbete yükler ("planla" der), planlama hesabı aynı adımları uygular.
-- Alternatif depo: üretici kendi herkese açık deposuna iterse alma tarafı ham URL'leri doğrudan kullanır (GitHub hesabı uygun değilse bu yol yok).
+- github.com'a itiş olmazsa: (1) Gmail — üretici hat başına e-posta atar (konu `[REDDITSEL-PAKET] AAAA-AA-GG A`, ekler 3 MP4 ≤7 MB + paket.json); alma tarafında ayrı kurulum gerekir. (2) Manuel: üretici MP4'leri + paket.json'u sohbette kullanıcıya verir; kullanıcı bu sohbete yükler ("planla" der), planlama hesabı aynı adımları uygular.
