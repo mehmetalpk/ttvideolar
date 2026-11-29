@@ -102,5 +102,8 @@ git -c http.extraheader="$AUTH" push -q -f origin HEAD:main
 - Havuz ve kullanılmış seri listesi üretici hesapta tutulur (başlangıç paketi kullanıcı tarafından yüklenir). Alma tarafı manifestteki `seri` adlarını stories.md'ye yazar; listeler haftada bir senkronlanır (kullanıcı güncel `stories.md` konu listesini üreticiye yapıştırır).
 - Üretici bir sorunla karşılaşırsa (kredi bitti, render hatası) teslim yerine kullanıcıya sohbette bildirir; eksik hat için 03:55 yedek görevi devreye girer.
 
+## Bulut modu (önerilen: bilgisayar açık olmasın)
+Üretici hesapta günlük görev, o hesabın bulutta çalışan zamanlanmış görevi olarak kurulur (claude.ai/code → Scheduled; masaüstü uygulamada "Remote" seçilir, "Local" bilgisayarı gerektirir). Ortam: ağ erişimi `api.elevenlabs.io` ve `github.com`'u içerecek şekilde özelleştirilir; anahtarlar ortam değişkeni olarak girilir (`ELEVENLABS_API_KEY`, `GITHUB_PAT`), görev metnine yazılmaz. Görev bu depoyu (herkese açık) yalnızca okur, stil kitini ve kuralları buradan alır; `medya` deposuna iter. Zamanlama: her gün öğleden sonra (ör. 15:23) ertesi günün paketi; alıcı görev 21:41'de planlar. Görev metni üretici hesapta tutulur (zip'teki GOREV_BULUT.txt).
+
 ## Yedek yollar
 - github.com'a itiş olmazsa: (1) Gmail — üretici hat başına e-posta atar (konu `[REDDITSEL-PAKET] AAAA-AA-GG A`, ekler 3 MP4 ≤7 MB + paket.json); alma tarafında ayrı kurulum gerekir. (2) Manuel: üretici MP4'leri + paket.json'u sohbette kullanıcıya verir; kullanıcı bu sohbete yükler ("planla" der), planlama hesabı aynı adımları uygular.
