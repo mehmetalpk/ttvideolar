@@ -8,7 +8,7 @@ Video üretimi ikinci bir Claude hesabına taşınıyor. Bu belge iki taraf içi
 
 ## Günlük döngü
 1. Üretici, YARININ (ya da ertesi günün) paketini hazırlar: 2 hat × 3 part = 6 video + 2 manifest.
-2. Teslim: hat başına 1 e-posta (aşağıda). En geç 02:30 (Türkiye saati) — planlama tarafı 02:41'de ve 21:13'te posta kutusuna bakar.
+2. Teslim: hat başına 1 e-posta (aşağıda). En geç 02:30 (Türkiye saati) — planlama tarafı 02:41'de ve 21:41'te posta kutusuna bakar.
 3. Planlama tarafı planlar. Yedek: 03:55 görevi, o gün için bir hattın hiçbir slotu doluysa o hattı eski usulle kendi üretir (havuz.md üst notu).
 4. Geç kalan paket: yayın saati geçmiş part PLANLANMAZ (seste "on bir buçukta" gibi saat söyleniyor; saat kaydırmak yanlış bilgi olur); o hat için kullanıcıya bildirilir.
 
