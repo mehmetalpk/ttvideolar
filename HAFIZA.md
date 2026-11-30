@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 11:58 | mehmetalp | Streamer (Jay Orbit) sesi seçildi: ElevenLabs 'Lukas', voice_id wSqOdjeNqDrHcoK0zorF. Test metni: 'Day 1 of 30. You are Jay, and your stream has exactly 0 viewers, so you press Go Live anyway.'
 - 2026-11-30 11:55 | mehmetalp | Streamer/Mitoloji çatısındaki 4 karar onaylandı (Jay Orbit 19 yaş, Ember çerçevesi, hesap adları noobtostreamer ve mythsofolympushq, yayın saatleri). Streamer hesabının görsel stili PİKSEL SANATI (pixel art) olacak.
 - 2026-11-30 12:05 | mehmetalp | Streamer (karakter Jay Orbit, 19 yaş, `Pixel Siege` uydurma oyun, günde 1 oylamalı bölüm) ve Mitoloji (anlatıcı Ember fener, günde 2 video 90-120 sn) için karakter ve ilk 10 bölüm çatısı Docs'ta hazırlandı (depoda değil), kullanıcı onayı bekliyor.
 - 2026-11-30 11:48 | mehmetalp | Streamer hesabı: 14 günlük test kapısı (günde 1 oylamalı bölüm; 14. günde hiçbir video 10K+ değilse ve yorum oranı düşükse konsept değişir: karakter, tema veya oylama biçimi). Slot bu sürede başka nişe kaymaz.
