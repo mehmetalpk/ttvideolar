@@ -106,6 +106,7 @@ git -c http.extraheader="$AUTH" push -q -f origin HEAD:main
 - `not` içinde açık gün yoksa ve `tarih` bugünden önceyse: planlama, raporla.
 - **Tekrar konu:** aynı hesapta aynı konu Metricool'da ya da uretici_gelen.md'de varsa planla ama raporda "olası tekrar" yaz.
 - Çoklu hesaplı paketlerde brand tools/uretici_en/hesaplar.json'daki brandId'den; brandId yoksa (yemeksel) planlama, paket bekler (uretici_gelen.md'ye "işlendi" yazma).
+- **Zaten planlı paket:** üretici bir paketi başka tarih klasörüne taşır/yeniden iterse ve hedef slotta aynı metin/başlıklı gönderi Metricool'da zaten varsa (ya da uretici_gelen.md'de aynı hesap+part işlenmişse) paketi tekrar PLANLAMA; uretici_gelen.md'ye "zaten planlı" satırı yaz (sessizce, rapora tek satır). Yemeksel: hesaplar.json durum DURDURULDU → paketi sessizce atla.
 - Bu kural düzeltildi: önceki sürümdeki "sonraki boş slota kaydır" maddesi GEÇERSİZ.
 
 ## Üretici ne zaman hikâye ister / ne bildirir
