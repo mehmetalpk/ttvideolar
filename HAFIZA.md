@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 20:30 | mehmetalp | 5 İngilizce hesap için profil fotoğrafı çizildi (Story kitap, Tarih kum saati, Geography küre, Streamer piksel Jay, Mitoloji Ember feneri; dosyalar sohbette, depoda değil). E-posta: ProtonMail doğrulamayı engelliyor, Gmail önerildi.
 - 2026-11-30 13:55 | mehmetalp | Üretim hattı kuruldu: tools/uretici_en/ (README protokol, hesaplar.json, lib/tts+pack, jay/render_jay.py, mitoloji/render_ember.py, validate.py, örnek JSON'lar). Streamer ve Mitoloji için HAZIR; Story/Tarih/Geography kiti YOK (stil/ses kararı bekliyor). Üretici hesap Claude'a bu kit kilitlenecek. Alıcı görev çoklu hesap için hesaplar açılınca güncellenecek.
 - 2026-11-30 12:20 | mehmetalp | Mitoloji (Ember) sesi DEĞİŞTİ: Katie çıkarıldı, ElevenLabs 'Christian' voice_id KMLpM4tgKxYUlv81Ue0p (erkek). Ember örnek videosu (Medusa, 17,9 sn, boyama tarzı koyu mavi-altın) üretildi; kullanıcı onayından SONRA hesaplar açılana kadar 5 hesabın hepsine paket hazırlanacak (onay bekliyor).
 - 2026-11-30 12:06 | mehmetalp | Mitoloji (Ember) sesi seçildi: ElevenLabs 'Katie', voice_id m4hBEimiy2ffkQ0hHMVD (kadın ses; çatı dokümanındaki 'düşük sıcak erkek ses' notu geçersiz).
