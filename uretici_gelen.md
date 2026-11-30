@@ -18,3 +18,10 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-01|story|1|25c86c1 → elle planlandı (hazir:false; S1/S2/S3 30.11 23:30, 01.12 00:30, 01.12 01:30; TT+IG+YT, ENTERTAINMENT) — alıcı tekrar planlamasın
 - 2026-12-01|tarih|1|25c86c1 → elle planlandı (T1 30.11 23:40, T2 01.12 21:00; EDUCATION) — alıcı tekrar planlamasın
 - 2026-12-01|geography|1|25c86c1 → elle planlandı (G1 30.11 23:50, G2 01.12 23:00; EDUCATION) — alıcı tekrar planlamasın
+- 2026-12-01|mitoloji|1|25c86c1 → elle planlandı (Medusa 01.12 12:00, Midas 01.12 19:00; TT+IG+YT, EDUCATION; ESKİ sürümler 25c86c1 sha'sından). a2d1653'teki yeniden üretilmiş M1/M2 KULLANILMAZ (Midas sahnesi Medusa görüntüsü) — alıcı mitoloji 01.12'yi TEKRAR PLANLAMASIN
+- 2026-12-01|tarih|2|d05b92d → elle planlandı (T3 Strasbourg Dans Salgını 01.12 14:00, EDUCATION)
+- 2026-12-01|geography|2|d05b92d → elle planlandı (G3 Nauru 01.12 16:00, EDUCATION)
+- 2026-12-01|osmanlisal|1|a2d1653 → zaten planlı (03.12 09:00 slotu; paket yanlışlıkla 01.12 klasörüne geri konmuş, tekrar planlama)
+- 2026-12-01|islamik|1|a2d1653 → zaten planlı (04.12 16:00 slotu; tekrar planlama)
+- 2026-12-01|motivasyonel|1|a2d1653 → zaten planlı (05.12 09:00 slotu; tekrar planlama)
+- 2026-12-01|yemeksel|1|a2d1653 → atlandı (hesap kapalı)

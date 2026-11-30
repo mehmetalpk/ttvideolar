@@ -172,6 +172,54 @@
     "at": 0.4
    },
    "zoom_t": 4
+  },
+  {
+   "_not": "Küçük yer için inset (büyüteç) örneği: ana harita normal ölçekte kalır; Vatikan çokgeni kaymış olduğundan yalnızca işaret çizilir",
+   "from_phrase": "ORNEK VATIKAN",
+   "view": {
+    "from": [
+     12.4534,
+     41.9029,
+     30
+    ],
+    "to": [
+     12.4534,
+     41.9029,
+     40
+    ]
+   },
+   "highlight": [
+    "Italy"
+   ],
+   "points": [
+    {
+     "name": "Vatican City",
+     "ll": [
+      12.4534,
+      41.9029
+     ],
+     "at": 0.2
+    }
+   ],
+   "zoom_t": 2,
+   "inset": {
+    "name": "Vatican City",
+    "name_poly": "Vatican",
+    "ll": [
+     12.4534,
+     41.9029
+    ],
+    "scale": 2600,
+    "city": {
+     "name": "Rome",
+     "ll": [
+      12.4964,
+      41.9028
+     ],
+     "dy": 60
+    },
+    "at": 0.5
+   }
   }
  ],
  "handle": "@geoshortsdaily",

@@ -22,3 +22,5 @@ Koordinatlar yarı çözünürlük (540×960); kafa merkezi y≤625 (tam çözü
 
 ## Test (30.11)
 Sahte ve gerçek sesle tam render; kare başı ≈0,03–0,05 sn (Ember: ~0,13 sn). Veri/lisans yok (tamamı kodla çizilir; DejaVu fontları serbest lisans).
+
+- (düzeltme 30.11.2026) Sahne geçişinde üst etiket (`year`) tek görünür: önceki etiket 0,25 sn'de söner, yenisi ondan sonra 0,25 sn'de belirir (etiket artık sahneden ayrı, `chip_full`).

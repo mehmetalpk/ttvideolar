@@ -1,4 +1,4 @@
-# render_tarih.py — Tarih (historyrewindhq) sepya/parşömen 2D video: harita, silüet, belge/mühür, zaman çizgisi, taş, şehir yangını — 30.11.2026
+# render_tarih.py — Tarih (historyrewindhq) sepya/parşömen 2D video: harita, silüet, belge/mühür, zaman çizgisi, taş, şehir yangını — 30.11.2026 (düzeltme 30.11.2026)
 """Kullanım: python3 render_tarih.py spec.json cikti.mp4 [--audio x.mp3 --align x.align.json] [--still 2.0,8.0] [--bench]
 spec: {"audio","align","hook":"metin","year":"1799","scenes":[{"preset":"map|figures|document|timeline|stone|skyline","from_word":0,...}]}
 Çizim 540x960'ta yapılır (yalnızca etkilenen dikdörtgenler), 1080x1920'ye büyütülür. Fontlar: DejaVu Serif."""
@@ -82,8 +82,9 @@ def sun(d,x,y,r,t):
     for k in range(16):
         a=k/16*math.tau+t*0.1;d.polygon([(x+math.cos(a)*r*1.05,y+math.sin(a)*r*1.05),(x+math.cos(a+0.08)*r*1.5,y+math.sin(a+0.08)*r*1.5),(x+math.cos(a-0.08)*r*1.5,y+math.sin(a-0.08)*r*1.5)],fill=GOLD)
     d.ellipse([x-r,y-r,x+r,y+r],fill=GOLD,outline=SEPIA,width=2)
+CHIP_IN_SCENE=False
 def chip(d,s,y=118):
-    if not s:return
+    if not s or not CHIP_IN_SCENE:return
     w=font(34).getlength(s)+40;d.rounded_rectangle([W/2-w/2,y-24,W/2+w/2,y+24],12,fill=INK);txt(d,(W/2,y),s,34,PARCH1)
 LAND=[[(40,300),(120,260),(220,280),(300,250),(380,300),(360,380),(260,420),(180,400),(90,420),(50,370)],
       [(330,470),(420,440),(500,470),(490,560),(410,600),(340,560)],[(60,520),(150,500),(210,540),(190,620),(110,640),(60,590)]]
@@ -210,6 +211,11 @@ def zoomed(res,t):
     im,zoom,cx,cy=res
     cw,ch=W/zoom,H/zoom;x0=min(max(cx-cw/2,0),W-cw);y0=min(max(cy-ch/2,0),H-ch)
     return im.resize((W*2,H*2),Image.BICUBIC,box=(x0,y0,x0+cw,y0+ch))
+def chip_full(im,s,a):
+    """Üst yıl/başlık etiketi tam çözünürlükte, alfa ile (geçişte tek etiket görünsün diye sahneden ayrı çizilir)."""
+    if not s or a<=0.01:return
+    d=ImageDraw.Draw(im,'RGBA');f=font(68);w=f.getlength(s)+80;y=236
+    d.rounded_rectangle([540-w/2,y-48,540+w/2,y+48],24,fill=INK+(int(255*a),));d.text((540,y),s,font=f,fill=PARCH1+(int(255*a),),anchor='mm')
 def hook(im,t):
     h=SPEC.get('hook')
     if not h or t>2.6:return
@@ -239,6 +245,14 @@ def frame(t):
     im=zoomed(scene(idx,t),t);s0=SC[idx][0]
     if idx>0 and t-s0<0.4:
         im=Image.blend(zoomed(scene(idx-1,t),t),im,ease((t-s0)/0.4))
+    cur=SCN[idx].get('year');dt=t-s0
+    if idx>0 and dt<0.5:
+        prev=SCN[idx-1].get('year')
+        if prev==cur:chip_full(im,cur,1)
+        else:
+            chip_full(im,prev,1-seg(dt,0,0.25))   # önceki etiket 0,25 sn'de söner
+            chip_full(im,cur,seg(dt,0.25,0.5))    # yenisi ondan sonra 0,25 sn'de belirir
+    else:chip_full(im,cur,1)
     hook(im,t);return captions(im,t)
 def encoder(out,mp3):
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','30','-i','-','-i',mp3,'-filter_complex','[1:a]apad=pad_dur=1[a]','-map','0:v','-map','[a]','-t',str(DUR),'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart',out+'.tmp.mp4'],stdin=subprocess.PIPE)

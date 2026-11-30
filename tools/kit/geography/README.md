@@ -22,3 +22,5 @@ NOT: NE 50m "Vatican" çokgeni kaba ve ~2 km kaymış; yalnızca `highlight`'ta 
 
 ## Test (30.11)
 Gerçek sesle tam render; kare başı ≈0,03–0,05 sn.
+
+- (düzeltme 30.11.2026) Çok küçük yerler (Vatikan, Nauru...) için sahneye `inset` ekle: dairesel büyüteç (merkez (540,610), r=220; güvenli bölgede), içinde yer işareti + çevre şehir etiketi; ana harita normal ölçekte kalır. Alanlar: `name,name_poly,ll,scale(px/derece),city{name,ll,dx,dy},cx,cy,r,at`. Örnek: ornek_spec_g1.json son sahne.

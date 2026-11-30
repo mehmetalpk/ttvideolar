@@ -1,4 +1,4 @@
-# render_geo.py — Geography (geoshortsdaily) düz vektör harita animasyonu (Natural Earth, Mercator; PIL+numpy): zoom, vurgu, rota, etiket, sayaç — 30.11.2026
+# render_geo.py — Geography (geoshortsdaily) düz vektör harita animasyonu (Natural Earth, Mercator; PIL+numpy): zoom, vurgu, rota, etiket, sayaç — 30.11.2026 (düzeltme 30.11.2026)
 """Kullanım: python3 render_geo.py spec.json cikti.mp4 [--audio x.mp3 --align x.align.json] [--still 2.0,8.0] [--bench]
 spec: {"audio","align","hook":"satır1|satır2","scenes":[{"from_word":0,"view":{"from":[lon,lat,px_per_deg],"to":[lon,lat,px_per_deg]},"highlight":["Russia"],
  "points":[{"name":"Lake Baikal","ll":[108,53.5],"at":0.5}],"route":[[lon,lat],...],"lakes":["Lake Baikal"],"counter":{"to":1642,"unit":" m","label":"maximum depth","at":0.5,"dur":1.8},"stat":{"big":"20%","small":"...","at":0.5}}]}
@@ -57,12 +57,12 @@ def view_at(v,u):
     return (a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u,math.exp(math.log(a[2])+(math.log(b[2])-math.log(a[2]))*u))
 def project(lon,lat,view):
     lo,la,s=view;return CX+(lon-lo)*s,CY-(merc(lat)-merc(la))*s
-def draw_polys(d,polys,view,fill,outline,width=2):
+def draw_polys(d,polys,view,fill,outline,width=2,CX=CX,CY=CY,W=W,H=H,minpx=1.5):
     lo,la,s=view;mc=merc(la);xl,xr=lo-(CX+50)/s,lo+(W-CX+50)/s;yb,yt=mc-(H-CY+50)/s,mc+(CY+50)/s
     for X,Y,(x0,x1,y0,y1) in polys:
         if x1<xl or x0>xr or y1<yb or y0>yt:continue
         pts=list(zip((CX+(X-lo)*s).tolist(),(CY-(Y-mc)*s).tolist()))
-        if (x1-x0)*s<1.5 and (y1-y0)*s<1.5:continue
+        if (x1-x0)*s<minpx and (y1-y0)*s<minpx:continue
         d.polygon(pts,fill=fill,outline=outline,width=width)
 def find(name,detail):
     return (C50 if detail and name in C50 else C110).get(name,[])
@@ -118,7 +118,45 @@ def scene_img(sc,t,p):
     if st:
         u=ease(seg(t,st.get('at',0.5),st.get('at',0.5)+0.35))
         if u>0:card(d,st['big'],st.get('small',''),u)
+    if sc.get('inset'):draw_inset(im,d,sc['inset'],t,v)
     return im
+def draw_inset(im,d,ins,t,v):
+    """Küçük yerler (Vatikan, Nauru...) için dairesel büyüteç. ins: {name, ll:[lon,lat], scale (px/derece, ör. 3000), city:{name,ll,dx,dy}, cx,cy,r, at}
+    Daire y<1150 üstünde, sağ 150 px ve alt 450 px dışında kalır (varsayılan merkez (540,610), r=220). Ana harita normal ölçekte kalır."""
+    u=ease(seg(t,ins.get('at',0.8),ins.get('at',0.8)+0.45))
+    if u<=0:return
+    R0=ins.get('r',220);cx,cy=ins.get('cx',540),ins.get('cy',610);R=int(R0*u)
+    if R<8:return
+    ll=ins['ll'];sc=ins.get('scale',3000);iv=tuple(ins.get('view',[ll[0],ll[1],sc]))[:3]
+    if len(iv)==2:iv=(iv[0],iv[1],sc)
+    # ana haritadaki yere işaret çizgisi
+    mx,my=project(ll[0],ll[1],v);d.line([(mx,my),(cx,cy+R)],fill=YEL,width=6)
+    S=2*R0;loc=Image.new('RGB',(S,S),SEA);ld=ImageDraw.Draw(loc);kw=dict(CX=R0,CY=R0,W=S,H=S,minpx=0)
+    for nm,polys in C110.items():
+        if nm in C50:continue
+        draw_polys(ld,polys,iv,LAND,EDGE,**kw)
+    for nm,polys in C50.items():
+        if nm==ins.get('name_poly',ins.get('name')):continue
+        if nm=='Vatican' and ins.get('name_poly',ins.get('name'))!='Vatican':continue
+        draw_polys(ld,polys,iv,LAND,EDGE,**kw)
+    for nm in ins.get('lakes',[]):draw_polys(ld,LAKES.get(nm,[]),iv,LAKE,(60,120,170),2,**kw)
+    pn=ins.get('name_poly',ins.get('name'))
+    if pn!='Vatican':draw_polys(ld,find(pn,True),iv,HI,(150,50,40),3,**kw)   # NE Vatican çokgeni kaymış: yalnızca işaret
+    px,py=R0+(ll[0]-iv[0])*iv[2],R0-(merc(ll[1])-merc(iv[1]))*iv[2]
+    ld.ellipse([px-34,py-34,px+34,py+34],outline=YEL,width=6);ld.ellipse([px-12,py-12,px+12,py+12],fill=HI,outline=(255,255,255),width=3)
+    c=ins.get('city')
+    if c:
+        qx,qy=R0+(c['ll'][0]-iv[0])*iv[2],R0-(merc(c['ll'][1])-merc(iv[1]))*iv[2]
+        ld.ellipse([qx-13,qy-13,qx+13,qy+13],fill=INK,outline=(255,255,255),width=4)
+        tw=font(42).getlength(c['name']);lx=min(max(qx+c.get('dx',0),tw/2+40),S-tw/2-40);ly=qy+c.get('dy',-50)
+        ld.rounded_rectangle([lx-tw/2-14,ly-28,lx+tw/2+14,ly+28],12,fill=INK);ld.text((lx,ly),c['name'],font=font(42),fill=(255,255,255),anchor='mm')
+    if ins.get('name'):
+        tw=font(44).getlength(ins['name']);ld.rounded_rectangle([R0-tw/2-18,52,R0+tw/2+18,110],14,fill=INK);ld.text((R0,81),ins['name'],font=font(44),fill=YEL,anchor='mm')
+    loc=loc.resize((2*R,2*R),Image.LANCZOS) if R!=R0 else loc
+    m=Image.new('L',(8*R,8*R),0);ImageDraw.Draw(m).ellipse([0,0,8*R-1,8*R-1],fill=255);m=m.resize((2*R,2*R),Image.LANCZOS)
+    d.ellipse([cx-R-10,cy-R-10,cx+R+10,cy+R+10],fill=INK)
+    im.paste(loc,(int(cx-R),int(cy-R)),m)
+    d.ellipse([cx-R,cy-R,cx+R,cy+R],outline=YEL,width=8)
 def card(d,big,small,u):
     cy=470;h=int(250*u);d.rounded_rectangle([90,cy-h/2,990,cy+h/2],36,fill=INK,outline=YEL,width=6)
     if u>0.8:
