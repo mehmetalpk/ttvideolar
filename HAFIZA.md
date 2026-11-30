@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 12:05 | mehmetalp | Streamer (karakter Jay Orbit, 19 yaş, `Pixel Siege` uydurma oyun, günde 1 oylamalı bölüm) ve Mitoloji (anlatıcı Ember fener, günde 2 video 90-120 sn) için karakter ve ilk 10 bölüm çatısı Docs'ta hazırlandı (depoda değil), kullanıcı onayı bekliyor.
 - 2026-11-30 11:48 | mehmetalp | Streamer hesabı: 14 günlük test kapısı (günde 1 oylamalı bölüm; 14. günde hiçbir video 10K+ değilse ve yorum oranı düşükse konsept değişir: karakter, tema veya oylama biçimi). Slot bu sürede başka nişe kaymaz.
 - 2026-11-30 11:46 | mehmetalp | İngilizce hesaplarda süre kuralı (araştırmaya göre): Story ve Mitoloji 60-120 sn, Tarih ve Geography 15-60 sn, Streamer 60-90 sn. Redditsel'in ≤40 sn kuralı yalnız Redditsel ve Türkçe kısa hatlarda geçerli.
 - 2026-11-30 11:10 | mehmetalp | 9 nişli TikTok araştırması (Chrome oturumu) teslim edildi: 142 profil, 1.112 video, dosyalar depoya konmadı. Özet: puan sırası Story EN 17, Mitoloji EN 17, Motivasyonel/İslamî/Tarih EN 16, Geography/Streamer 15, Osmanlı 13, Yemek 12 (öznel). Streamer: tam eşleşen hesap yok, kanıt komşu A/B oylu formatlardan, ilk 3-5 parça patlayıp sönüyor. 2026-10 sonrası medyan viral ~0.1-0.2 (top videolar yanıltıcı). İngilizce hikâye/mitoloji başarılı videolar 60-155 sn (medyan Story 125, Mitoloji 71) → Redditsel 40 sn kuralıyla çelişiyor, karar bekliyor.
