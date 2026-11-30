@@ -116,3 +116,13 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-11-30 | Veli başkanımız tek başına oy birliği yaptı (Veli Başkanının Oy Birliği) [Part 1] | özgün | komedi/seri | İrem | 32.0 sn | 17:00 | 7463661854053647827 | hat B
 - 2026-11-30 | Veli başkanını kendi tüzüğüyle oylamaya soktum (Veli Başkanının Oy Birliği) [Part 2] | özgün | komedi/seri | İrem | 37.8 sn | 18:00 | -6443213579131334835 | hat B
 - 2026-11-30 | Veli başkanımız kendi tüzüğüyle başkanlıktan düştü (Veli Başkanının Oy Birliği) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 34.2 sn | 22:00 | 2994033354328196240 | hat B
+- 2026-12-01 | Amcam dedemin ceviz ağacına fiyat etiketi astı (Amcamın Ceviz Ağacı) [Part 1] | özgün | komedi/seri | İrem | 36.2 sn | 10:30 | 7838891669217166301 | hat A
+- 2026-12-01 | Amcamın diktiği ağaç amcamdan yaşlı çıktı (Amcamın Ceviz Ağacı) [Part 2] | özgün | komedi/seri | İrem | 37.2 sn | 11:30 | -27907008050671934 | hat A
+- 2026-12-01 | Amcam kendi kantar defterine bin iki yüz lira borçlandı (Amcamın Ceviz Ağacı) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 37.9 sn | 15:30 | 6470230276444015293 | hat A
+- 2026-12-01 | Muhasebecimiz otuz liralık fişimi altı kez reddetti (Muhasebenin Eksik İmzası) [Part 1] | özgün | komedi/seri | Emrullah | 40.4 sn | 17:00 | -1976437985916074975 | hat B
+- 2026-12-01 | Fişimi reddeden muhasebecinin fişleri bana geldi (Muhasebenin Eksik İmzası) [Part 2] | özgün | komedi/seri | Emrullah | 38.6 sn | 18:00 | 4054709461802635157 | hat B
+- 2026-12-01 | Muhasebecimiz kendi listesiyle yedi kez reddedildi (Muhasebenin Eksik İmzası) [Part 3 FİNAL] | özgün | komedi/seri | Emrullah | 37.0 sn | 22:00 | -7056120526565389466 | hat B
+- 2026-12-01 | Streamer Day 1 of 30: 0 viewers, I go live anyway [Day 1] | özgün | streamer/oylama | Lukas | 84.5 sn | 15:00 | 7829439196481931834 | streamer
+- 2026-12-03 | Kaşıkçı Elması bugün Topkapı'da [Part 3 FİNAL] | tarih | osmanlı/seri | üretici | 25.1 sn | 09:00 | -4800576927257967999 | osmanlisal
+- 2026-12-04 | Hz. Meryem: hurma ağacı ve beşikteki bebek [Part 3 FİNAL] | kıssa | islamik/seri | üretici | 30.9 sn | 16:00 | -3011742578105038648 | islamik
+- 2026-12-05 | Sabahı kazan: yatağını topla [Part 1] | özgün | motivasyon/seri | üretici | 25.2 sn | 09:00 | -7801076165364461876 | motivasyonel
