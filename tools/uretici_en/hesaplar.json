@@ -1,5 +1,5 @@
 {
- "_not": "5 İngilizce hesap. voice_id boşsa ses henüz seçilmedi (hesap açılırken karar verilir). saat: Europe/Istanbul. Kullanıcı adları TikTok'ta müsait bulunanlardır; YouTube/Instagram kontrol edilmedi. Türkçe küçük hesaplar da aynı paket düzenini kullanır (hesap anahtarı küçük harf). brandId yalnızca alıcı tarafta kullanılır; boşsa hesap henüz Metricool'a bağlanmamış.",
+ "_not": "5 İngilizce hesap. voice_id boşsa ses henüz seçilmedi (hesap açılırken karar verilir). saat: Europe/Istanbul. Kullanıcı adları TikTok'ta müsait bulunanlardır; YouTube/Instagram kontrol edilmedi. Türkçe küçük hesaplar da aynı paket düzenini kullanır (hesap anahtarı küçük harf). brandId yalnızca alıcı tarafta kullanılır; boşsa hesap henüz Metricool'a bağlanmamış. 30 Kas 21:10 Metricool doğrulaması: eski brand adları korunarak yeni hesaplar bağlandı (bkz metricool_brandlar.md).",
  "story": {
   "ad": "Story",
   "tiktok": "talesfromtheloft",
@@ -14,7 +14,7 @@
   "saatler": null,
   "kit": "TASLAK",
   "dil": "en",
-  "brandId": null,
+  "brandId": 8012480,
   "aglar": "tiktok+instagram+youtube"
  },
  "tarih": {
@@ -31,7 +31,7 @@
   "saatler": null,
   "kit": "YOK",
   "dil": "en",
-  "brandId": null,
+  "brandId": 8012559,
   "aglar": "tiktok+instagram+youtube"
  },
  "geography": {
@@ -48,7 +48,7 @@
   "saatler": null,
   "kit": "YOK",
   "dil": "en",
-  "brandId": null,
+  "brandId": 8012683,
   "aglar": "tiktok+instagram+youtube"
  },
  "streamer": {
@@ -72,7 +72,7 @@
   ],
   "kit": "HAZIR: jay/render_jay.py",
   "dil": "en",
-  "brandId": null,
+  "brandId": 8012351,
   "aglar": "tiktok+instagram+youtube"
  },
  "mitoloji": {
@@ -92,7 +92,7 @@
   ],
   "kit": "HAZIR: mitoloji/render_ember.py",
   "dil": "en",
-  "brandId": null,
+  "brandId": 8012261,
   "aglar": "tiktok+instagram+youtube"
  },
  "osmanlisal": {
@@ -143,7 +143,7 @@
  "yemeksel": {
   "ad": "Yemeksel",
   "dil": "tr",
-  "brandId": 8012683,
+  "brandId": null,
   "aglar": "instagram+youtube",
   "sure_sn": [
    10,
@@ -153,6 +153,7 @@
    "09:00"
   ],
   "gunluk": "1 video",
-  "kit": "tools/kanallar + stok/URETIM.md"
+  "kit": "tools/kanallar + stok/URETIM.md",
+  "not": "brandId 8012683 30 Kas'ta Geography hesabına (geoshortsdaily) bağlandı; Yemeksel (TR) için yeni brand/bağlantı gelene kadar planlama YOK."
  }
 }
