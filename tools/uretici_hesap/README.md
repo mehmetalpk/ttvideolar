@@ -118,3 +118,5 @@ git -c http.extraheader="$AUTH" push -q -f origin HEAD:main
 
 ## Yedek yollar
 - github.com'a itiş olmazsa: (1) Gmail — üretici hat başına e-posta atar (konu `[REDDITSEL-PAKET] AAAA-AA-GG A`, ekler 3 MP4 ≤7 MB + paket.json); alma tarafında ayrı kurulum gerekir. (2) Manuel: üretici MP4'leri + paket.json'u sohbette kullanıcıya verir; kullanıcı bu sohbete yükler ("planla" der), planlama hesabı aynı adımları uygular.
+
+- **YouTube başlığı ≤100 karakter (30 Kas 23:35, bağlayıcı):** `yt_baslik` 100 karakteri geçerse YouTube 'invalid or empty video title' ile reddeder (TikTok/IG yine yayınlanır). Alıcı planlamadan önce `youtubeData.title` uzunluğunu sayar; >100 ise kanca kısmını kısaltır (seri adı + Part n + #shorts kalır). Üretici de `yt_baslik` ≤100 üretir. Kaynak: 30.11 Redditsel 11:30 ve 15:30 YT hataları.
