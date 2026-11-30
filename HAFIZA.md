@@ -73,6 +73,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 03:55 | Redditsel görevi (otomatik) | getScheduledPosts(30.11): A 10:30/11:30/15:30 Üst Komşumun Sessizlik Tutanağı + B 17:00/18:00/22:00 Veli Başkanının Oy Birliği zaten planlı (üretici paketi) → yedek kuralı gereği video üretilmedi/planlanmadı. 01.12 için havuzda 2 seri hazır (A Amcamın Ceviz Ağacı İrem, B Muhasebenin Eksik İmzası Emrullah).
 - 2026-11-30 01:55 | mehmetalp | Hesaplar müsait zamanda açılacak. TikTok kullanıcı adı müsaitliği Chrome'da kontrol edildi (YouTube/Instagram bakılmadı). MÜSAİT: Story talesfromtheloft; Tarih historyrewindhq; Geography geoshortsdaily; Streamer noobtostreamer, chatpicksstory; Mitoloji mythsofolympushq, legendsinbites. DOLU: storytimewithus, tinystorytime, dailylifestories, historyin60s, pastinaminute, historyunfolded, timelinetales, pastforwardhq, chronoclips, worldinmaps, mapfactsdaily, geoglimpse, atlasbites, mythbites, mythicbyte.
 - 2026-11-30 01:44 | mehmetalp | Streamer hesabı günde 1 video (oylamalı bölüm); 10 slotluk planda 1 slot boş kalır, mitoloji günde 2 video.
 - 2026-11-30 01:42 | mehmetalp | Streamer hesabı: günde tek oylamalı bölüm (izleyici oyu ertesi bölümü belirler). Günün 2. videosunun ne olacağı açık.
