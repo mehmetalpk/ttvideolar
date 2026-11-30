@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 12:20 | mehmetalp | Mitoloji (Ember) sesi DEĞİŞTİ: Katie çıkarıldı, ElevenLabs 'Christian' voice_id KMLpM4tgKxYUlv81Ue0p (erkek). Ember örnek videosu (Medusa, 17,9 sn, boyama tarzı koyu mavi-altın) üretildi; kullanıcı onayından SONRA hesaplar açılana kadar 5 hesabın hepsine paket hazırlanacak (onay bekliyor).
 - 2026-11-30 12:06 | mehmetalp | Mitoloji (Ember) sesi seçildi: ElevenLabs 'Katie', voice_id m4hBEimiy2ffkQ0hHMVD (kadın ses; çatı dokümanındaki 'düşük sıcak erkek ses' notu geçersiz).
 - 2026-11-30 12:05 | mehmetalp | Jay (Streamer) için taslak sahne üretildi: Lukas sesi + piksel sanatı oda/monitör/facecam tasarımı, 1080x1920, 8,9 sn. Kullanıcı tasarımı ve sesi inceleyip revize edecek (video depoya konmadı).
 - 2026-11-30 11:58 | mehmetalp | Streamer (Jay Orbit) sesi seçildi: ElevenLabs 'Lukas', voice_id wSqOdjeNqDrHcoK0zorF. Test metni: 'Day 1 of 30. You are Jay, and your stream has exactly 0 viewers, so you press Go Live anyway.'
