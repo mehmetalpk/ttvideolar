@@ -29,6 +29,7 @@ Video üretimi ikinci bir Claude hesabına taşınıyor. Bu belge iki taraf içi
 - Her part ≤40 sn (güçlü kancalı P1 en çok 60). 1080×1920, 30 fps.
 - Kanca ≤8 kelime tek somut cümle, ilk karede (t=0) dev yazı, ses 0.0 sn'de. P2/P3 kancası YENİ somut olay; ilk 3 sn'de tek cümle özet.
 - İlk kare tam okunur, büyük yüz; üstte "PART n" rozeti. Altyazı kelime kelime, y≈1150. Filigran @redditselhikayeler üst-orta. Ses efekti YOK.
+- **Karakter güvenli bölgesi (30 Kas 2026, kullanıcı kararı):** yüz (göz-ağız) y=450–1300, kafa merkezi ≤1250 (tipik 850–950). Alt 450 px (y>1450) ve sağ 150 px TikTok arayüzüyle örtülür; yüz/el/önemli nesne/yazı oraya konmaz. Kontak sayfasında yüzün y≈1450 çizgisinin üstünde olduğunu doğrula.
 - Yasak: #gerçekhikaye ve "gerçek/yaşanmış" ifadeleri; gerçek kişi/vaka/marka/kurum; şiddet, cinsellik, istismar, intihar, ölüm dramı. İsimler Türk ve kurgusal.
 - Videolarda ve açıklamalarda YouTube'a/profile yönlendirme YOK.
 - Hikâye üretimi: tools/hikaye_uretici/HIKAYE_URETICI.md (formül, puanlama, telif §5b, soyut durumlar). Kaynak: özgün (hikâye üretici) ya da Reddit uyarlaması; Reddit uyarlamasında kaynak satırı, özgünde yok.

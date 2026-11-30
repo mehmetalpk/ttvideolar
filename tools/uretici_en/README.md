@@ -23,6 +23,7 @@ Hesap kuralları (süre, saat, ses, kullanıcı adı): `hesaplar.json`. Streamer
 ## Hesaplara özel kurallar
 - **Streamer:** 1 video/gün 15:00 TR (ilk 14 gün test saatleri 12:00/15:00/20:00). 60–90 sn. `Day N of 30`. Oylamada son ~4 sn "YOU DECIDE / COMMENT A OR B" kartı (`vote` alanı); bir sonraki bölüm, önceki videonun 24 saatlik yorum penceresindeki A/B sayısına göre yazılır, gerçek yüzde söylenir ("You voted A. 61% of you."), oy yoksa A. Kurgusal oyun: `Pixel Siege`; gerçek yayıncı/marka yok. 14. günde 10K+ video yoksa konsept değişir.
 - **Mitoloji:** 2 video/gün 12:00 ve 19:00 TR, 90–120 sn. Anlatıcı Ember, kapanış `Ember keeps the light on.` Önce Yunan mitleri (Medusa, Midas, Orpheus, Icarus, Persephone, Pandora, Sisyphus, Prometheus, Arachne, Cassandra), sonra Norse/Mısır/Mezopotamya/Japon. Canlı din mitleri başta yok. Yüzler silüet, fotogerçekçi yapay zeka yok.
+- **Karakter güvenli bölgesi (30 Kas 2026, kullanıcı kararı):** yüz (göz-ağız) y=450–1300, kafa merkezi ≤1250 (tipik 850–950). Alt 450 px (y>1450) ve sağ 150 px TikTok arayüzüyle örtülür; yüz/el/önemli nesne/yazı oraya konmaz. Kontak sayfasında yüzün y≈1450 çizgisinin üstünde olduğunu doğrula.
 - Her hesapta yapay zeka etiketi AÇIK; açıklama ve başlıkta YouTube/profil yönlendirmesi yok.
 
 ## Dosyalar

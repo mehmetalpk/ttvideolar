@@ -1,8 +1,158 @@
 {
-  "_not": "5 İngilizce hesap. voice_id boşsa ses henüz seçilmedi (hesap açılırken karar verilir). saat: Europe/Istanbul. Kullanıcı adları TikTok'ta müsait bulunanlardır; YouTube/Instagram kontrol edilmedi.",
-  "story":     {"ad":"Story",     "tiktok":"talesfromtheloft", "stil":"Redditsel tarzı animasyonlu 3 partlık seri (stil kararı hesap açılırken)", "voice_id":null,"voice":null, "gunluk":"1 seri (3 part)", "sure_sn":[60,120], "saatler":null, "kit":"TASLAK"},
-  "tarih":     {"ad":"Tarih",     "tiktok":"historyrewindhq", "stil":"belirlenmedi", "voice_id":null,"voice":null, "gunluk":null, "sure_sn":[15,60], "saatler":null, "kit":"YOK"},
-  "geography": {"ad":"Geography", "tiktok":"geoshortsdaily", "stil":"belirlenmedi", "voice_id":null,"voice":null, "gunluk":null, "sure_sn":[15,60], "saatler":null, "kit":"YOK"},
-  "streamer":  {"ad":"Streamer",  "tiktok":"noobtostreamer", "stil":"piksel sanatı (16-bit), karakter Jay Orbit 19", "voice_id":"wSqOdjeNqDrHcoK0zorF","voice":"Lukas", "gunluk":"1 video, A/B oylama", "sure_sn":[60,90], "saatler":["15:00"], "test_saatleri_ilk14gun":["12:00","15:00","20:00"], "kit":"HAZIR: jay/render_jay.py"},
-  "mitoloji":  {"ad":"Mitoloji",  "tiktok":"mythsofolympushq", "stil":"boyama 2D, koyu mavi-altın, silüet yüzler; anlatıcı Ember (fener)", "voice_id":"KMLpM4tgKxYUlv81Ue0p","voice":"Christian", "gunluk":"2 video", "sure_sn":[90,120], "saatler":["12:00","19:00"], "kit":"HAZIR: mitoloji/render_ember.py"}
+ "_not": "5 İngilizce hesap. voice_id boşsa ses henüz seçilmedi (hesap açılırken karar verilir). saat: Europe/Istanbul. Kullanıcı adları TikTok'ta müsait bulunanlardır; YouTube/Instagram kontrol edilmedi. Türkçe küçük hesaplar da aynı paket düzenini kullanır (hesap anahtarı küçük harf). brandId yalnızca alıcı tarafta kullanılır; boşsa hesap henüz Metricool'a bağlanmamış.",
+ "story": {
+  "ad": "Story",
+  "tiktok": "talesfromtheloft",
+  "stil": "Redditsel tarzı animasyonlu 3 partlık seri (stil kararı hesap açılırken)",
+  "voice_id": null,
+  "voice": null,
+  "gunluk": "1 seri (3 part)",
+  "sure_sn": [
+   60,
+   120
+  ],
+  "saatler": null,
+  "kit": "TASLAK",
+  "dil": "en",
+  "brandId": null,
+  "aglar": "tiktok+instagram+youtube"
+ },
+ "tarih": {
+  "ad": "Tarih",
+  "tiktok": "historyrewindhq",
+  "stil": "belirlenmedi",
+  "voice_id": null,
+  "voice": null,
+  "gunluk": null,
+  "sure_sn": [
+   15,
+   60
+  ],
+  "saatler": null,
+  "kit": "YOK",
+  "dil": "en",
+  "brandId": null,
+  "aglar": "tiktok+instagram+youtube"
+ },
+ "geography": {
+  "ad": "Geography",
+  "tiktok": "geoshortsdaily",
+  "stil": "belirlenmedi",
+  "voice_id": null,
+  "voice": null,
+  "gunluk": null,
+  "sure_sn": [
+   15,
+   60
+  ],
+  "saatler": null,
+  "kit": "YOK",
+  "dil": "en",
+  "brandId": null,
+  "aglar": "tiktok+instagram+youtube"
+ },
+ "streamer": {
+  "ad": "Streamer",
+  "tiktok": "noobtostreamer",
+  "stil": "piksel sanatı (16-bit), karakter Jay Orbit 19",
+  "voice_id": "wSqOdjeNqDrHcoK0zorF",
+  "voice": "Lukas",
+  "gunluk": "1 video, A/B oylama",
+  "sure_sn": [
+   60,
+   90
+  ],
+  "saatler": [
+   "15:00"
+  ],
+  "test_saatleri_ilk14gun": [
+   "12:00",
+   "15:00",
+   "20:00"
+  ],
+  "kit": "HAZIR: jay/render_jay.py",
+  "dil": "en",
+  "brandId": null,
+  "aglar": "tiktok+instagram+youtube"
+ },
+ "mitoloji": {
+  "ad": "Mitoloji",
+  "tiktok": "mythsofolympushq",
+  "stil": "boyama 2D, koyu mavi-altın, silüet yüzler; anlatıcı Ember (fener)",
+  "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+  "voice": "Christian",
+  "gunluk": "2 video",
+  "sure_sn": [
+   90,
+   120
+  ],
+  "saatler": [
+   "12:00",
+   "19:00"
+  ],
+  "kit": "HAZIR: mitoloji/render_ember.py",
+  "dil": "en",
+  "brandId": null,
+  "aglar": "tiktok+instagram+youtube"
+ },
+ "osmanlisal": {
+  "ad": "Osmanlısal",
+  "dil": "tr",
+  "brandId": 7804913,
+  "aglar": "tiktok+instagram+youtube",
+  "sure_sn": [
+   10,
+   41
+  ],
+  "saatler": [
+   "09:00"
+  ],
+  "gunluk": "1 video",
+  "kit": "tools/kanallar + stok/URETIM.md"
+ },
+ "islamik": {
+  "ad": "İslamik",
+  "dil": "tr",
+  "brandId": 8012137,
+  "aglar": "tiktok+instagram+youtube",
+  "sure_sn": [
+   10,
+   41
+  ],
+  "saatler": [
+   "16:00"
+  ],
+  "gunluk": "1 video",
+  "kit": "tools/kanallar + stok/URETIM.md"
+ },
+ "motivasyonel": {
+  "ad": "Motivasyonel",
+  "dil": "tr",
+  "brandId": 8012638,
+  "aglar": "tiktok+instagram+youtube",
+  "sure_sn": [
+   10,
+   41
+  ],
+  "saatler": [
+   "09:00"
+  ],
+  "gunluk": "1 video",
+  "kit": "tools/kanallar + stok/URETIM.md"
+ },
+ "yemeksel": {
+  "ad": "Yemeksel",
+  "dil": "tr",
+  "brandId": 8012683,
+  "aglar": "instagram+youtube",
+  "sure_sn": [
+   10,
+   41
+  ],
+  "saatler": [
+   "09:00"
+  ],
+  "gunluk": "1 video",
+  "kit": "tools/kanallar + stok/URETIM.md"
+ }
 }

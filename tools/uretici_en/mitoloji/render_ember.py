@@ -178,7 +178,7 @@ def captions(im,t):
         ws=words[ch[0]][1];we=words[ch[-1]][2]
         if ws-0.05<=t<we+0.3:
             txt=[words[k][0] for k in ch];full=" ".join(txt)
-            tw=d.textlength(full,font=FS);x=540-tw/2;y=1400
+            tw=d.textlength(full,font=FS);x=540-tw/2;y=1150
             for k,wd in zip(ch,txt):
                 cur=words[k][1]-0.03<=t<words[k][2]+0.08
                 cc=(255,200,87) if cur else (255,255,255)
