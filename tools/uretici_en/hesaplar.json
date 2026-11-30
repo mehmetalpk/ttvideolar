@@ -1,0 +1,8 @@
+{
+  "_not": "5 İngilizce hesap. voice_id boşsa ses henüz seçilmedi (hesap açılırken karar verilir). saat: Europe/Istanbul. Kullanıcı adları TikTok'ta müsait bulunanlardır; YouTube/Instagram kontrol edilmedi.",
+  "story":     {"ad":"Story",     "tiktok":"talesfromtheloft", "stil":"Redditsel tarzı animasyonlu 3 partlık seri (stil kararı hesap açılırken)", "voice_id":null,"voice":null, "gunluk":"1 seri (3 part)", "sure_sn":[60,120], "saatler":null, "kit":"TASLAK"},
+  "tarih":     {"ad":"Tarih",     "tiktok":"historyrewindhq", "stil":"belirlenmedi", "voice_id":null,"voice":null, "gunluk":null, "sure_sn":[15,60], "saatler":null, "kit":"YOK"},
+  "geography": {"ad":"Geography", "tiktok":"geoshortsdaily", "stil":"belirlenmedi", "voice_id":null,"voice":null, "gunluk":null, "sure_sn":[15,60], "saatler":null, "kit":"YOK"},
+  "streamer":  {"ad":"Streamer",  "tiktok":"noobtostreamer", "stil":"piksel sanatı (16-bit), karakter Jay Orbit 19", "voice_id":"wSqOdjeNqDrHcoK0zorF","voice":"Lukas", "gunluk":"1 video, A/B oylama", "sure_sn":[60,90], "saatler":["15:00"], "test_saatleri_ilk14gun":["12:00","15:00","20:00"], "kit":"HAZIR: jay/render_jay.py"},
+  "mitoloji":  {"ad":"Mitoloji",  "tiktok":"mythsofolympushq", "stil":"boyama 2D, koyu mavi-altın, silüet yüzler; anlatıcı Ember (fener)", "voice_id":"KMLpM4tgKxYUlv81Ue0p","voice":"Christian", "gunluk":"2 video", "sure_sn":[90,120], "saatler":["12:00","19:00"], "kit":"HAZIR: mitoloji/render_ember.py"}
+}

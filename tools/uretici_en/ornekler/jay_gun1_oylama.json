@@ -1,0 +1,8 @@
+{
+  "day": 2, "total": 30, "game": "PIXEL SIEGE",
+  "live_from_start": true,
+  "viewers": [[0,1],[6,2]],
+  "chat": [[5,"pixelpal","hi jay"],[9,"nobody42","lol"]],
+  "vote": {"A": "Say hi and keep streaming", "B": "Quit and sleep"}, "vote_last_sec": 4.5,
+  "audio": "gun2.mp3", "align": "gun2.align.json"
+}

@@ -1,0 +1,11 @@
+{
+  "_not": "scenes: from_word = sahnenin başladığı kelime sırası (0'dan). audio/align lib/tts.py çıktısı.",
+  "audio": "medusa.mp3", "align": "medusa.align.json",
+  "scenes": [
+    {"preset": "lantern_river", "from_word": 0},
+    {"preset": "figure_moon", "figure": "medusa", "from_word": 13},
+    {"preset": "crowd", "figure": "medusa", "from_word": 26},
+    {"preset": "ripples", "from_word": 33},
+    {"preset": "lantern_close", "from_word": 38}
+  ]
+}

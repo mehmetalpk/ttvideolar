@@ -1,0 +1,7 @@
+{
+  "_not": "audio/align: lib/tts.py çıktısı (ad.mp3, ad.align.json). Alanlar: day,total,game,golive_word (o kelimede LIVE olur),viewers [[sn,sayı]],chat [[sn,isim,mesaj]],vote {A,B} (son vote_last_sn saniyede oylama kartı)",
+  "day": 1, "total": 30, "game": "PIXEL SIEGE",
+  "golive_word": "Go",
+  "viewers": [[0,0]],
+  "audio": "gun1.mp3", "align": "gun1.align.json"
+}
