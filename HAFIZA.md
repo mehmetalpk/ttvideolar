@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 21:46 | mehmetalp | Küçük hesaplar 03:55 görevi (trig_01Gn…) kullanıcı tarafından KAPATILDI (yeni brand eşleşmesiyle çakışıyordu; G2 üretimi devraldı). Alıcı görevi 21:41 çalışması düzeltmeden önce başlamış olabilir; rapora göre kontrol edilecek.
 - 2026-11-30 21:56 | mehmetalp | Zamanlı görevler tarandı. Alıcı kuralı düzeltildi: gerçek slot paket.json `not` "DD.MM SS:DD slotu içindir"den okunur, çakışmada KAYDIRMA yok (part sırası bozulur). Küçük hesaplar 03:55 görevi (trig_01Gn…) yeni brand eşleşmesiyle çakışıyor (Türkçe video İngilizce hesaba gidebilir): kapatma izni reddedildi, kullanıcı kararı bekliyor.
 - 2026-11-30 21:46 | mehmetalp | Alıcı kuralları tools/uretici_hesap/README.md "Alıcı: tarih ve çakışma kuralları"na yazıldı (slot tarihi manifestten, klasörden değil; çakışmada sonraki boş slot; olası tekrar sadece raporlanır). Arkadaşın Claude için düzeltme promptu kullanıcıya verildi.
 - 2026-11-30 21:35 | mehmetalp | Yeni hesapların bağlı olduğu 5 brand'deki (Mitoloji 8012261, Streamer 8012351, Story 8012480, Tarih 8012559, Geography 8012683) 27 planlı Türkçe video taslağa çevrildi (silme aracı yok; yayınlanmaz). Açık: Yemeksel TR için yeni brand/bağlantı gerek; Motivasyonel IG bağlı değil; G2 paketleri gerçek slot tarihli klasöre konmalı (alıcı paket.json slot tarihini esas alsın).
