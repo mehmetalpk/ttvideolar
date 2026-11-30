@@ -1,0 +1,26 @@
+Bu mesajdaki işi SEN yap; kullanıcı hiçbir şey kurmayacak. Amaç: 3 yeni İngilizce hesap (Story, Tarih, Geography) için video üretimini kurmak. Metricool'a, sosyal medyaya, e-postaya ASLA gönderi/planlama/mesaj YAPMA; yalnızca video üretip GitHub `mehmetalpk/medya` deposuna teslim edersin. Planlamayı başka bir hesap yapar. Daha önce G1–G4 için yaptığın kuralların AYNISI geçerli: anahtarlar (ElevenLabs, GitHub) G1–G4'te nasıl verildiyse öyle ver (ortam değişkeni ya da görev metni); ekrana, loglara, commit'e, depoya ASLA yazma. Bulutta zamanlanmış görev kullan; yoksa kullanıcıya söyle ve DUR. Ağ: api.elevenlabs.io, github.com, raw.githubusercontent.com, npm/pip açık.
+
+===== 0. ÖNCE OKU =====
+`mehmetalpk/ttvideolar` deposunu çek: `tools/uretici_en/README.md`, `hesaplar.json` (story/tarih/geography satırları GÜNCEL: voice_id, saatler, süre), `tools/uretici_en/lib/*`, `validate.py`, `medya/kit/README.md` (mevcut yamalar: tr_fix.js, caption_02.js, render_ember.py, render_jay.py), `tools/stil/01_duz_vektor_plus.html`, `02_kalin_kontur.html`, `tools/uretici_hesap/README.md` (teslim protokolü). Çelişkide hesaplar.json ve havuz.md üst notlarının en yenisi geçerli.
+
+===== 1. HESAPLAR (kullanıcı kararı) =====
+STORY (TikTok talesfromtheloft): günde 1 seri = 3 part, yayın 17:00 / 20:00 / 23:00 TR. Her part 60–120 sn. Sesler: kadın `G4Wh6MqJNTzYtuAeMqv5`, erkek `OjjbeZ9fYwwQS6wNbJCJ` (anlatıcı kahramanın cinsiyetine göre; aynı serinin üç partı aynı sesle). Stil: `tools/stil/02_kalin_kontur.html` motoru İNGİLİZCE metinle (Redditsel kitini yeniden kullan: medya/kit/tr_fix.js GEREKMEZ, İngilizcede Ğ/Ş yok; caption_02.js altyazı kuralları geçerli). Hikâyeler ÖZGÜN kurgu (gerçek Reddit gönderisi kopyalama yok), aile/komşu/iş/okul tadında gündelik drama-komedi; sonu part 3'te biter; P1'de güçlü kanca. Korku/şiddet/cinsellik yok.
+TARİH (historyrewindhq): günde 2 video, 14:00 ve 21:00 TR, 15–60 sn. Ses `Hsmirri4X6khvaZNtgT5`. Stil: `mitoloji/render_ember.py` motorunun çatalı, sepya/parşömen paleti (Mitoloji'nin fener/gece görünümünden FARKLI olmalı), sahneler: harita parşömeni, silüet figürler, belge/mühür, zaman çizgisi. Tek olay, kanca ilk 2 sn, "Did you know" klişesiyle açma. Gerçekler en az iki güvenilir kaynakla doğrula (WebSearch); uydurma tarih/rakam YOK; tartışmalı iddiada "historians disagree" de. Hassas savaş/soykırım detayını yumuşat, siyasi taraf tutma.
+GEOGRAPHY (geoshortsdaily): günde 2 video, 16:00 ve 23:00 TR, 15–60 sn. Ses `17bSMslPF4HPyQrGIXAG`. Stil: düz vektör harita animasyonu (01 Düz Vektör+ mantığı): ülke/şehir siluetleri, zoom, rota çizgisi, sayaç, etiket. Gerçekler en az iki kaynakla doğrula; sınır/ülke ismi tartışmalı yerlerde tarafsız ve doğru ifade (tartışmalı bölgeleri konu seçme).
+ORTAK: kapanış cümlesi yok/kısa; açıklamada ve başlıkta YouTube/profil yönlendirmesi yok; yapay zeka etiketi AÇIK; gerçek kişi/marka/telif yok; tiktok_baslik, yt_baslik, metin boş olamaz. KARAKTER GÜVENLİ BÖLGESİ: yüz y=450–1300, kafa ≤1250; alt 450 px ve sağ 150 px TikTok arayüzüyle örtülür, yazı/yüz/önemli nesne oraya konmaz; altyazı y≈1150; hook üstte y≈300–720. Kontak sayfasına bak.
+
+===== 2. BU GECE: KİT + ÖRNEK PAKET (kredi: hesap başına EN FAZLA 1–2 kısa video) =====
+a) Her hesap için render betiğini `medya/kit/<hesap>/` altına yaz (story: caption_02 kullanan Redditsel hattı; tarih: render_ember çatalı `render_tarih.py`; geography: `render_geo.py`). Her dosyanın ilk satırında amacı ve tarihi olsun. Yalnızca yeni ve test edilmiş dosyaları ekle; mevcut kit/ dosyalarına dokunma.
+b) Her hesap için 01.12 tarihli 1 örnek paket üret: `paket/2026-12-01/<hesap>/` (story: yalnızca P1 değil tüm 3 part). Bu paketlerde `hazir:false` YAZ (ben görmeden yayınlanmasın). Slot saatleri hesaplar.json'dan. `validate.py` TAMAM vermeli.
+c) Kit ve paketleri `medya`ya tek commit'te it. ElevenLabs'e gereğinden fazla istek ATMA.
+d) Kullanıcıya TEK kısa Türkçe mesaj: her hesap için hangi dosyalar, kaç video, kontak karelerinde yüzün güvenli bölgede olup olmadığı, süre, eksik/kararsız olanlar.
+
+===== 3. YARINDAN İTİBAREN: ZAMANLANMIŞ GÖREVLER (Europe/Istanbul, her gün; mevcut G1–G4'ten SONRA, aralıklı) =====
+G5 "Story günlük"  19:05 — YARININ(= çalıştığın günün ertesi) 1 serisi, 3 part.
+G6 "Tarih günlük"  19:45 — YARININ 2 videosu.
+G7 "Geography günlük"  20:25 — YARININ 2 videosu.
+Görev metni kısa olsun: ilgili `medya/kit/<hesap>/` dosyalarını KOPYALA ve KULLAN (her çalıştırmada yeniden yazma), konu/metin üret, ses, render, kontak kontrolü, pack, `paket.json` (paket_surumu 2, `tarih`=gerçek yayın günü, `saat`, `hesap`, `hazir:true` yalnızca kontroller geçerse), validate TAMAM, teslim. Aynı tarih/hesap `medya`da zaten `hazir:true` ise tekrar üretme. Sadece kendi hesabının klasörünü ekle/değiştir; 3 günden eski tarih klasörlerini sil, `medya/kit/` ve diğer hesaplara dokunma. Konu tekrarı yok: `medya`daki son 14 günün paket.json başlıklarına bak. Limit dolarsa öncelik: Redditsel > Streamer > Mitoloji > Story > Tarih > Geography; yarım video bırakma. Bir hesap sorun çıkarsa onu atla, özette yaz.
+G5–G7 görevlerini, kitin ve 01.12 örneklerinin kullanıcı tarafından onaylanmasından SONRA kur; onay gelmeden yalnızca bölüm 2'yi yap.
+
+===== 4. SONUÇ =====
+Özette API/GitHub anahtarı yok. Metricool, sosyal medya, e-posta kapsam dışı.
