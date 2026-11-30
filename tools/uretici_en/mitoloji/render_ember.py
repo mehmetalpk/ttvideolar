@@ -1,6 +1,7 @@
+# tools/uretici_en/mitoloji/render_ember.py yaması — 30.11.2026 (yeniden yazıldı)
 #!/usr/bin/env python3
 # Mitoloji (Ember) boyama tarzı video. Kullanım: python3 mitoloji/render_ember.py ornekler/mit_medusa.json cikti.mp4 [--audio x.mp3 --align x.align.json] [--still 2.0,8.0]
-# Sahne presetleri: lantern_river, figure_moon (figure: medusa|robed), crowd, ripples, lantern_close. Yeni mit için gerekirse presets ekle.
+# Sahne presetleri: hall (Midas sarayı), golden_river (Paktolos), lantern_river, figure_moon (figure: medusa|robed), crowd, ripples, lantern_close. Yeni mit için gerekirse presets ekle.
 import json,math,subprocess,sys,os,random
 sys.path.insert(0,os.path.join(os.path.dirname(__file__),'..','lib'))
 from common import *
@@ -15,8 +16,12 @@ def grad(top,bot,y0=0,y1=H):
     t=np.clip((YY-y0)/(y1-y0),0,1)[...,None]
     return top*(1-t)+bot*t
 def glow(img,x,y,r,color,k=1.0):
-    g=np.exp(-((XX-x)**2+(YY-y)**2)/(2*r*r))[...,None]*k
-    img+=g*color
+    # yalnızca etkilenen dikdörtgen (merkez±4r); eskiden tüm ekran hesaplanıyordu
+    xa=max(0,int(math.floor(x-4*r)));xb=min(W,int(math.ceil(x+4*r))+1)
+    ya=max(0,int(math.floor(y-4*r)));yb=min(H,int(math.ceil(y+4*r))+1)
+    if xa>=xb or ya>=yb:return
+    g=np.exp(-((XX[ya:yb,xa:xb]-x)**2+(YY[ya:yb,xa:xb]-y)**2)/(2*r*r))[...,None]*k
+    img[ya:yb,xa:xb]+=g*color
 rnd=random.Random(7)
 STARS=[(rnd.uniform(0,W),rnd.uniform(0,520),rnd.uniform(0.5,1.6),rnd.uniform(0,6.28)) for _ in range(90)]
 EMB=[(rnd.uniform(0,W),rnd.uniform(0,H),rnd.uniform(8,26),rnd.uniform(0,6.28),rnd.uniform(0.6,1.6)) for _ in range(34)]
@@ -31,19 +36,30 @@ def sky(t,moon=(380,190,46)):
     mg=(1-0.18*(((XX-mx+mr*0.3)**2+(YY-my+mr*0.3)**2)**0.5/mr))[...,None]
     img=np.where(m,MOON*np.clip(mg,0.75,1.0),img)
     return img
+_RB=None
+def _river_bg():
+    global _RB
+    if _RB is None:
+        y0=600;t=np.clip((YY[y0:H]-y0)/(H-y0),0,1)[...,None]
+        _RB=col('#0b1a38')*(1-t)+col('#050a1c')*t
+    return _RB
 def river(img,t,lx=None,ly=None):
     y0=600
-    rv=grad(col('#0b1a38'),col('#050a1c'),y0,H)
-    msk=(YY>=y0)[...,None]
-    img=np.where(msk,rv,img)
-    # shimmer lines
+    # nehir zemini yalnızca y0..H satırlarında
+    img[y0:H]=_river_bg()
+    # shimmer lines: her çizgi yalnızca y±1,4 satır, x±wlen
     for i in range(46):
         y=y0+8+i*7.4
         x=(i*97+t*(18+i%5*6))%(W+120)-60
         wlen=30+(i%6)*18
         a=0.25+0.1*math.sin(t*3+i)
-        g=((abs(YY-y)<1.4)&(abs(XX-x)<wlen))[...,None]*a
-        img+=g*GOLD*(0.5 if lx is None else 1.0)*np.exp(-abs(XX-(lx if lx else x))/260)[...,None] if lx else g*col('#6f8fd0')*0.6
+        ya=max(0,int(math.floor(y-1.4))-1);yb=min(H,int(math.ceil(y+1.4))+2)
+        xa=max(0,int(math.floor(x-wlen))-1);xb=min(W,int(math.ceil(x+wlen))+2)
+        if xa>=xb or ya>=yb:continue
+        Y=YY[ya:yb,xa:xb];X=XX[ya:yb,xa:xb]
+        g=((abs(Y-y)<1.4)&(abs(X-x)<wlen))[...,None]*a
+        if lx:img[ya:yb,xa:xb]+=g*GOLD*1.0*np.exp(-abs(X-lx)/260)[...,None]
+        else:img[ya:yb,xa:xb]+=g*col('#6f8fd0')*0.6
     return img
 def lantern(img,x,y,s,t):
     fl=1+0.08*math.sin(t*9)+0.05*math.sin(t*14.3)
@@ -135,7 +151,62 @@ def preset_lantern_close(t,p,pr):
     img=lantern(img,270,560,2.2,t)
     im=Image.fromarray(np.clip(img,0,255).astype(np.uint8));d=ImageDraw.Draw(im);draw_lantern_body(d,270,560,2.2)
     return im,1.02+0.04*p,270,560
-PRESETS=dict(lantern_river=preset_lantern_river,figure_moon=preset_figure_moon,crowd=preset_crowd,ripples=preset_ripples,lantern_close=preset_lantern_close)
+# --- Midas için yeni presetler (30.11) ---
+def king(im,t,x,y,s=1.0,ears=False,arm=0.0):
+    """Silüet kral: cüppe + taç (+ isteğe bağlı eşek kulağı). y = başın merkezi civarı."""
+    d=ImageDraw.Draw(im);k=(4,6,14);sw=math.sin(t*1.2)*2*s
+    d.polygon([(x-20*s,y+22*s),(x+20*s,y+22*s),(x+58*s,y+56*s),(x+70*s+sw,y+170*s),(x+100*s+sw,y+280*s),(x-100*s-sw,y+280*s),(x-70*s-sw,y+170*s),(x-58*s,y+56*s)],fill=k)
+    d.rectangle([x-11*s,y+4*s,x+11*s,y+28*s],fill=k)
+    if ears:
+        for sg in(-1,1):d.polygon([(x+sg*16*s,y-18*s),(x+sg*34*s,y-82*s),(x+sg*44*s,y-30*s),(x+sg*20*s,y+4*s)],fill=k)
+    d.ellipse([x-23*s,y-30*s,x+23*s,y+18*s],fill=k)
+    cr=(255,200,87)
+    d.polygon([(x-24*s,y-26*s),(x-24*s,y-52*s),(x-12*s,y-40*s),(x,y-64*s),(x+12*s,y-40*s),(x+24*s,y-52*s),(x+24*s,y-26*s)],fill=cr)
+    d.rectangle([x-24*s,y-30*s,x+24*s,y-22*s],fill=(232,154,44))
+    return im
+def preset_hall(t,p,pr):
+    """Saray salonu: silüet kral, altın ışıltı. Kral başı y≈2x(430), sağ 150px ve alt 450px boş."""
+    top=col('#1a1026');bot=col('#07050d')
+    img=grad(top,bot,0,H).copy()
+    # arka duvardan altın ışık (taht arkası)
+    kx=pr.get('x',250)
+    fl=1+0.05*math.sin(t*2.3)+0.03*math.sin(t*5.1)
+    glow(img,kx,430,190*fl,GOLD2,0.55);glow(img,kx,430,80*fl,col('#fff1c2'),0.45)
+    im=Image.fromarray(np.clip(img,0,255).astype(np.uint8));d=ImageDraw.Draw(im);dk=(5,6,14)
+    # sütunlar (sol/sağ), zemin
+    for cx in(40,150,350,450):
+        s=0.7 if cx in(150,350) else 1.0
+        d.rectangle([cx-16*s,150,cx+16*s,700],fill=(13,10,22));d.rectangle([cx-22*s,140,cx+22*s,158],fill=(24,18,34));d.rectangle([cx-22*s,690,cx+22*s,706],fill=(24,18,34))
+    d.polygon([(0,700),(W,700),(W,H),(0,H)],fill=(9,7,16))
+    # taht basamakları
+    d.polygon([(kx-120,700),(kx+120,700),(kx+150,740),(kx-150,740)],fill=(30,22,40))
+    # altın ışık hüzmesi zeminde
+    arr=np.array(im,np.float32);glow(arr,kx,705,70,GOLD,0.25)
+    # yüzen altın tozu
+    for x0,y0,r,ph,sp in EMB:
+        glow(arr,(x0+12*math.sin(t*1.1+ph))%W,(y0-t*14*sp)%700,2.4,GOLD,0.4*(0.5+0.5*math.sin(t*3+ph)))
+    im=Image.fromarray(np.clip(arr,0,255).astype(np.uint8))
+    king(im,t,kx,430,1.25,ears=pr.get('ears',False))
+    return im,1.0+0.06*p,kx,480
+def preset_golden_river(t,p,pr):
+    """Paktolos: altın kumlu nehir. Altın parıltılı akış, solda kumsal, kral/figür sağda değil ortada-solda."""
+    img=sky(t,(380,170,46));img=river(img,t,300,640)
+    # altın kum bankı + parıltılar
+    for k2 in range(26):
+        xx=40+k2*14+8*math.sin(t*1.7+k2);yy=655+(k2*37%60)
+        glow(img,xx,yy,5+(k2%3)*2,GOLD,0.22*(0.5+0.5*math.sin(t*4+k2*1.3)))
+    for k2 in range(18):
+        glow(img,300+12*math.sin(t*2.6+k2),615+k2*14,9+k2*0.5,GOLD,0.12)
+    im=Image.fromarray(np.clip(img,0,255).astype(np.uint8));d=ImageDraw.Draw(im)
+    d.polygon([(0,H),(0,650),(70,634),(170,656),(250,720),(290,H)],fill=(58,42,20))
+    d.polygon([(0,H),(0,668),(70,652),(150,676),(215,730),(250,H)],fill=(96,70,28))
+    arr=np.array(im,np.float32)
+    for k2 in range(40):  # kum tanecikleri (altın)
+        glow(arr,10+(k2*53)%230,672+(k2*29)%90,1.6,GOLD,0.6*(0.5+0.5*math.sin(t*5+k2*0.9)))
+    im=Image.fromarray(np.clip(arr,0,255).astype(np.uint8))
+    if pr.get('king',True):king(im,t,pr.get('x',140),400,1.0)
+    return im,1.0+0.05*p,230,480
+PRESETS=dict(hall=preset_hall,golden_river=preset_golden_river,lantern_river=preset_lantern_river,figure_moon=preset_figure_moon,crowd=preset_crowd,ripples=preset_ripples,lantern_close=preset_lantern_close)
 def scene(i,t):
     lt=t-SC[i][0];span=SC[i][1]-SC[i][0];p=min(1,lt/span)
     im,zoom,cx,cy=PRESETS[SCN[i]['preset']](t,p,SCN[i])

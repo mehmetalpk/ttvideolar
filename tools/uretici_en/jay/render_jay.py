@@ -1,3 +1,4 @@
+# tools/uretici_en/jay/render_jay.py yaması — 30.11.2026 (yeniden yazıldı)
 #!/usr/bin/env python3
 """Streamer (Jay Orbit) piksel sanatı video. Kullanım:
   python3 jay/render_jay.py ornekler/jay_gun1.json cikti.mp4 [--audio x.mp3 --align x.align.json] [--still 4.0,7.9]
@@ -26,10 +27,26 @@ def wrap(d,s,f,maxw):
     if cur:out.append(cur)
     return out
 
+def merge_singles(words,chunks,maxch=28):
+    """Tek kelimelik balonları önceki (yoksa sonraki) balona kat; birleşen balon çok uzunsa (>=4 kelime) ikiye böl (her yarı >=2 kelime)."""
+    ch=[list(c) for c in chunks];k=0
+    while k<len(ch):
+        if len(ch[k])==1 and len(ch)>1:
+            if k>0:ch[k-1]+=ch[k];del ch[k]
+            else:ch[1]=ch[0]+ch[1];del ch[0]
+            continue
+        k+=1
+    out=[]
+    for c in ch:
+        if len(c)>=4 and len(" ".join(words[i][0] for i in c))>maxch:h=len(c)//2;out+=[c[:h],c[h:]]
+        else:out.append(c)
+    return out
+BUBBLE_LEAD,HL_EARLY=0.1,0.08  # balon ilk kelimeden 0,1 sn önce tam boyda (büyüme animasyonu yok); vurgu 0,08 sn erken
+
 class Jay:
     def __init__(s,spec,mp3,align):
         s.sp=spec;s.words=load_words(align);s.amp=load_envelope(mp3);s.dur=audio_duration(mp3)+0.6
-        s.chunks=make_chunks(s.words)
+        s.chunks=merge_singles(s.words,make_chunks(s.words))
         gw=spec.get('golive_word')
         s.t_live=None;s.t_press=None
         if gw:
@@ -117,21 +134,24 @@ class Jay:
         if not (s.vote and t>=s.vote_t):
             for ch in s.chunks:
                 ws=s.words[ch[0]][1];we=s.words[ch[-1]][2]
-                if ws-0.05<=t<we+0.25:
+                if ws-BUBBLE_LEAD<=t<we+0.25:
                     txt=[s.words[k][0] for k in ch];full=" ".join(txt);tw=d.textlength(full,font=f14);x=135-tw/2;y=292
                     R(d,int(x)-4,y-8,int(x+tw)+4,y+10,(0,0,0))
                     for k,wd in zip(ch,txt):
-                        cur=s.words[k][1]-0.03<=t<s.words[k][2]+0.06
+                        cur=s.words[k][1]-HL_EARLY<=t<s.words[k][2]+0.06
                         d.text((x,y),wd,font=f14,fill=P['yel'] if cur else P['white'],anchor='lm');x+=d.textlength(wd+" ",font=f14)
                     break
         return im
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument('spec');ap.add_argument('out')
-    ap.add_argument('--audio');ap.add_argument('--align');ap.add_argument('--still')
+    ap.add_argument('--audio');ap.add_argument('--align');ap.add_argument('--still');ap.add_argument('--chunks',action='store_true')
     o=ap.parse_args();spec=json.load(open(o.spec))
     mp3=o.audio or spec['audio'];al=o.align or spec['align']
     J=Jay(spec,mp3,al)
+    if o.chunks:
+        for c in J.chunks:print(round(J.words[c[0]][1],2),' '.join(J.words[i][0] for i in c))
+        print('tek kelimelik balon:',sum(len(c)<2 for c in J.chunks));sys.exit()
     if o.still:
         for tt in map(float,o.still.split(',')):J.frame(tt).resize((540,960),Image.NEAREST).save(f'jay_still_{tt}.png')
         sys.exit()

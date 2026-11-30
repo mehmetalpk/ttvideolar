@@ -1,0 +1,10 @@
+# kit/ — yamalar (30.11.2026)
+
+**Not:** Dosyalar YENİDEN YAZILDI; 30.11 bulut oturumlarındaki orijinal kopyalar korunmadı. Hepsi ttvideolar'daki orijinallerden türetildi, ilk satırları hedef yolunu söyler. Dosyalarda anahtar/kişisel bilgi/kazanç yok.
+
+- `tr_fix.js` → `tools/stil/02_kalin_kontur.html` (+ Lilita One kullanan her anim): canvas fillText/strokeText/measureText'i sarar; Lilita'da olmayan Ğ ğ Ş ş İ'yi temel harf + çizilmiş işaretle basar. Test: Playwright, "ÜST KOMŞUM DEĞİŞİK İĞNE ağaç şişe" PNG'si görsel kontrolde doğru.
+- `render_ember.py` → `tools/uretici_en/mitoloji/render_ember.py`: `glow()`/`river()` yalnızca etkilenen dikdörtgeni hesaplar; yeni presetler `hall`, `golden_river` (Midas). Test (sahte ses, 7 kare): kare başı ~2,46 sn → ~0,13 sn (~19×); ortalama mutlak piksel farkı ≈ 0,001/255 (maks 3). `hall`/`golden_river` kareleri görsel kontrolde güvenli bölgede.
+- `pipe.py` → `tools/kanallar/pipe.py`: yeni `wordcaps` adımı (`audio` kısayoluna da eklendi): ElevenLabs hizalamasından kelime zamanı → balonlar (≥2 kelime, 0,1 sn önce, vurgu 0,08 sn erken, iç başlar 0,3 yumuşatma, kelime ≥0,1 sn); `wordcaps.js.txt` üretir. Test (sahte hizalama, ses yok): tek kelimelik balon 0, kelime sırası korunur, aralıklar ≥0,1 sn.
+- `kanallar_karaoke_patch.js` → `tools/kanallar/ortak/kanallar_karaoke_patch.js` (pipe.py build'e ekler): `CAP` dizisini `WORDCAPS` ile yerinde değiştirir; `karaoke()` değişmez. Test: node ile CAP değişimi doğrulandı.
+- `render_jay.py` → `tools/uretici_en/jay/render_jay.py`: tek kelimelik balonlar önceki (yoksa sonraki) balona katılır, balon 0,1 sn önce, vurgu 0,08 sn erken; `--chunks` ile liste yazdırır. Test: `jay_gun1*.json` + sahte hizalama → tek kelimelik balon 0; `--still` kareleri alındı.
+- `caption_02.js` → `tools/stil/02_kalin_kontur.html` (G1 Redditsel): TIMDATA'dan balon, `capState` + `STYLE.caption` (rubber ölçeği yok). Takılma talimatı dosyanın başında. Test: sahte TIMDATA ile `?still` kareleri alındı, balonlar ve vurgu görüldü.

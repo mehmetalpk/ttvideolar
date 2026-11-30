@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Video pipeline. usage: pipe.py <dir> <kanal> <step...>
-steps: tts fast align build prev render mux all
+steps: tts fast align wordcaps build prev render mux all
 <dir>/script.txt : one phrase per line; blank line = paragraph; optional 'spoken || caption'
 <dir>/scenes.js.txt : shot(a,b,f) calls
 <dir>/prev.json : optional [[scene,t],...] ; <dir>/dums.json optional
@@ -96,6 +96,75 @@ def align():
     open(f'{D}/shots.js.txt', 'w').write('const PH=' + json.dumps(PH, ensure_ascii=False) + ';\n')
     for i, (t, c) in enumerate(PH): print(i, t, c)
 
+# ---- Kelime kelime altyazı (wordcaps) — 30.11.2026 ----
+# ElevenLabs hizalamasından kelime zamanları -> balonlar. Kurallar: her balon >=2 kelime (cümle sonundaki tek kelime önceki balona katılır),
+# balon ilk kelimeden 0,1 sn önce tam boyda (büyüme animasyonu yok), vurgu ~0,08 sn erken, iç kelime başları yumuşatılır, her kelime >=0,1 sn.
+BUBBLE_LEAD, HL_EARLY, SMOOTH, MIN_WORD = 0.1, 0.08, 0.3, 0.1
+MAXW, MAXCH = 4, 26
+
+def word_times(alignment, lead=0.0, atempo=1.0):
+    """alignment: ElevenLabs {'characters','character_start_times_seconds','character_end_times_seconds'} -> [(kelime, başlangıç, bitiş)] (hızlandırılmış ses zamanı)."""
+    ch, S, E = alignment['characters'], alignment['character_start_times_seconds'], alignment['character_end_times_seconds']
+    words, cur, st, en, depth = [], '', 0.0, 0.0, 0
+    for c, a, b in zip(ch, S, E):
+        if c == '[': depth += 1; continue
+        if c == ']': depth = max(0, depth - 1); continue
+        if depth: continue
+        if c.isspace():
+            if cur: words.append((cur, st, en)); cur = ''
+        else:
+            if not cur: st = a
+            cur += c; en = b
+    if cur: words.append((cur, st, en))
+    f = lambda v: max(0.0, (v - lead) / atempo)
+    return [(w, f(a), f(b)) for w, a, b in words]
+
+def bubbles(words, maxw=MAXW, maxch=MAXCH):
+    """Kelime indeks listeleri. Cümle sonu / maxw / maxch'te böl; tek kelimelik balon önceki balona (yoksa sonrakine) katılır."""
+    groups, cur = [], []
+    for i, (w, _, _) in enumerate(words):
+        cur.append(i)
+        if w[-1] in '.!?…' or len(cur) >= maxw or len(' '.join(words[k][0] for k in cur)) >= maxch:
+            groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    k = 0
+    while k < len(groups):
+        if len(groups[k]) == 1 and len(groups) > 1:
+            if k > 0: groups[k-1] += groups[k]; del groups[k]
+            else: groups[1] = groups[0] + groups[1]; del groups[0]
+            continue
+        k += 1
+    return groups
+
+def wordcaps_build(words, groups):
+    """[{s,e,words,st}] — s: balon başı, st: kelime vurgu zamanları (erken), hepsi hızlandırılmış ses zamanı."""
+    S = [w[1] for w in words]; S2 = list(S)
+    for g in groups:
+        for j in range(1, len(g) - 1):  # iç kelimeler
+            k = g[j]; S2[k] = S[k] + SMOOTH * ((S[g[j-1]] + S[g[j+1]]) / 2 - S[k])
+    for k in range(1, len(S2)):  # sıra korunur, her kelime >= MIN_WORD
+        S2[k] = max(S2[k], S2[k-1] + MIN_WORD)
+    caps = []
+    for gi, g in enumerate(groups):
+        st = [round(max(0.0, S2[k] - HL_EARLY), 3) for k in g]
+        s = max(0.0, S2[g[0]] - BUBBLE_LEAD)
+        last_end = words[g[-1]][2]
+        e = last_end + 0.5 if gi == len(groups) - 1 else min(max(S2[groups[gi+1][0]] - BUBBLE_LEAD, last_end), last_end + 0.4)
+        e = max(e, st[-1] + MIN_WORD)
+        caps.append({'s': round(s, 3), 'e': round(e, 3), 'words': [words[k][0] for k in g], 'st': st})
+    for i in range(1, len(caps)):  # balonlar çakışmasın
+        if caps[i]['s'] < caps[i-1]['e']: caps[i-1]['e'] = caps[i]['s']
+    return caps
+
+def wordcaps():
+    a = json.load(open(f'{D}/align.json'))
+    lead = json.load(open(f'{D}/lead.json'))['lead'] if os.path.exists(f'{D}/lead.json') else 0.0
+    W = word_times(a['alignment'], lead, ATEMPO); G = bubbles(W); C = wordcaps_build(W, G)
+    json.dump(C, open(f'{D}/wordcaps.json', 'w'), ensure_ascii=False)
+    open(f'{D}/wordcaps.js.txt', 'w').write('const WORDCAPS=' + json.dumps(C, ensure_ascii=False) + ';\n')
+    print('kelime', len(W), 'balon', len(C), 'tek kelimelik balon', sum(1 for c in C if len(c['words']) < 2))
+    for c in C: print(c['s'], c['e'], ' '.join(c['words']))
+
 def build():
     wm = WM[K]
     common = rd(f'{R}/ortak/common.js.txt').replace('@islamikhikayeler', wm).replace('@KANAL', wm)
@@ -107,7 +176,7 @@ def build():
         parts += [common, osm, rd(f'{R}/osmanlisal/osm_extra.js.txt')]
     else:
         parts += [common]
-    parts += [rd(f'{R}/ortak/extra.js.txt'), rd(f'{R}/ortak/bio.js.txt'), rd(f'{R}/ortak/krim.js.txt'), rd(f'{R}/ortak/plus.js.txt')] + [rd(f'{R}/ortak/{e}.js.txt') for e in EXTRA.get(K, [])] + [rd(f'{R}/ortak/outro.js.txt'), (f'const PART={rd(D+"/part.txt").strip()};' if os.path.exists(f'{D}/part.txt') else 'const PART=0;'), rd(f'{D}/scenes.js.txt')]
+    parts += [rd(f'{R}/ortak/extra.js.txt'), rd(f'{R}/ortak/bio.js.txt'), rd(f'{R}/ortak/krim.js.txt'), rd(f'{R}/ortak/plus.js.txt')] + [rd(f'{R}/ortak/{e}.js.txt') for e in EXTRA.get(K, [])] + ([rd(f'{D}/wordcaps.js.txt'), rd(f'{R}/ortak/kanallar_karaoke_patch.js')] if os.path.exists(f'{D}/wordcaps.js.txt') else []) + [rd(f'{R}/ortak/outro.js.txt'), (f'const PART={rd(D+"/part.txt").strip()};' if os.path.exists(f'{D}/part.txt') else 'const PART=0;'), rd(f'{D}/scenes.js.txt')]
     tail = """
 window.SCENES=S.map(s=>s.d);window.G0=S.map(s=>s.g0);
 window.draw=function(i,t){x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.setLineDash([]);x.lineCap='round';S[i].f(t);karaoke(S[i].g0+t);watermark();if(PART)partBadge(PART);};
@@ -154,6 +223,6 @@ def mux(name='final.mp4'):
     sh(f'cd {D} && ffmpeg -y -f concat -safe 0 -i out/list.txt -i voice_fast.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest {name}')
     print('final', round(dur(f'{D}/{name}'), 2), 's', os.path.getsize(f'{D}/{name}') // 1024 // 1024, 'MB')
 
-steps = {'tts': tts, 'fast': fast, 'align': align, 'build': build, 'prev': prev, 'render': render, 'mux': mux}
-for s in (['tts', 'fast', 'align'] if STEPS == ['audio'] else STEPS):
+steps = {'tts': tts, 'fast': fast, 'align': align, 'wordcaps': wordcaps, 'build': build, 'prev': prev, 'render': render, 'mux': mux}
+for s in (['tts', 'fast', 'align', 'wordcaps'] if STEPS == ['audio'] else STEPS):
     steps[s]()
