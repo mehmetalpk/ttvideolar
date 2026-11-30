@@ -1,0 +1,180 @@
+{
+ "_not": "Geography örnek spec (Baikal); audio/align yollarını değiştir — 30.11.2026",
+ "hook": "The deepest lake|on Earth",
+ "scenes": [
+  {
+   "hl_fade": true,
+   "from_phrase": "The deepest lake",
+   "view": {
+    "from": [
+     60,
+     40,
+     3.2
+    ],
+    "to": [
+     100,
+     52,
+     9
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "zoom_t": 3.2
+  },
+  {
+   "from_phrase": "Lake Baikal, in",
+   "view": {
+    "from": [
+     100,
+     52,
+     9
+    ],
+    "to": [
+     108,
+     53.5,
+     40
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "lakes": [
+    "Lake Baikal"
+   ],
+   "points": [
+    {
+     "name": "Lake Baikal",
+     "ll": [
+      108,
+      53.5
+     ],
+     "at": 1.2
+    }
+   ],
+   "zoom_t": 3.5
+  },
+  {
+   "from_phrase": "plunges more than",
+   "view": {
+    "from": [
+     108,
+     53.5,
+     40
+    ],
+    "to": [
+     108,
+     53.5,
+     55
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "lakes": [
+    "Lake Baikal"
+   ],
+   "points": [
+    {
+     "ll": [
+      108,
+      53.5
+     ],
+     "at": 0.0
+    }
+   ],
+   "counter": {
+    "to": 1600,
+    "unit": "+ m",
+    "label": "deep, about a mile",
+    "at": 0.3,
+    "dur": 2.2
+   },
+   "zoom_t": 6
+  },
+  {
+   "from_phrase": "It holds roughly",
+   "view": {
+    "from": [
+     108,
+     53.5,
+     55
+    ],
+    "to": [
+     100,
+     52,
+     12
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "lakes": [
+    "Lake Baikal"
+   ],
+   "stat": {
+    "big": "~20%",
+    "small": "of unfrozen fresh water",
+    "at": 0.4
+   },
+   "zoom_t": 3
+  },
+  {
+   "from_phrase": "And it is more",
+   "view": {
+    "from": [
+     100,
+     52,
+     12
+    ],
+    "to": [
+     108,
+     53.5,
+     45
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "lakes": [
+    "Lake Baikal"
+   ],
+   "stat": {
+    "big": "20M+ years",
+    "small": "old",
+    "at": 0.3
+   },
+   "zoom_t": 3
+  },
+  {
+   "from_phrase": "UNESCO made it",
+   "view": {
+    "from": [
+     108,
+     53.5,
+     45
+    ],
+    "to": [
+     108,
+     53.5,
+     60
+    ]
+   },
+   "highlight": [
+    "Russia"
+   ],
+   "lakes": [
+    "Lake Baikal"
+   ],
+   "stat": {
+    "big": "1996",
+    "small": "UNESCO World Heritage Site",
+    "at": 0.4
+   },
+   "zoom_t": 4
+  }
+ ],
+ "handle": "@geoshortsdaily",
+ "audio": "audio/g1.mp3",
+ "align": "audio/g1.align.json"
+}

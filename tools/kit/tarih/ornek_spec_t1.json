@@ -1,0 +1,77 @@
+{
+ "_not": "Tarih örnek spec (Rosetta); audio/align yollarını değiştir — 30.11.2026",
+ "hook": "For 1,400 years,|nobody could read|hieroglyphs",
+ "scenes": [
+  {
+   "preset": "stone",
+   "from_phrase": "For about fourteen hundred",
+   "year": "Ancient Egypt"
+  },
+  {
+   "preset": "map",
+   "from_phrase": "Then, in seventeen",
+   "year": "1799",
+   "route": [
+    [
+     150,
+     420
+    ],
+    [
+     300,
+     360
+    ]
+   ],
+   "pin": [
+    300,
+    360
+   ],
+   "label": "Rashid (Rosetta)"
+  },
+  {
+   "preset": "stone",
+   "from_phrase": "It carried one royal",
+   "year": "196 BC"
+  },
+  {
+   "preset": "document",
+   "from_phrase": "Scholars could read the",
+   "title": "GREEK",
+   "year": "The key",
+   "seal": "A"
+  },
+  {
+   "preset": "figures",
+   "from_phrase": "By comparing the lines",
+   "year": "1822",
+   "figs": [
+    {
+     "kind": "scholar",
+     "x": 270,
+     "s": 1.15
+    }
+   ]
+  },
+  {
+   "preset": "timeline",
+   "from_phrase": "Jean-François Champollion announced",
+   "marks": [
+    {
+     "year": "196 BC"
+    },
+    {
+     "year": 1799
+    },
+    {
+     "year": 1822
+    }
+   ]
+  },
+  {
+   "preset": "stone",
+   "from_phrase": "One broken stone",
+   "year": "The Rosetta Stone"
+  }
+ ],
+ "audio": "audio/t1.mp3",
+ "align": "audio/t1.align.json"
+}

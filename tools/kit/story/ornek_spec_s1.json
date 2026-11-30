@@ -1,0 +1,203 @@
+{
+ "_not": "Story örnek spec (01.12 P1); audio/align yollarını kendi ses dosyalarınla değiştir — 30.11.2026",
+ "handle": "@talesfromtheloft",
+ "part": 1,
+ "parts": 3,
+ "tail": 2.0,
+ "audio": "audio/s1.mp3",
+ "align": "audio/s1.align.json",
+ "hook": [
+  {
+   "text": "MY NEIGHBOR SENT ME",
+   "accent": false
+  },
+  {
+   "text": "AN INVOICE FOR",
+   "accent": false
+  },
+  {
+   "text": "A CASSEROLE!",
+   "accent": true
+  }
+ ],
+ "cast": {
+  "hero": {
+   "skin": "#b9763f",
+   "hair": "#2b1a12",
+   "shirt": "#ff7a59",
+   "style": "curly"
+  },
+  "pruitt": {
+   "skin": "#f2c29b",
+   "hair": "#d5d6de",
+   "shirt": "#9b6bd1",
+   "top2": "#fff0c8",
+   "style": "gray",
+   "glasses": true
+  },
+  "dan": {
+   "skin": "#e8a878",
+   "hair": "#5a3b22",
+   "shirt": "#2fb35a",
+   "style": "short"
+  },
+  "priya": {
+   "skin": "#c98a5a",
+   "hair": "#17110d",
+   "shirt": "#4aa3ff",
+   "style": "long"
+  },
+  "okafor": {
+   "skin": "#6b4226",
+   "hair": "#222222",
+   "shirt": "#ffd23f",
+   "top2": "#fffdf4",
+   "style": "short",
+   "beard": true
+  }
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "from_phrase": "My neighbor sent me",
+   "bg": "hall",
+   "chars": [
+    {
+     "who": "hero",
+     "emo": "shock"
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "from_phrase": "When I moved in",
+   "bg": "hall",
+   "chars": [
+    {
+     "who": "pruitt",
+     "emo": "happy",
+     "pose": "hold"
+    },
+    {
+     "who": "hero",
+     "emo": "neutral",
+     "talk": false
+    }
+   ],
+   "prop": {
+    "kind": "dish",
+    "x": 540,
+    "y": 530,
+    "at": 0.6
+   }
+  },
+  {
+   "key": "b",
+   "from_phrase": "Three months later",
+   "bg": "home",
+   "chars": [
+    {
+     "who": "hero",
+     "emo": "confused"
+    }
+   ],
+   "prop": {
+    "kind": "envelope",
+    "x": 540,
+    "y": 530
+   }
+  },
+  {
+   "key": "c",
+   "from_phrase": "Welcome casserole, eighteen",
+   "bg": "home",
+   "chars": [
+    {
+     "who": "hero",
+     "emo": "shock"
+    }
+   ],
+   "prop": {
+    "kind": "coin",
+    "x": 820,
+    "y": 540,
+    "s": 1.1
+   },
+   "pop": {
+    "text": "$18.50?!",
+    "phrase": "Welcome casserole, eighteen"
+   }
+  },
+  {
+   "key": "d",
+   "from_phrase": "Then I called my",
+   "bg": "home",
+   "chars": [
+    {
+     "who": "hero",
+     "emo": "worried"
+    },
+    {
+     "who": "dan",
+     "emo": "smug",
+     "talk": false
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "from_phrase": "So I did something",
+   "bg": "kitchen",
+   "chars": [
+    {
+     "who": "hero",
+     "emo": "smug"
+    }
+   ],
+   "prop": {
+    "kind": "dish",
+    "x": 540,
+    "y": 530
+   }
+  },
+  {
+   "key": "f",
+   "from_phrase": "Two minutes later",
+   "bg": "hall",
+   "chars": [
+    {
+     "who": "pruitt",
+     "emo": "angry",
+     "pose": "hold"
+    }
+   ],
+   "prop": {
+    "kind": "clipboard",
+    "x": 780,
+    "y": 530,
+    "s": 1.1
+   },
+   "pop": {
+    "text": "INTEREST?!",
+    "phrase": "we need to talk"
+   }
+  },
+  {
+   "key": "outro",
+   "from_phrase": "Part two is next"
+  }
+ ],
+ "outro": [
+  {
+   "text": "PART 2",
+   "accent": true
+  },
+  {
+   "text": "IS NEXT"
+  },
+  {
+   "text": "follow so you don't miss it",
+   "size": 54
+  }
+ ]
+}

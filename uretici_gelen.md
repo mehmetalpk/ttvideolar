@@ -15,3 +15,6 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-04|islamik|2|c129f62 → zaten planlı (taşındı; Metricool'da 04.12 16:00 mevcut, tekrar planlama)
 - 2026-12-05|motivasyonel|2|c129f62 → zaten planlı (taşındı; Metricool'da 05.12 09:00 mevcut, tekrar planlama)
 - 2026-12-09|yemeksel|2|c129f62 → atlandı (hesap kapalı)
+- 2026-12-01|story|1|25c86c1 → elle planlandı (hazir:false; S1/S2/S3 30.11 23:30, 01.12 00:30, 01.12 01:30; TT+IG+YT, ENTERTAINMENT) — alıcı tekrar planlamasın
+- 2026-12-01|tarih|1|25c86c1 → elle planlandı (T1 30.11 23:40, T2 01.12 21:00; EDUCATION) — alıcı tekrar planlamasın
+- 2026-12-01|geography|1|25c86c1 → elle planlandı (G1 30.11 23:50, G2 01.12 23:00; EDUCATION) — alıcı tekrar planlamasın
