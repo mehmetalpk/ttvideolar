@@ -74,6 +74,7 @@
 - Hikâyeni gönder testi (30.11–06.12): kullanıcı Redditsel biyografisini günceller (öneri havuz.md notunda). 6 Ara Pazar analizinde: gelen kullanılabilir hikâye sayısı, P3 yorumları, takipçi/gün. Anlatıcı imzası testi bundan sonra.
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
+- 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
 - 2026-11-30 21:50 | planlama (otomatik) | medya 59b41d0: 10 video planlandı — Redditsel 01.12 A Amcamın Ceviz Ağacı + B Muhasebenin Eksik İmzası (6), Streamer Day 1 01.12 15:00, Osmanlısal Kaşıkçı P3 03.12, İslamik Meryem P3 04.12, Motivasyonel Sabahı kazan P1 05.12 (TT+YT). Yemeksel bekliyor (brandId yok). Kontrol: tümü 1080x1920, süreler uygun, karakterler güvenli bölgede. Küçük TR hesaplarda YT kategori EDUCATION (seri tutarlılığı).
