@@ -1,0 +1,18 @@
+function jarC(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='rgba(255,255,255,0.3)';rr(-100,-150,200,290,30);x.fill();x.fillStyle='#4a2410';rr(-90,-60,180,190,24);x.fill();x.fillStyle='#c1121f';rr(-90,-30,180,80,6);x.fill();x.fillStyle='#fff';x.font=`900 34px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('KAHVE',0,10);x.fillStyle='#e8e4d8';rr(-96,-190,192,50,12);x.fill();x.restore();}
+function wh(t){bgDoc('#3a2a1a','#120a04');x.fillStyle='#2a1a0e';x.fillRect(0,1000,W,H);for(let r=0;r<4;r++)for(let c=0;c<5;c++)sackT(160+c*190,920-r*150,0.55,'#c9a46a',r==0&&c==2?'BREZİLYA':'');}
+function soldier(cx,base,s){sil(cx,base,s,'#4a5a2a');x.fillStyle='#3a4a1a';x.fillRect(cx-40*s,base-130*s,30*s,70*s);x.beginPath();x.ellipse(cx,base-180*s,40*s,18*s,0,Math.PI,0);x.fill();}
+// 0 kanca
+shot(0,0,t=>{wh(t);jarC(540,700,1.5);bigText('SATILAMAYAN',W/2,230,110,'#fff',1);bigText('KAHVE',W/2,380,140,'#ffd23f',1);});
+// 1 1930'lar depolar dolu, fiyat çöktü
+shot(1,1,t=>{wh(t);bigText('1930\'LAR',W/2,300,170,'#ffd23f',cl(t*2));if(t>2.6){badge(540,1370,'FİYATLAR ÇÖKTÜ','#c1121f',(t-2.6)*3);}});
+// 2 İsviçreli şirketten yardım
+shot(2,2,t=>{bgDoc('#1a4a88','#6aa8d8');x.fillStyle='#e8eef4';x.beginPath();x.moveTo(0,900);x.lineTo(260,560);x.lineTo(460,820);x.lineTo(700,500);x.lineTo(1080,900);x.fill();x.fillStyle='#3f7d3a';x.fillRect(0,900,W,H);mapArrow(140,800,860,640,cl(t/1.5),'#ffd23f');sackT(160,820,0.6,'#c9a46a','');bigText('İSVİÇRE',W/2,250,140,'#fff',cl(t*3));if(t>2)sbubble(560,520,520,150,'YARDIM!',(t-2)*3,70);});
+// 3 Morgenthaler yıllarca, toz
+shot(3,3,t=>{bgDoc('#13324a','#071622');x.fillStyle='#0a2030';x.fillRect(0,1000,W,H);sil(260,1000,2.0,'#e8eef4');flask(620,800,1.2,t,'#8a5a2a');if(t>2.8){x.fillStyle='#6a3a1a';for(let i=0;i<30;i++){x.beginPath();x.arc(780+Math.sin(i*7)*60,880-((t*200+i*20)%160),5,0,7);x.fill();}}badge(540,420,'MAX MORGENTHALER','#2a6aa8',t*3);bigText(t<2.8?'YILLARCA':'ERİYEN TOZ',W/2,260,125,'#ffd23f',cl((t<2.8?t:t-2.8)*3));});
+// 4 1938 raflarda
+shot(4,4,t=>{bgShop();x.fillStyle='#8a5a2a';x.fillRect(120,880,840,26);for(let i=0;i<4;i++)jarC(240+i*200,760,0.55);yearStamp('1938','İSVİÇRE',cl(t*2),330);});
+// 5 savaş, asker çantası, dünyaya
+shot(5,5,t=>{if(t<1.8){bgDoc('#4a4a3a','#1a1a12');x.fillStyle='#3a3a2a';x.fillRect(0,1000,W,H);for(let i=0;i<3;i++)soldier(280+i*260,1000,1.8);jarC(540,560,0.5);bigText('ASKER ÇANTASI',W/2,250,100,'#fff',cl(t*3));}else{bgDoc('#0a2a4a','#05101c');x.fillStyle='#2a6aa8';x.beginPath();x.arc(540,720,300,0,7);x.fill();x.fillStyle='#3f9a4a';x.beginPath();x.ellipse(440,640,110,150,0.4,0,7);x.fill();x.beginPath();x.ellipse(680,780,90,120,-0.3,0,7);x.fill();for(let i=0;i<6;i++){const a=i*1.05+t;tCup(540+Math.cos(a)*380,720+Math.sin(a)*330,0.25);}bigText('DÜNYAYA YAYILDI',W/2,250,95,'#ffd23f',cl((t-1.8)*3));}});
+// 6 soru
+shot(6,6,t=>{bgWarm();jarC(320,800,1.0);tCup(760,820,0.8);bigText('HAZIR MI',W/2,250,130,'#ffd23f',cl(t*3));bigText('DEMLEME Mİ?',W/2,400,110,'#fff',cl(t*3-0.4));});
+shot(7,7,t=>outro(t,0,'#3a1c0e','#0f0704'));

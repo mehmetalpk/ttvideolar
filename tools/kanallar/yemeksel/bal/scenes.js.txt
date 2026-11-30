@@ -1,0 +1,23 @@
+function hjar(cx,cy,s,t,lid=1){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='rgba(255,255,255,0.25)';rr(-110,-150,220,300,40);x.fill();x.fillStyle='#e8a020';rr(-100,-100,200,240,34);x.fill();x.fillStyle='rgba(255,230,120,0.5)';rr(-80,-80,40,180,20);x.fill();if(lid){x.fillStyle='#8a5a2a';rr(-90,-180,180,60,12);x.fill();}x.restore();}
+function amph(cx,cy,s){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#b8743a';x.beginPath();x.moveTo(-40,-160);x.lineTo(40,-160);x.quadraticCurveTo(150,-60,90,120);x.lineTo(-90,120);x.quadraticCurveTo(-150,-60,-40,-160);x.fill();x.strokeStyle='#7a4a1a';x.lineWidth=8;x.beginPath();x.moveTo(-90,-40);x.lineTo(90,-40);x.stroke();x.restore();}
+function tomb(t){bgDoc('#3a2a14','#120c04');x.fillStyle='#6a5030';x.fillRect(0,1000,W,H);x.strokeStyle='#8a6a40';x.lineWidth=4;for(let i=0;i<8;i++){x.beginPath();x.moveTo(0,i*130);x.lineTo(W,i*130);x.stroke();}spot(540,700,480,0.35);}
+function pyr(t){bgDoc('#e89a4a','#f8d8a0');x.fillStyle='#d8b070';x.fillRect(0,1000,W,H);x.fillStyle='#c89a50';x.beginPath();x.moveTo(140,1000);x.lineTo(540,520);x.lineTo(940,1000);x.fill();x.fillStyle='#a87a3a';x.beginPath();x.moveTo(540,520);x.lineTo(940,1000);x.lineTo(700,1000);x.fill();}
+function bug(cx,cy,s,t,dead=0){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle=dead?'#6a6a6a':'#6ad36a';x.beginPath();x.ellipse(0,0,40,24,0,0,7);x.fill();x.strokeStyle=x.fillStyle;x.lineWidth=5;for(let i=0;i<3;i++){x.beginPath();x.moveTo(-20+i*20,-20);x.lineTo(-24+i*20,-40+Math.sin(t*8+i)*6*(1-dead));x.stroke();}if(dead){x.strokeStyle='#222';x.lineWidth=5;x.beginPath();x.moveTo(-10,-6);x.lineTo(0,4);x.moveTo(0,-6);x.lineTo(-10,4);x.stroke();}x.restore();}
+function bee(cx,cy,s,t){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='rgba(255,255,255,0.7)';x.beginPath();x.ellipse(-10,-30,26,16+Math.sin(t*30)*6,-0.5,0,7);x.ellipse(14,-30,26,16+Math.sin(t*30)*6,0.5,0,7);x.fill();x.fillStyle='#ffd23f';x.beginPath();x.ellipse(0,0,46,30,0,0,7);x.fill();x.fillStyle='#222';x.fillRect(-14,-28,10,56);x.fillRect(10,-28,10,56);x.restore();}
+// 0 kanca
+shot(0,0,t=>{tomb(t);hjar(540,760,1.6,t);bigText('3000 YILLIK',W/2,230,120,'#ffd23f',1);bigText('BAL',W/2,380,150,'#fff',1);badge(540,1370,'BOZULMAMIŞ','#2f8a3a',1);});
+// 1 mezarlarda bal kapları
+shot(1,1,t=>{if(t<1.4){pyr(t);bigText('MISIR',W/2,260,150,'#fff',cl(t*3));}else{tomb(t);for(let i=0;i<3;i++)amph(300+i*240,820,0.9);sil(160,1000,1.6,'#2a1a0a');bigText('BAL KAPLARI',W/2,260,115,'#ffd23f',cl((t-1.4)*3));}});
+// 2 binlerce yıl sonra hâlâ yenebilir
+shot(2,2,t=>{tomb(t);amph(540,780,1.4);const p=cl((t-1)/1.5);if(p>0){x.save();x.globalAlpha=p;x.fillStyle='#e8a020';x.beginPath();x.arc(540,660,90*p,0,7);x.fill();x.restore();}counter(0,3000,t/2,W/2,260,140,'#ffd23f',' YIL');if(t>2)badge(540,1370,'HÂLÂ YENEBİLİR','#2f8a3a',(t-2)*3);});
+// 3 neden bozulmaz
+shot(3,3,t=>{bgWarm();rays(540,800,t);hjar(540,780,1.6,t);bigText('NEDEN',W/2,260,150,'#fff',cl(t*3));bigText('BOZULMAZ?',W/2,410,120,'#ffd23f',cl(t*3-0.3));});
+// 4 su az, bakteri
+shot(4,4,t=>{bgWarm();hjar(540,780,1.5,t,0);for(let i=0;i<6;i++){const a=i*1.05+t*0.5;const r=360-cl(t/2.5)*120;bug(540+Math.cos(a)*r,780+Math.sin(a)*r*0.8,1.0,t,t>2.5);}bigText('1. SU ÇOK AZ',W/2,260,115,'#fff',cl(t*3));if(t>2)badge(540,1370,'BAKTERİ YAŞAYAMAZ','#c1121f',(t-2)*3);});
+// 5 asitli + enzim
+shot(5,5,t=>{bgWarm();if(t<2.4){hjar(540,780,1.4,t);bigText('2. ASİTLİ',W/2,260,130,'#fff',cl(t*3));badge(540,1370,'pH ≈ 4','#c1121f',(t-0.8)*3);}else{hjar(540,820,1.2,t,0);bee(540+Math.sin(t*3)*200,560+Math.cos(t*4)*40,1.6,t);bigText('ARI ENZİMİ',W/2,260,125,'#ffd23f',cl((t-2.4)*3));if(t>4)badge(540,1370,'MİKROP DURUR','#2f8a3a',(t-4)*3);}});
+// 6 kapak sıkı, sonsuza kadar
+shot(6,6,t=>{bgWarm();rays(540,800,t);const p=eOut(cl(t/1));x.save();x.translate(0,-(1-p)*200);hjar(540,780,1.6,t,0);x.restore();hjar(540,780,1.6,t,0);x.fillStyle='#8a5a2a';rr(540-144,780-288-(1-p)*240,288,96,18);x.fill();bigText('SONSUZA',W/2,230,140,'#ffd23f',cl((t-0.8)*3));bigText('KADAR',W/2,380,120,'#fff',cl((t-1)*3));});
+// 7 soru
+shot(7,7,t=>{bgWarm();hjar(330,800,1.0,t);jar(760,800,1.1,'#c1121f','REÇEL');bigText('BAL MI',W/2,250,130,'#ffd23f',cl(t*3));bigText('REÇEL Mİ?',W/2,400,120,'#fff',cl(t*3-0.4));});
+shot(8,8,t=>outro(t,0,'#3a1c0e','#0f0704'));

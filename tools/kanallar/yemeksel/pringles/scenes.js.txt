@@ -1,0 +1,22 @@
+function can(cx,cy,s,rot=0,lid=1){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#2f8a3a';rr(-80,-230,160,460,20);x.fill();x.fillStyle='#e8f4e0';x.fillRect(-80,-60,160,120);x.fillStyle='#2f8a3a';x.font=`900 46px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('CİPS',0,2);x.fillStyle='#b8c0c8';x.beginPath();x.ellipse(0,230,80,18,0,0,7);x.fill();if(lid){x.fillStyle='#ffd23f';x.beginPath();x.ellipse(0,-230,82,20,0,0,7);x.fill();}else{x.fillStyle='#1a3a1a';x.beginPath();x.ellipse(0,-230,78,18,0,0,7);x.fill();}x.restore();}
+function chip(cx,cy,s,rot=0){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle='#f2c14e';x.beginPath();x.ellipse(0,0,90,58,0,0,7);x.fill();x.strokeStyle='#c8922a';x.lineWidth=6;x.beginPath();x.moveTo(-80,-10);x.quadraticCurveTo(0,30,80,-10);x.stroke();x.restore();}
+function grave(cx,base,s){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#8a8f98';x.beginPath();x.moveTo(-150,0);x.lineTo(-150,-260);x.arc(0,-260,150,Math.PI,0);x.lineTo(150,0);x.fill();x.fillStyle='#6a6f78';x.fillRect(-120,-260,240,8);x.fillRect(-90,-200,180,8);x.restore();}
+function night(t){bgDoc('#0e1626','#05070c');x.fillStyle='#fff';const r=rng(7);for(let i=0;i<40;i++){x.globalAlpha=0.4+0.4*Math.sin(t*2+i);x.fillRect(r()*W,r()*700,4,4);}x.globalAlpha=1;x.fillStyle='#e8e4d0';x.beginPath();x.arc(900,640,60,0,7);x.fill();x.fillStyle='#1a2a1a';x.fillRect(0,1000,W,H);}
+function lab(){bgDoc('#13324a','#071622');x.fillStyle='#0a2030';x.fillRect(0,1000,W,H);x.fillStyle='#2a4a60';x.fillRect(0,960,W,40);}
+// 0 kanca
+shot(0,0,t=>{night(t);grave(540,1000,1.3);can(540,760+Math.sin(t*3)*8,0.9);bigText('MEZARI',W/2,240,140,'#fff',1);bigText('CİPS KUTUSU',W/2,400,115,'#ffd23f',1);});
+// 1 kimyager
+shot(1,1,t=>{lab();sil(380,1000,2.2,'#e8eef4');flask(700,820,1.2,t);if(t>1.2)flask(860,860,0.8,t,'#ffd23f');bigText('KİMYAGER',W/2,260,130,'#fff',cl(t*3));badge(540,1370,'FREDRIC BAUR','#2a6aa8',(t-0.6)*3);});
+// 2 1960 silindir kutu tasarladı
+shot(2,2,t=>{lab();const p=cl((t-0.8)/1.5);x.save();x.globalAlpha=1-p;for(let i=0;i<5;i++)chip(300+i*120,760+Math.sin(t*3+i)*10,0.7,i*0.7);x.fillStyle='#c1121f';x.font=`900 60px ${F}`;x.textAlign='center';x.fillText('KIRIK!',540,900);x.restore();if(p>0){x.save();x.globalAlpha=p;can(540,760,1.1*back(p));x.restore();}bigText('1960\'LAR',W/2,250,150,'#ffd23f',cl(t*3));if(t>1.5)bigText('SİLİNDİR KUTU',W/2,1350,80,'#fff',cl((t-1.5)*3));});
+// 3 eyer gibi cipsler üst üste
+shot(3,3,t=>{bgWarm();rays(540,800,t);const n=Math.min(8,Math.floor(t*3)+1);for(let i=0;i<n;i++)chip(540,960-i*48,1.2,0);can(860,780,0.6,0.1);bigText('ÜST ÜSTE',W/2,260,130,'#fff',cl(t*3));});
+// 4 gurur, tuhaf istek
+shot(4,4,t=>{bgWarm();sil(400,1000,2.2,'#d9b48a');can(680,800,0.8,Math.sin(t*2)*0.06);if(t<1.8)badge(540,1370,'GURUR DUYDU','#2f8a3a',t*3);else sbubble(560,420,560,170,'TUHAF BİR İSTEK',(t-1.8)*3,62);if(t<1.8)bigText('BULUŞU',W/2,280,130,'#ffd23f',cl(t*3));});
+// 5 2008 küller kutuya
+shot(5,5,t=>{night(t);yearStamp('2008','',cl(t*2),330);can(540,830,1.1,0,t<2.2?0:1);if(t>0.8&&t<2.4){x.fillStyle='rgba(200,200,200,0.6)';for(let i=0;i<20;i++){const yy=520+((t*300+i*40)%220);x.beginPath();x.arc(520+Math.sin(i*3)*30,yy,6,0,7);x.fill();}}if(t>2.3)badge(540,1370,'KÜLLERİ KUTUDA','#c1121f',(t-2.3)*3);});
+// 6 mezara gömüldü
+shot(6,6,t=>{night(t);grave(540,1000,1.4);const p=eOut(cl(t/1.2));x.save();x.beginPath();x.rect(0,0,W,1000);x.clip();can(540,600+p*500,0.6);x.restore();x.fillStyle='#2a1a10';x.beginPath();x.ellipse(540,1010,200,30,0,0,7);x.fill();bigText('GÖMÜLDÜ',W/2,250,140,'#fff',cl(t*3));});
+// 7 soru
+shot(7,7,t=>{bgWarm();rays(540,800,t);can(540,800,1.0,Math.sin(t*2)*0.08);bulb(820,560,0.8,t);bigText('İCADINLA',W/2,250,130,'#fff',cl(t*3));bigText('GÖMÜLÜR MÜYDÜN?',W/2,400,82,'#ffd23f',cl(t*3-0.4));});
+shot(8,8,t=>outro(t,0,'#3a1c0e','#0f0704'));

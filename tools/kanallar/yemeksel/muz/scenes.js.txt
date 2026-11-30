@@ -1,0 +1,20 @@
+function banana(cx,cy,s,rot=0,col='#f4d03f',spots=0){x.save();x.translate(cx,cy);x.rotate(rot);x.scale(s,s);x.fillStyle=col;x.beginPath();x.moveTo(-160,-40);x.quadraticCurveTo(0,140,160,-40);x.quadraticCurveTo(0,40,-160,-40);x.fill();x.fillStyle='#5a3a1c';x.fillRect(150,-56,22,22);x.beginPath();x.arc(-160,-40,8,0,7);x.fill();if(spots){x.fillStyle='#4a3010';const r=rng(3);for(let i=0;i<spots;i++){x.beginPath();x.arc(-100+r()*200,20+r()*30,6+r()*6,0,7);x.fill();}}x.restore();}
+function palm(cx,base,s,t,dead=0){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle=dead?'#6a5030':'#7a5a2a';x.fillRect(-14,-300,28,300);const lc=dead?'#8a7a40':'#2f8a3a';for(let i=0;i<6;i++){x.save();x.translate(0,-300);x.rotate(-Math.PI/2+(i-2.5)*0.5+Math.sin(t*2+i)*0.04);x.fillStyle=lc;x.beginPath();x.ellipse(0,dead?110:90,dead?30:36,dead?120:110,0,0,7);x.fill();x.restore();}x.restore();}
+function farm(t,dead=0){bgDoc(dead?'#6a5a3a':'#6ab0e0',dead?'#3a2a1a':'#cfe8f4');x.fillStyle=dead?'#5a4020':'#3f7d3a';x.fillRect(0,1000,W,H);}
+// 0 kanca
+shot(0,0,t=>{bgWarm();rays(540,800,t);banana(540,780,2.0,Math.sin(t*2)*0.05);if(t>0.6)stampX(540,780,1.7,(t-0.6)*3);bigText('DEDENİN MUZU',W/2,250,105,'#fff',1);bigText('ARTIK YOK',W/2,400,120,'#ffd23f',1);});
+// 1 1950'ye kadar tek muz Gros Michel
+shot(1,1,t=>{farm(t);for(let i=0;i<5;i++)palm(120+i*210,1000,0.9,t);yearStamp('1950','',cl(t*2),330);if(t>1.8)badge(540,1370,'GROS MICHEL','#c1121f',(t-1.8)*3);});
+// 2 kalın kabuk yoğun tat
+shot(2,2,t=>{bgWarm();banana(540,760,2.3,0.1);badge(540,1320,'KALIN KABUK','#7a4a2a',t*3);badge(540,1420,'YOĞUN TAT','#2f8a3a',(t-0.8)*3);bigText('GROS MICHEL',W/2,260,115,'#ffd23f',cl(t*3));});
+// 3 mantar Panama hastalığı tarlaları kuruttu
+shot(3,3,t=>{const p=cl((t-0.8)/2.5);farm(t,p>0.5);for(let i=0;i<5;i++)palm(120+i*210,1000,0.9,t,p*5>i);x.fillStyle='rgba(120,80,160,0.6)';for(let i=0;i<14;i++){const xx=(i*83+t*60)%W;x.beginPath();x.arc(xx,1050+Math.sin(i)*40,16+8*Math.sin(t*4+i),0,7);x.fill();}bigText('MANTAR',W/2,250,150,'#c084fc',cl(t*3));if(t>1.2)badge(540,1370,'PANAMA HASTALIĞI','#6a2a8a',(t-1.2)*3);});
+// 4 tohumsuz kopya, biri hastalanınca hepsi
+shot(4,4,t=>{bgWarm();for(let r=0;r<3;r++)for(let c=0;c<3;c++){const k=r*3+c,sick=t>2.4&&k<=Math.floor((t-2.4)*6);banana(270+c*270,560+r*170,0.75,0,sick?'#8a6a2a':'#f4d03f',sick?8:0);}bigText(t<2.4?'HEPSİ KOPYA':'HEPSİ HASTA',W/2,260,115,t<2.4?'#fff':'#ff6b6b',cl(t*3));});
+// 5 Cavendish markette
+shot(5,5,t=>{bgShop();x.fillStyle='#8a5a2a';x.fillRect(140,860,800,30);for(let i=0;i<5;i++)banana(240+i*150,800,0.55,-0.3+i*0.15);x.fillStyle='#fff';rr(380,560,320,90,20);x.fill();x.fillStyle='#2a1a10';x.font=`900 48px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('MUZ',540,606);bigText('CAVENDISH',W/2,260,125,'#ffd23f',cl(t*3));if(t>1.2)badge(540,1370,'BUGÜNKÜ MUZ','#2f8a3a',(t-1.2)*3);});
+// 6 yeni tür tehdit
+shot(6,6,t=>{bgDoc('#2a1030','#0c0410');banana(540,800,1.8,0,'#f4d03f',Math.floor(cl(t/2)*12));x.fillStyle='rgba(192,132,252,0.55)';for(let i=0;i<10;i++){const a=i*0.63+t;x.beginPath();x.arc(540+Math.cos(a)*330,800+Math.sin(a)*240,22,0,7);x.fill();}bigText('YENİ TEHDİT',W/2,270,125,'#ff6b6b',cl(t*3));});
+// 7 soru
+shot(7,7,t=>{bgWarm();rays(540,800,t);banana(540,800,1.8,Math.sin(t*3)*0.1);bigText('MUZ BİR GÜN',W/2,250,120,'#fff',cl(t*3));bigText('BİTER Mİ?',W/2,400,130,'#ffd23f',cl(t*3-0.4));});
+shot(8,8,t=>outro(t,0,'#3a1c0e','#0f0704'));

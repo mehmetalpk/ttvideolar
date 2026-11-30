@@ -1,0 +1,11 @@
+[intense] Üç bin yıllık bal bozulmamıştı.
+
+[serious] Arkeologlar, Mısır mezarlarında bal dolu kaplar buldu.
+Anlatılana göre binlerce yıl sonra bile bal hâlâ yenebilir durumdaydı.
+[curious] Peki bal neden bozulmaz?
+[serious] Birincisi, balda su çok azdır. Bakteriler yaşamak için gereken suyu bulamaz.
+İkincisi, bal asitlidir. Üstelik arılar bala bir enzim katar, bu da mikropları durduran bir madde üretir.
+[intense] Kapağı sıkı kapalı kalırsa, bal neredeyse sonsuza kadar dayanır.
+[curious] Sen kahvaltıda bal mı seversin, reçel mi?
+
+[softly] Kaçırmamak için takip et.

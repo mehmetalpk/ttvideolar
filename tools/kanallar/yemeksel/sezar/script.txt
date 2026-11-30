@@ -1,0 +1,11 @@
+[intense] Bir İtalyan, Meksika'da salata icat etti.
+
+[serious] Bin dokuz yüz yirmi dört, Tijuana. Amerika'da içki yasağı vardı. || 1924, Tijuana. Amerika'da içki yasağı vardı.
+Amerikalılar eğlenmek için sınırı geçip Meksika'ya akın ediyordu.
+[curious] İtalyan göçmen Caesar Cardini'nin restoranı tıklım tıklımdı.
+[intense] Anlatılana göre dört Temmuz'da mutfakta malzeme azaldı. || Anlatılana göre 4 Temmuz'da mutfakta malzeme azaldı.
+[serious] Elinde kalanları birleştirdi: marul, parmesan, kızarmış ekmek, yumurta ve limon.
+Salatayı masada, müşterinin gözü önünde hazırladı.
+[curious] Adı Sezar ama Roma'yla hiçbir ilgisi yok. Sen salataya en çok ne eklersin?
+
+[softly] Kaçırmamak için takip et.

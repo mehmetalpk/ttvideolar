@@ -1,0 +1,19 @@
+function fort(cx,base,s,flag,t){x.save();x.translate(cx,base);x.scale(s,s);x.fillStyle='#c8b090';x.fillRect(-300,-260,600,260);for(let i=0;i<7;i++)x.fillRect(-300+i*95,-300,50,40);x.fillStyle='#8a7050';x.fillRect(-40,-120,80,120);x.fillStyle='#555';x.fillRect(-4,-460,8,200);x.fillStyle=flag;x.beginPath();x.moveTo(4,-460);x.lineTo(130,-430+Math.sin(t*5)*8);x.lineTo(4,-400);x.fill();x.restore();}
+function sea(t){bgDoc('#6ab0e0','#cfe8f4');waves(1000,t,'#2a6aa8');x.fillStyle='#2a6aa8';x.fillRect(0,1010,W,H);}
+function bowlW(cx,cy,s,fill,t,whisk=1){x.save();x.translate(cx,cy);x.scale(s,s);if(whisk){x.save();x.translate(Math.sin(t*12)*30,-120);x.rotate(Math.sin(t*12)*0.3);x.strokeStyle='#bbb';x.lineWidth=8;for(let i=-2;i<=2;i++){x.beginPath();x.moveTo(0,-160);x.quadraticCurveTo(i*26,40,0,60);x.stroke();}x.fillStyle='#7a4a2a';x.fillRect(-10,-260,20,110);x.restore();}x.fillStyle=fill>0.5?'#fff6d8':'#ffd23f';x.beginPath();x.ellipse(0,-20,190,30,0,0,7);x.fill();x.fillStyle='#e8eef4';x.beginPath();x.moveTo(-210,-20);x.quadraticCurveTo(0,190,210,-20);x.fill();x.restore();}
+function bottle(cx,cy,s,col,label){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle=col;rr(-70,-120,140,260,30);x.fill();x.fillRect(-26,-200,52,90);x.fillStyle='#fff';x.font=`900 34px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(label,0,20);x.restore();}
+// 0 kanca
+shot(0,0,t=>{sea(t);fort(540,1000,1.1,'#f4f1ea',t);bowlW(540,780,0.9,1,t);bigText('SAVAŞ ZAFERİ',W/2,230,110,'#fff',1);bigText('MAYONEZ',W/2,380,140,'#ffd23f',1);});
+// 1 1756 Richelieu Mahón'u aldı
+shot(1,1,t=>{sea(t);if(t<2.2){yearStamp('1756','',cl(t*2),330);ship(540,960+Math.sin(t*2)*8,1.2,Math.sin(t*2)*0.03);}else{fort(540,1000,1.2,t<3.8?'#c1121f':'#f4f1ea',t);bigText('MAHÓN LİMANI',W/2,250,105,'#fff',cl((t-2.2)*3));if(t>3.8)badge(540,1370,'RICHELIEU DÜKÜ','#2a4aa8',(t-3.8)*3);}});
+// 2 krema yoktu
+shot(2,2,t=>{bgShop();x.fillStyle='#e8e4d8';rr(260,520,560,440,20);x.fill();bottle(540,740,1.1,'#8ab0d0','KREMA');stampX(540,740,1.4,(t-0.6)*3);bigText('KREMA YOK',W/2,260,130,'#ff6b6b',cl(t*3));});
+// 3 yumurta + yağ çırptı
+shot(3,3,t=>{bgWarm();if(t<1.8){egg(380,720,1.0,cl((t-0.6)*2));bottle(720,720,1.0,'#e8c040','YAĞ');bigText('YUMURTA + YAĞ',W/2,260,100,'#fff',cl(t*3));}else{bowlW(540,860,1.4,cl((t-1.8)/2),t);x.fillStyle='#e8c040';for(let i=0;i<3;i++){x.beginPath();x.arc(540,520+((t*300+i*60)%180),12,0,7);x.fill();}bigText('DAMLA DAMLA',W/2,260,115,'#ffd23f',cl((t-1.8)*3));}});
+// 4 adı limandan
+shot(4,4,t=>{sea(t);fort(540,1000,0.9,'#f4f1ea',t);bigText('MAHÓN',W/2,230,130,'#fff',cl(t*3));if(t>1)bigText('↓',W/2,350,90,'#fff',cl((t-1)*3));if(t>1.6)bigText('MAYONEZ',W/2,470,130,'#ffd23f',cl((t-1.6)*3));});
+// 5 Menorcalılar zaten biliyordu, kelime yıllar sonra
+shot(5,5,t=>{if(t<2.6){bgWarm();people(4,540,1000,1.5,'#d9b48a',200);sbubble(540,520,560,150,'BİZ BİLİYORDUK!',(t-0.3)*3,60);bigText('MENORCALILAR',W/2,230,100,'#ffd23f',cl(t*3));}else{bgWarm();bookOld(540,720,1.3,1,'');badge(540,1370,'İLK YAZILI KAYIT: 1806','#2a4aa8',(t-2.6)*3);bigText('YILLAR SONRA',W/2,250,115,'#fff',cl((t-2.6)*3));}});
+// 6 soru
+shot(6,6,t=>{bgWarm();rays(540,800,t);bottle(330,780,1.1,'#c1121f','KETÇAP');bottle(750,780,1.1,'#e8d890','MAYO');x.fillStyle='#e8b04a';for(let i=0;i<6;i++)x.fillRect(470+i*24,920+Math.sin(i)*10,16,90);bigText('KETÇAP MI',W/2,250,120,'#ff6b6b',cl(t*3));bigText('MAYONEZ Mİ?',W/2,400,110,'#ffd23f',cl(t*3-0.4));});
+shot(7,7,t=>outro(t,0,'#3a1c0e','#0f0704'));
