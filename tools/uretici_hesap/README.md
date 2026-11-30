@@ -99,6 +99,13 @@ git -c http.extraheader="$AUTH" push -q -f origin HEAD:main
 3. Ham URL `https://raw.githubusercontent.com/mehmetalpk/medya/<commit-sha>/paket/<tarih>/<hat>/<dosya>` ile tek createScheduledPost: tiktok + instagram + youtube (tiktokData isAigc:true; youtubeData type short, madeForKids:false, isAiGeneratedContent:true, category COMEDY; instagramData REEL, isAiGenerated:true). Dosyalar `medya` deposunda üreticinin bir sonraki itişine kadar kalır; alma tarafı depoya yazmaz.
 4. stories.md, havuz.md ("Kullanıldı"), HAFIZA.md ve uretici_gelen.md güncellenir; kullanıcıya kısa rapor.
 
+### Alıcı: tarih ve çakışma kuralları (30 Kas 21:45, bağlayıcı)
+- **Yayın tarihi/saati KLASÖRDEN DEĞİL manifestten alınır:** `paket.json` `tarih` + `saat` (yoksa `not`/`slot` alanındaki gerçek slot tarihi). Klasör tarihi ile manifest tarihi farklıysa manifest esas; hiçbir paket "klasör tarihi yanlış" diye planlamasız bırakılmaz.
+- Üretici (G2) paketi bugünün klasörüne toplu koymuş olabilir; 3 günlük temizlikte klasör tarihine bakılmaz, manifestteki yayın tarihi geçmediyse paket silinmez/atlanmaz.
+- **Slot çakışması:** hedef gün+saatte aynı brand'de zaten gönderi (stok dahil) varsa kalite uyarısı gibi davranılmaz, paket atılmaz; bir sonraki boş slota (aynı saat, ertesi gün) planlanır ve raporda belirtilir.
+- **Tekrar konu:** aynı hesapta aynı konu başlığı (örn. aynı kişi/olay) Metricool'da ya da uretici_gelen.md'de varsa paket yine planlanır ama raporda "olası tekrar" diye işaretlenir; kararı kullanıcı verir.
+- Çoklu hesaplı paketlerde (`paket/AAAA-AA-GG/<hesap>/`) brand'i tools/uretici_en/hesaplar.json'daki brandId'den alır.
+
 ## Üretici ne zaman hikâye ister / ne bildirir
 - Havuz ve kullanılmış seri listesi üretici hesapta tutulur (başlangıç paketi kullanıcı tarafından yüklenir). Alma tarafı manifestteki `seri` adlarını stories.md'ye yazar; listeler haftada bir senkronlanır (kullanıcı güncel `stories.md` konu listesini üreticiye yapıştırır).
 - Üretici bir sorunla karşılaşırsa (kredi bitti, render hatası) teslim yerine kullanıcıya sohbette bildirir; eksik hat için 03:55 yedek görevi devreye girer.
