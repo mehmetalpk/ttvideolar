@@ -11,3 +11,7 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-01|osmanlisal|1|59b41d0 → planlandı (Kaşıkçı Elması P3, gerçek slot 03.12 09:00)
 - 2026-12-01|islamik|1|59b41d0 → planlandı (Hz. Meryem P3, gerçek slot 04.12 16:00)
 - 2026-12-01|motivasyonel|1|59b41d0 → planlandı (Sabahı kazan P1, gerçek slot 05.12 09:00, TT+YT — IG bağlı değil)
+- 2026-12-03|osmanlisal|2|c129f62 → zaten planlı (59b41d0'daki 01.12 klasöründen taşındı; Metricool'da 03.12 09:00 mevcut, tekrar planlama)
+- 2026-12-04|islamik|2|c129f62 → zaten planlı (taşındı; Metricool'da 04.12 16:00 mevcut, tekrar planlama)
+- 2026-12-05|motivasyonel|2|c129f62 → zaten planlı (taşındı; Metricool'da 05.12 09:00 mevcut, tekrar planlama)
+- 2026-12-09|yemeksel|2|c129f62 → atlandı (hesap kapalı)
