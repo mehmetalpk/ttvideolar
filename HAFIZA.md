@@ -74,6 +74,7 @@
 - Rakip ölçümü: sonraki ölçüm 6 Ara (kullanıcı 'rakip ölçümü yap' der).
 
 ## Karar günlüğü (en yeni en üstte)
+- 2026-11-30 11:55 | mehmetalp | Streamer/Mitoloji çatısındaki 4 karar onaylandı (Jay Orbit 19 yaş, Ember çerçevesi, hesap adları noobtostreamer ve mythsofolympushq, yayın saatleri). Streamer hesabının görsel stili PİKSEL SANATI (pixel art) olacak.
 - 2026-11-30 12:05 | mehmetalp | Streamer (karakter Jay Orbit, 19 yaş, `Pixel Siege` uydurma oyun, günde 1 oylamalı bölüm) ve Mitoloji (anlatıcı Ember fener, günde 2 video 90-120 sn) için karakter ve ilk 10 bölüm çatısı Docs'ta hazırlandı (depoda değil), kullanıcı onayı bekliyor.
 - 2026-11-30 11:48 | mehmetalp | Streamer hesabı: 14 günlük test kapısı (günde 1 oylamalı bölüm; 14. günde hiçbir video 10K+ değilse ve yorum oranı düşükse konsept değişir: karakter, tema veya oylama biçimi). Slot bu sürede başka nişe kaymaz.
 - 2026-11-30 11:46 | mehmetalp | İngilizce hesaplarda süre kuralı (araştırmaya göre): Story ve Mitoloji 60-120 sn, Tarih ve Geography 15-60 sn, Streamer 60-90 sn. Redditsel'in ≤40 sn kuralı yalnız Redditsel ve Türkçe kısa hatlarda geçerli.
