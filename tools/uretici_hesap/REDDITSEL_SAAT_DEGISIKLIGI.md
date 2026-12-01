@@ -1,0 +1,5 @@
+Redditsel B hattı saatleri DEĞİŞTİ (1 Aralık 08:50, kullanıcı kararı). A hattı aynı kalır. Bu mesajdaki işi SEN yap, kullanıcı hiçbir şey kurmayacak.
+
+YENİ DÜZEN (02.12 ve sonrası, her gün): A hattı = 10:30 P1 → 11:30 P2 → 15:30 P3 FİNAL (değişmez). B hattı = 16:30 P1 → 17:30 P2 → 21:30 P3 FİNAL (eski 17:00/18:00/22:00 ARTIK GEÇERSİZ).
+OUTRO / ekran yazısı (B hattı): P1 "Devamı bir saat sonra, on yedi buçukta…" ekranda "SAAT 17:30"; P2 "Final bugün akşam dokuz buçukta…" ekranda "FİNAL • 21:30". A hattı outroları değişmez (on bir buçuk / üç buçuk). paket.json `saat` alanları yeni saatleri yazsın (B1 "16:30", B2 "17:30", B3 "21:30"); `tarih` gerçek yayın günü; metin/açıklamada saat geçiyorsa yeni saat. Metricool'a başka hesap planlıyor; sen yalnızca `medya`ya teslim edersin.
+G1 "Redditsel günlük" (15:23) görev metnini bu yeni saatlere göre güncelle (hem saat tabloları hem outro cümleleri). 02.12 paketini bu gece/yarın 15:23'te yeni saatlerle üret. Başka görevlere ve 01.12 klasörüne DOKUNMA (01.12 B hattını ben başka oturumda düzenliyorum).
