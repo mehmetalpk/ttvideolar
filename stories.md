@@ -126,3 +126,22 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-03 | Kaşıkçı Elması bugün Topkapı'da [Part 3 FİNAL] | tarih | osmanlı/seri | üretici | 25.1 sn | 09:00 | -4800576927257967999 | osmanlisal
 - 2026-12-04 | Hz. Meryem: hurma ağacı ve beşikteki bebek [Part 3 FİNAL] | kıssa | islamik/seri | üretici | 30.9 sn | 16:00 | -3011742578105038648 | islamik
 - 2026-12-05 | Sabahı kazan: yatağını topla [Part 1] | özgün | motivasyon/seri | üretici | 25.2 sn | 09:00 | -7801076165364461876 | motivasyonel
+- 2026-12-02 | Eniştem her yemekte cüzdanını arabada unutuyor (Eniştemin Hesap Sözü) [Part 1] | özgün | komedi/seri | Emrullah | 36.5 sn | 10:30 | 6535370487308699510 | hat A
+- 2026-12-02 | Restoran masayı eniştemin adına ayırmıştı (Eniştemin Hesap Sözü) [Part 2] | özgün | komedi/seri | Emrullah | 38.0 sn | 11:30 | 3301967520941885417 | hat A
+- 2026-12-02 | Eniştem cüzdanını yeleğinin iç cebinden çıkardı (Eniştemin Hesap Sözü) [Part 3 FİNAL] | özgün | komedi/seri | Emrullah | 29.4 sn | 15:30 | -4473729742580137944 | hat A
+- 2026-12-02 | Anneannem sofrada telefona bakana bulaşık cezası koydu (Anneannemin Telefon Sepeti) [Part 1] | özgün | komedi/seri | İrem | 39.6 sn | 17:00 | -2960196875464980839 | hat B
+- 2026-12-02 | Sepetin içinden dizi müziği yükseldi (Anneannemin Telefon Sepeti) [Part 2] | özgün | komedi/seri | İrem | 31.5 sn | 18:00 | 3539418979864103535 | hat B
+- 2026-12-02 | Anneannem kendi kuralıyla bulaşığa girdi (Anneannemin Telefon Sepeti) [Part 3 FİNAL] | özgün | komedi/seri | İrem | 30.0 sn | 22:00 | -1611748518750434183 | hat B
+- 2026-12-02 | Streamer Day 2 of 30: my first viewer says hi [Day 2] | özgün | streamer/oylama | Lukas | 83.4 sn | 15:00 | 3627606638559576733 | streamer
+- 2026-12-02 | Orpheus and Eurydice [M1] | mitoloji | mitoloji | Christian | 93.5 sn | 12:00 | 2803211861349385852 | mitoloji
+- 2026-12-02 | Icarus and Daedalus [M2] | mitoloji | mitoloji | Christian | 92.0 sn | 19:00 | -5255910966945299819 | mitoloji
+- 2026-12-02 | The Spare Key Mystery [Part 1] | özgün | story/seri | Story kadın | 72.3 sn | 17:00 | -3391261530533180263 | story
+- 2026-12-02 | The Spare Key Mystery [Part 2] | özgün | story/seri | Story kadın | 77.0 sn | 20:00 | 5963172015466235515 | story
+- 2026-12-02 | The Spare Key Mystery [Part 3 FİNAL] | özgün | story/seri | Story kadın | 74.7 sn | 23:00 | 1188405820216592787 | story
+- 2026-12-02 | Pantheon's Dome [T4] | tarih | tarih | Tarih | 46.7 sn | 14:00 | -6096891349209365672 | tarih
+- 2026-12-02 | Roman legion camp every night [T5] | tarih | tarih | Tarih | 38.9 sn | 21:00 | -4180294020993825679 | tarih
+- 2026-12-02 | Northwest Angle [G1] | coğrafya | geography | Geography | 35.7 sn | 16:00 | -3773322572683657184 | geography
+- 2026-12-02 | Doubly landlocked: Uzbekistan [G2] | coğrafya | geography | Geography | 26.0 sn | 23:00 | 774141599596822976 | geography
+- 2026-12-04 | Mimar Sinan: çıraklık, kalfalık, ustalık — Şehzade Camii [Part 1] | tarih | osmanlı/seri | üretici | 25.9 sn | 09:00 | 3405431818787176677 | osmanlisal
+- 2026-12-05 | Hz. Salih ve Semud kavmi: Allah'ın devesi [Part 1] | kıssa | islamik/seri | üretici | 29.5 sn | 16:00 | -5912112439716394527 | islamik
+- 2026-12-06 | Sabahı kazan: yarının ilk işini bu gece seç [Part 2] | özgün | motivasyon/seri | üretici | 18.4 sn | 09:00 | -2041544882551240902 | motivasyonel
