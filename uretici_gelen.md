@@ -35,3 +35,8 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-04|osmanlisal|1|3ee10ff → planlandı (Mimar Sinan P1, 04.12 09:00)
 - 2026-12-05|islamik|1|3ee10ff → planlandı (Hz. Salih P1, 05.12 16:00)
 - 2026-12-06|motivasyonel|1|3ee10ff → planlandı (Sabahı kazan P2, 06.12 09:00, TT+YT — IG bağlı değil)
+- 2026-12-03|A|1|983348e → planlandı (Temiz Masa Denetimi P1–P3, 03.12 10:30/11:30/15:30)
+- 2026-12-03|B|1|983348e → planlandı (Otopark Defteri P1–P3, 03.12 16:30/17:30/21:30)
+- 2026-12-05|osmanlisal|1|983348e → planlandı (Mimar Sinan P2, 05.12 09:00)
+- 2026-12-06|islamik|1|983348e → planlandı (Hz. Salih P2, 06.12 16:00)
+- 2026-12-07|motivasyonel|1|983348e → planlandı (Sabahı kazan P3 final, 07.12 09:00, TT+YT — IG bağlı değil)

@@ -145,3 +145,12 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-04 | Mimar Sinan: çıraklık, kalfalık, ustalık — Şehzade Camii [Part 1] | tarih | osmanlı/seri | üretici | 25.9 sn | 09:00 | 3405431818787176677 | osmanlisal
 - 2026-12-05 | Hz. Salih ve Semud kavmi: Allah'ın devesi [Part 1] | kıssa | islamik/seri | üretici | 29.5 sn | 16:00 | -5912112439716394527 | islamik
 - 2026-12-06 | Sabahı kazan: yarının ilk işini bu gece seç [Part 2] | özgün | motivasyon/seri | üretici | 18.4 sn | 09:00 | -2041544882551240902 | motivasyonel
+- 2026-12-03 | Temiz Masa Denetimi [Part 1] | özgün | ofis/seri | Emrullah | 35.2 sn | 10:30 | 741339175397575116 | A
+- 2026-12-03 | Temiz Masa Denetimi [Part 2] | özgün | ofis/seri | Emrullah | 32.5 sn | 11:30 | -6419096709825607181 | A
+- 2026-12-03 | Temiz Masa Denetimi [Part 3] | özgün | ofis/seri | Emrullah | 33.0 sn | 15:30 | 7598762383681865127 | A
+- 2026-12-03 | Otopark Defteri [Part 1] | özgün | apartman/seri | İrem | 35.2 sn | 16:30 | 86834999693822156 | B
+- 2026-12-03 | Otopark Defteri [Part 2] | özgün | apartman/seri | İrem | 31.8 sn | 17:30 | 1079685285447483748 | B
+- 2026-12-03 | Otopark Defteri [Part 3] | özgün | apartman/seri | İrem | 36.2 sn | 21:30 | 5267951526065359396 | B
+- 2026-12-05 | Mimar Sinan: Süleymaniye [Part 2] | tarih | osmanlı/seri | üretici | 24.0 sn | 09:00 | 123294726375165581 | osmanlisal
+- 2026-12-06 | Hz. Salih ve Semud kavmi: su nöbeti [Part 2] | kıssa | islamik/seri | üretici | 26.4 sn | 16:00 | -5321682710938499574 | islamik
+- 2026-12-07 | Sabahı kazan [Part 3 final] | özgün | motivasyon/seri | üretici | 16.6 sn | 09:00 | 8156603088226632357 | motivasyonel
