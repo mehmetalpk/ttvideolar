@@ -82,7 +82,7 @@
    "15:00",
    "20:00"
   ],
-  "kit": "HAZIR: jay/render_jay.py",
+  "kit": "HAZIR: jay/render_jay_v2.py (hareket_v2, kullanıcı onaylı 03.12); eski jay/render_jay.py yedek",
   "dil": "en",
   "brandId": 8012351,
   "aglar": "tiktok+instagram+youtube"
