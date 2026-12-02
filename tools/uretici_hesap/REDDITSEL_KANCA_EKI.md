@@ -8,3 +8,8 @@ G1 "Redditsel günlük" görevine EK (2 Aralık, kullanıcı isteği). Bu mesajd
 3) Teslimden önce paket.json'a her part için `kanca_kontrol: true` ve P1 için kanca kelime sayısını yaz; kontrol geçmediyse o parti yeniden yaz.
 4) Güçlü P1 (4/4) süresi 55–85 sn'ye kadar uzayabilir; ara partlar ≤40 sn.
 5) Özet mesajında (tek satır/part): kanca cümleleri.
+
+--- EK 2 (3 Aralık, kanca araştırması; G1'e eklenir) ---
+6) strateji.md'nin en alttaki "⟳ (03.12 …)" satırlarını da oku ve uygula: konu açık/sonuç gizli; P1 ilk cümle ve ekran metninde RAKAM (rakamla yazılır); ilk cümleden sonra 3–5. saniyede vaadin ilk somut kanıtı; kancadaki nesne/ceza/otorite gövdede gerçekten gerçekleşir (abartı yok); ekran metni konuşmayı tekrar etmez, 2 sn'de ≤5 kelime; konuşma ilk saniyede başlar.
+7) kanca_kontrol maddesine ekle: `rakam_var`, `ilk_kanit_3_5sn`, `vaat_gövdede_tutuyor` (true/false). Biri false ise o parti yeniden yaz.
+8) Mevcut paketlere ve yayımlanmış videolara dokunma; kural yalnızca bundan sonra yazılacak serilere uygulanır.
