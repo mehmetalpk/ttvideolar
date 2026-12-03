@@ -53,3 +53,10 @@ D) KAMERA/TEMPO (araştırma: hızlı açılış, orta tempolu gövde; her 2–3
 E) TEST VE KABUL
  13. Üretimden önce 1 örnek (15–20 sn) render et, 1/2/4/8 sn karelerini birbirine karşılaştır: her ardışık kare çiftinde piksel farkı olmalı; 3 sn'den uzun tamamen durağan aralık kalmamalı. Tepki durumları ve 1. saniye hareketi görülmeli. Örneği kullanıcıya göster, onaydan sonra üretime geç; onaylı hareket sürümünü tools/uretici_en/jay/'a işle.
  14. paket.json'a `hareket_v2: true` yaz.
+
+
+[EK · 3 Aralık niş araştırması (hipotez, kendi verinle ölç) — Story'ye DOKUNMA]
+- G6 Tarih: "History of [Ülke]!" serisi, bayraklı kapak, ~61 sn, günde 1; kanca = ülke + ilk cümlede yıl/rakam. Yorumlardaki ülke isteklerini sıraya al.
+- G2 Motivasyonel: 6 sn metin kartı, seri numaralı ("#N"); tek büyük başlık + 3–5 madde veya tek cümle; ilk karede başlık.
+- G3 Streamer: ikinci tekil kanca ("You…/Never…") ve "Day N of 30" oylu seri; seriyi kısa tut, bitiş tarihi koy.
+- G5 Story: değişiklik yok.
