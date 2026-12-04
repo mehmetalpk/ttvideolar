@@ -42,3 +42,13 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-07|motivasyonel|1|983348e → planlandı (Sabahı kazan P3 final, 07.12 09:00, TT+YT — IG bağlı değil)
 - 2026-12-04|A|*|yedek → 04.12 03:55 yedek görevi üretti/planladı (Babamın Kilometre Defteri P1–P3, 10:30/11:30/15:30) — üreticiden 04.12 A paketi gelirse PLANLAMA
 - 2026-12-04|B|*|yedek → 04.12 03:55 yedek görevi üretti/planladı (Görümcemin Çeyiz Listesi P1–P3, 16:30/17:30/21:30) — üreticiden 04.12 B paketi gelirse PLANLAMA
+- 2026-12-05|A|1|a9cae42 → planlandı (Müdürün Zil Kuralı P1–P3, 10:30/11:30/15:30; uyarı: P3 kapanış kartında "BEĞEN")
+- 2026-12-05|B|1|a9cae42 → planlandı (Bahçe Katı Komşumun Çiti P1–P3, 16:30/17:30/21:30; uyarı: P3 kapanış kartında "BEĞEN")
+- 2026-12-05|geography|1|a9cae42 → planlandı (Diomede 16:00, China time zone 23:00, EDUCATION)
+- 2026-12-05|mitoloji|1|a9cae42 → planlandı (Persephone 12:00, Pandora 19:00, EDUCATION)
+- 2026-12-05|story|1|a9cae42 → planlandı (The Desk Limit P1–P3, 17:00/20:00/23:00, ENTERTAINMENT)
+- 2026-12-05|streamer|1|a9cae42 → planlandı (Day 3 of 30, 15:00, ENTERTAINMENT)
+- 2026-12-05|tarih|1|a9cae42 → planlandı (T6 Colosseum 14:00, T7 Appian Way 21:00, EDUCATION)
+- 2026-12-06|mitoloji|1|a9cae42 → planlandı (Sisyphus 12:00, Prometheus 19:00, EDUCATION)
+- 2026-12-06|osmanlisal|1|a9cae42 → planlandı (Mimar Sinan P3 final, 06.12 09:00)
+- 2026-12-07|islamik|1|a9cae42 → planlandı (Hz. Salih P3 final, 07.12 16:00)

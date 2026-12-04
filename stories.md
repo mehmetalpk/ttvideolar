@@ -160,3 +160,23 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-04 | Görümcemin Çeyiz Listesi [Part 1] | özgün | komedi/seri | İrem | 32.3 sn | 16:30 | 1002061978963821781 | B
 - 2026-12-04 | Görümcemin Çeyiz Listesi [Part 2] | özgün | komedi/seri | İrem | 32.1 sn | 17:30 | 5535813594060177726 | B
 - 2026-12-04 | Görümcemin Çeyiz Listesi [Part 3] | özgün | komedi/seri | İrem | 38.1 sn | 21:30 | 5578470270722591280 | B
+- 2026-12-05 | Müdürün Zil Kuralı [Part 1] | özgün | komedi/seri | Emrullah | 40.7 sn | 10:30 | 617010234351109233 | A
+- 2026-12-05 | Müdürün Zil Kuralı [Part 2] | özgün | komedi/seri | Emrullah | 39.3 sn | 11:30 | 3253984703118655791 | A
+- 2026-12-05 | Müdürün Zil Kuralı [Part 3] | özgün | komedi/seri | Emrullah | 39.8 sn | 15:30 | 5741291705863259439 | A
+- 2026-12-05 | Bahçe Katı Komşumun Çiti [Part 1] | özgün | komedi/seri | İrem | 36.2 sn | 16:30 | -4127817270462624442 | B
+- 2026-12-05 | Bahçe Katı Komşumun Çiti [Part 2] | özgün | komedi/seri | İrem | 36.3 sn | 17:30 | 7498206409369471660 | B
+- 2026-12-05 | Bahçe Katı Komşumun Çiti [Part 3] | özgün | komedi/seri | İrem | 39.3 sn | 21:30 | -6575492509586403468 | B
+- 2026-12-05 | Diomede Islands (2.4 miles) | özgün | geography/tek | Geography | 34.3 sn | 16:00 | 2899551551509711899 | geography
+- 2026-12-05 | China: 1 time zone | özgün | geography/tek | Geography | 29.0 sn | 23:00 | -4331343003321155213 | geography
+- 2026-12-05 | Persephone | mit | mitoloji/tek | Christian | 98.8 sn | 12:00 | -7422133326092287553 | mitoloji
+- 2026-12-05 | Pandora's Jar | mit | mitoloji/tek | Christian | 91.3 sn | 19:00 | 6397248833513802891 | mitoloji
+- 2026-12-05 | The Desk Limit [Part 1] | özgün | story/seri | Story | 82.7 sn | 17:00 | -5591788596939308558 | story
+- 2026-12-05 | The Desk Limit [Part 2] | özgün | story/seri | Story | 81.6 sn | 20:00 | -2805114222715518251 | story
+- 2026-12-05 | The Desk Limit [Part 3] | özgün | story/seri | Story | 76.8 sn | 23:00 | 6521166606615003423 | story
+- 2026-12-05 | Day 3 of 30 | özgün | streamer/seri | Lukas | 66.2 sn | 15:00 | 6919626070583821366 | streamer
+- 2026-12-05 | The Colosseum | tarih | tarih/tek | Tarih | 33.7 sn | 14:00 | -6437092251234122643 | tarih
+- 2026-12-05 | The Appian Way | tarih | tarih/tek | Tarih | 39.3 sn | 21:00 | 1261412789428439579 | tarih
+- 2026-12-06 | Sisyphus | mit | mitoloji/tek | Christian | 111.4 sn | 12:00 | 4257574906061145366 | mitoloji
+- 2026-12-06 | Prometheus | mit | mitoloji/tek | Christian | 90.7 sn | 19:00 | 7006037917413818713 | mitoloji
+- 2026-12-06 | Mimar Sinan: Selimiye [Part 3 final] | tarih | osmanlı/seri | üretici | 26.4 sn | 09:00 | 8203355844373727086 | osmanlisal
+- 2026-12-07 | Hz. Salih ve Semud kavmi: üç gün sonra [Part 3 final] | kıssa | islamik/seri | üretici | 22.9 sn | 16:00 | 4998005595165182736 | islamik
