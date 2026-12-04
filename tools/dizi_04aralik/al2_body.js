@@ -1,0 +1,22 @@
+const darkG=()=>{garage();x.fillStyle='rgba(0,0,0,0.55)';x.fillRect(0,0,W,H);};
+sc.push({a:0,f(t,T){x.save();shake(t,0,0.8,5);garage();x.save();zoom(540,950,1.04+0.04*t);car(540,1420,0.75);cevdet(540,880,180,{angry:0.4,brow:-0.3,mouthOpen:0.3});odo(830,1150,0.45,'000120',true);x.restore();vignette(0.35);
+ hook([['BABAMIN ARABASI',104,'#fff'],['HER SALI 120 KM',104,YEL],['KAYBOLUYORDU! 😳',96,'#fff']],270);copBadge(t,2);}});
+sc.push({a:mid(1),f(t,T){radial(540,900,1300,'#3a4a5a','#0a0e14');x.save();zoom(540,1000,0.95+0.06*t);ledger(540,1020,1.25,-0.03,'KM DEFTERİ',['1 KM = 5 LİRA','HERKES YAZAR ✍️']);x.restore();
+ B('BABAMIN KM KURALI 📒',290,92,'#fff',t);}});
+sc.push({a:mid(2),f(t,T){const w=W2(2,'yüz'),w2=W2(2,'Defterde');radial(540,900,1300,'#2a3a5a','#05080f');x.save();zoom(540,1000,1.0+0.04*t);if(T<w2-0.15)txt('SALI SABAH',540,600,54,'#fff');odo(540,760,0.75,'048100');if(T>w-0.1){odo(540,1320,0.75*back(PP(T,2,'yüz')),'048220',true);}x.restore();
+ if(T<w2-0.15)B('FOTOĞRAFLAR 📸',290,100,'#fff',t);if(T>w-0.15&&T<w2-0.15)bigText('AKŞAM: +120 KM!',540,420,110,'#ff5a5a',PP(T,2,'yüz'),-0.03);if(T>w2-0.15){bigText('DEFTERDE',540,290,100,'#fff',1,-0.02);bigText('0 SATIR ❌',540,420,120,'#ff5a5a',PP(T,2,'Defterde'),-0.03);}}});
+sc.push({a:mid(3),f(t,T){const w=W2(3,'Borcu');x.save();shake(t,0,0.6,6);homeBay();x.save();zoom(540,920,1.04+0.05*t);cevdet(540,900,205,{angry:0.8,brow:-0.4,mouthOpen:0.2+0.2*Math.abs(Math.sin(T*8))});x.restore();x.restore();
+ B('AİLE TOPLANTISI 🚨',290,100,'#fff',t);if(T>w-0.15)bigText('"BORCU 600 LİRA!"',540,420,100,'#ff5a5a',PP(T,3,'Borcu'),-0.03);}});
+sc.push({a:mid(4),f(t,T){const w=W2(4,'bana');homeBay();x.save();zoom(540,950,1.0+0.04*t);elifk(200,960,120,{sad:0.4});kevser(880,960,120,{brow:-0.2});burak(540,1000,165,{sad:0.5,sweat:1});x.restore();
+ B('HERKESE BAKTI 👀',290,100,'#fff',t);if(T>w-0.15)bigText('EN ÇOK DA BANA!',540,420,100,YEL,PP(T,4,'bana'),-0.03);}});
+sc.push({a:mid(5),f(t,T){const w=W2(5,'yüksek');radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,900,1.06+0.04*t);burak(540,900,205,{smile:0.35,eyeOpen:0.6,brow:-0.2});x.restore();
+ B('"PAZAR SOFRASINDA"',290,96,'#fff',t);if(T>w-0.15)bigText('"DEFTERİ OKUYALIM!" 📒',540,420,88,YEL,PP(T,5,'yüksek'),-0.03);}});
+sc.push({a:mid(6),f(t,T){const w=W2(6,'kaçak');homeBay();x.save();zoom(540,920,1.06+0.05*t);cevdet(540,900,205,{smile:0.9,brow:0.4,mouthOpen:0.3});x.restore();
+ B('BABAM: "OKUYALIM!" 😤',290,90,'#fff',t);if(T>w-0.15)bigText('"KAÇAK KİMMİŞ BİLSİN!"',540,420,84,'#ff5a5a',PP(T,6,'kaçak'),-0.03);}});
+sc.push({a:mid(7),f(t,T){nightBg();x.save();zoom(540,1100,1.0+0.06*t);trunkOpen(540,1200,0.9,T,0);x.fillStyle='rgba(255,240,180,0.25)';x.beginPath();x.moveTo(100,300);x.lineTo(200,1100);x.lineTo(900,1100);x.fill();x.restore();
+ B('O GECE... 🔦',290,110,'#fff',t);bigText('BAGAJI AÇTIM',540,430,110,YEL,prog(t,0.3,0.6),-0.03);}});
+sc.push({a:mid(8),f(t,T){const w=W2(8,'olta'),w2=W2(8,'çizme');nightBg();x.save();zoom(540,1100,1.05+0.05*t);trunkOpen(540,1250,0.9,T,0);if(T>w-0.1)olta(400,900,1.15*back(PP(T,8,'olta')),0.5);if(T>w2-0.1)boots(700,1000,0.85*back(PP(T,8,'çizme')));x.restore();vignette(0.4);
+ B('BAGAJDA:',290,110,'#fff',t);if(T>w-0.15)bigText('OLTA 🎣',540,420,120,YEL,PP(T,8,'olta'),-0.03);if(T>w2-0.15)bigText('+ ÇAMURLU ÇİZME!',540,560,96,'#ff5a5a',PP(T,8,'çizme'),-0.03);}});
+sc.push({a:en(8)+0.1,noCap:true,f(t,T){devamiSaat(t,T,'FİNAL • 15:30 👀','BUGÜN',darkG);}});
+setup(sc,TIM,en(8)+0.1+2.6);
+</script></body></html>

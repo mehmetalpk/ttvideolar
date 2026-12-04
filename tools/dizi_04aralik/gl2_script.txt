@@ -1,0 +1,9 @@
+[surprised] Kaynanamın sandığından görümcemin çeyiz listesi çıktı.
+Görümcem benim çeyizime kırk kalem eksik yazmıştı.
+[nervous] Kendi listesini sorunca "Kayboldu" demişti.
+[proud] Ama kaynanam hiçbir şeyi atmaz. Sandığı açtı, sararmış bir kâğıt çıkardı.
+[curious] Kâğıdın altında kırmızı kalemle bir not vardı.
+Kaynanam gözlüğünü bulamadı: "Pazar kahvaltısında sen oku kızım."
+[calm] Ben de ekledim: "İki listeyi yan yana okuyalım. Sevda ablanın kuralı: çeyiz herkesin önünde sayılır."
+[panicked] Sevda bütün gece aile grubuna "kahvaltı iptal mi?" diye yazdı.
+[dramatic pause] Kahvaltı iptal olmadı.

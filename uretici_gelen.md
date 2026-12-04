@@ -40,3 +40,5 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-05|osmanlisal|1|983348e → planlandı (Mimar Sinan P2, 05.12 09:00)
 - 2026-12-06|islamik|1|983348e → planlandı (Hz. Salih P2, 06.12 16:00)
 - 2026-12-07|motivasyonel|1|983348e → planlandı (Sabahı kazan P3 final, 07.12 09:00, TT+YT — IG bağlı değil)
+- 2026-12-04|A|*|yedek → 04.12 03:55 yedek görevi üretti/planladı (Babamın Kilometre Defteri P1–P3, 10:30/11:30/15:30) — üreticiden 04.12 A paketi gelirse PLANLAMA
+- 2026-12-04|B|*|yedek → 04.12 03:55 yedek görevi üretti/planladı (Görümcemin Çeyiz Listesi P1–P3, 16:30/17:30/21:30) — üreticiden 04.12 B paketi gelirse PLANLAMA

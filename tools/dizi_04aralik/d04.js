@@ -1,0 +1,20 @@
+// 04 Ara: Babamın Kilometre Defteri (A) + Görümcemin Çeyiz Listesi (B)
+function garage(){x.fillStyle='#cfd6de';x.fillRect(-60,-60,W+120,H+120);x.fillStyle='#b3bcc7';for(let i=0;i<12;i++)x.fillRect(-60,80+i*110,W+120,8);x.fillStyle='#6a707a';x.fillRect(-60,1350,W+120,700);x.fillStyle='rgba(255,255,255,0.25)';x.fillRect(-60,1340,W+120,12);}
+function odo(cx,cy,s,val,hl){x.save();x.translate(cx,cy);x.scale(s,s);x.fillStyle='#14181f';rr(-330,-200,660,400,60);x.fill();x.strokeStyle='#5a6270';x.lineWidth=12;x.stroke();
+ x.fillStyle='#ff8a2a';x.font=`900 46px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText('KM',0,-120);
+ const d=String(val).padStart(6,'0');for(let i=0;i<6;i++){x.fillStyle=i>=3&&hl?'#ffd23f':'#f4f4f4';rr(-285+i*95,-60,85,130,10);x.fill();x.fillStyle='#111';x.font=`900 96px ${F}`;x.fillText(d[i],-242+i*95,8);}
+ x.restore();}
+function olta(cx,cy,s,rot){x.save();x.translate(cx,cy);x.rotate(rot||0);x.scale(s,s);x.strokeStyle='#3a2a1a';x.lineWidth=18;x.lineCap='round';x.beginPath();x.moveTo(-40,300);x.lineTo(40,-420);x.stroke();x.strokeStyle='#8a5a2a';x.lineWidth=10;x.beginPath();x.moveTo(40,-420);x.lineTo(70,-560);x.stroke();
+ x.fillStyle='#888';x.beginPath();x.arc(-20,180,40,0,7);x.fill();x.fillStyle='#444';x.beginPath();x.arc(-20,180,16,0,7);x.fill();
+ x.strokeStyle='rgba(30,30,30,0.7)';x.lineWidth=3;x.beginPath();x.moveTo(70,-560);x.quadraticCurveTo(180,-300,150,-120);x.stroke();x.strokeStyle='#999';x.lineWidth=5;x.beginPath();x.arc(140,-110,14,0,3.3);x.stroke();x.fillStyle='#e03030';x.beginPath();x.arc(150,-160,18,0,7);x.fill();x.restore();}
+function fish(cx,cy,s,rot){x.save();x.translate(cx,cy);x.rotate(rot||0);x.scale(s,s);x.fillStyle='#7aa8c8';x.beginPath();x.ellipse(0,0,120,55,0,0,7);x.fill();x.beginPath();x.moveTo(100,0);x.lineTo(180,-55);x.lineTo(180,55);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(-70,-12,13,0,7);x.fill();x.fillStyle='#111';x.beginPath();x.arc(-68,-12,6,0,7);x.fill();x.restore();}
+function lake(){sky('#8ac4ff','#e8f4ff');x.fillStyle='#6a9a5a';x.beginPath();x.moveTo(-60,900);x.quadraticCurveTo(300,780,600,880);x.quadraticCurveTo(850,950,1140,860);x.lineTo(1140,1000);x.lineTo(-60,1000);x.fill();x.fillStyle=grad(0,H,['#3a8ac8','#1a5a8a']);x.fillRect(-60,980,W+120,500);x.fillStyle='#7ab648';x.fillRect(-60,1420,W+120,700);x.strokeStyle='rgba(255,255,255,0.4)';x.lineWidth=5;for(let i=0;i<6;i++){x.beginPath();x.moveTo(80+i*170,1080+(i%3)*90);x.lineTo(180+i*170,1080+(i%3)*90);x.stroke();}}
+function paper(cx,cy,s,rot,title,rows,o={}){x.save();x.translate(cx,cy);x.rotate(rot||0);x.scale(s,s);x.shadowColor='rgba(0,0,0,0.35)';x.shadowBlur=24;x.fillStyle=o.old?'#ecdcae':'#fffdf4';rr(-300,-400,600,800,12);x.fill();x.shadowBlur=0;
+ if(o.old){x.fillStyle='rgba(150,110,40,0.18)';x.beginPath();x.arc(200,-300,60,0,7);x.fill();x.beginPath();x.arc(-220,250,80,0,7);x.fill();}
+ x.textAlign='left';x.textBaseline='middle';x.font=`900 50px ${F}`;x.fillStyle='#1b2a4a';x.fillText(title,-260,-330,520);x.strokeStyle='rgba(80,130,200,0.35)';x.lineWidth=3;for(let i=0;i<9;i++){x.beginPath();x.moveTo(-270,-270+i*70);x.lineTo(270,-270+i*70);x.stroke();}
+ x.font=`800 40px ${F}`;(rows||[]).forEach((r,i)=>{const t=typeof r==='string'?r:r[0];x.fillStyle=(typeof r==='string'?'#222':r[1]);x.fillText(t,-255,-235+i*70,510);});
+ if(o.red){x.save();x.rotate(-0.05);x.font=`900 42px ${F}`;x.fillStyle='#d02020';(Array.isArray(o.red)?o.red:[o.red]).forEach((l,i)=>x.fillText(l,-255,300+i*52,510));x.restore();}
+ x.restore();}
+function towels(cx,cy,s,n){x.save();x.translate(cx,cy);x.scale(s,s);const c=['#f4a0b0','#a0c8e8','#f4ecd8','#b8e0b0','#f0d080'];for(let i=0;i<n;i++){x.fillStyle=c[i%5];rr(-170,-i*52,340,50,14);x.fill();x.fillStyle='rgba(0,0,0,0.08)';x.fillRect(-170,-i*52+36,340,8);}x.restore();}
+function pots(cx,cy,s,n,hl){for(let i=0;i<n;i++){const col=i%4,row=Math.floor(i/4);x.save();if(hl&&i>=n-hl){x.globalAlpha=0.95;}bigPot(cx+(col-1.5)*190*s,cy+row*160*s,0.48*s);if(hl&&i>=n-hl){x.strokeStyle='#ff3b3b';x.lineWidth=8;x.beginPath();x.arc(cx+(col-1.5)*190*s,cy+row*160*s,95*s,0,7);x.stroke();}x.restore();}}
+function kitchenB(){kitchen(false);}

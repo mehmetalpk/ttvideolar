@@ -154,3 +154,9 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-05 | Mimar Sinan: Süleymaniye [Part 2] | tarih | osmanlı/seri | üretici | 24.0 sn | 09:00 | 123294726375165581 | osmanlisal
 - 2026-12-06 | Hz. Salih ve Semud kavmi: su nöbeti [Part 2] | kıssa | islamik/seri | üretici | 26.4 sn | 16:00 | -5321682710938499574 | islamik
 - 2026-12-07 | Sabahı kazan [Part 3 final] | özgün | motivasyon/seri | üretici | 16.6 sn | 09:00 | 8156603088226632357 | motivasyonel
+- 2026-12-04 | Babamın Kilometre Defteri [Part 1] | özgün | komedi/seri | Emrullah | 30.7 sn | 10:30 | -1614220684632502377 | A
+- 2026-12-04 | Babamın Kilometre Defteri [Part 2] | özgün | komedi/seri | Emrullah | 31.9 sn | 11:30 | 1336860810656498632 | A
+- 2026-12-04 | Babamın Kilometre Defteri [Part 3] | özgün | komedi/seri | Emrullah | 35.1 sn | 15:30 | -4931511484747201691 | A
+- 2026-12-04 | Görümcemin Çeyiz Listesi [Part 1] | özgün | komedi/seri | İrem | 32.3 sn | 16:30 | 1002061978963821781 | B
+- 2026-12-04 | Görümcemin Çeyiz Listesi [Part 2] | özgün | komedi/seri | İrem | 32.1 sn | 17:30 | 5535813594060177726 | B
+- 2026-12-04 | Görümcemin Çeyiz Listesi [Part 3] | özgün | komedi/seri | İrem | 38.1 sn | 21:30 | 5578470270722591280 | B

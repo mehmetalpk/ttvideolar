@@ -107,22 +107,23 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (apartman) Üst kat komşusu "22:00'den sonra ses yok" tutanağı astı → kendi gece 23:00 koşu bandı, apartman toplantısında herkesin tuttuğu saat kaydı — havuzda 30.11 A (Üst Komşumun Sessizlik Tutanağı)
 - (iş yeri) Müdür "toplantıya geç kalan herkese çay ısmarlar" kuralı koydu → kendisi her toplantıya geç; ay sonunda 47 çay borcu, bütün kat çay günü — havuzda 28.11 A (Müdürün Çay Cezası)
 - (okul) Öğretmen "derste telefonu çalanın telefonu veliye teslim" dedi → kendi telefonu derste komik zil sesiyle çalıyor, sınıf başkanı kuralı harfiyen uyguluyor — havuzda 26.11 A (Hocanın Tavuk Zil Sesi)
-- (düğün) Görümcem nişanda çeyizimi tek tek saydı, "eksik" listesi yaptı → kendi çeyiz listesinin aile sandığından çıkması
+- (düğün) Görümcem nişanda çeyizimi tek tek saydı, "eksik" listesi yaptı → kendi çeyiz listesinin aile sandığından çıkması — ✅ 04.12 B (Görümcemin Çeyiz Listesi)
 - (bayram) Teyzem her bayram harçlığı karneye göre veriyor → babaannenin sandığından teyzemin kendi eski karnesi çıkıyor (İrem) — havuzda 27.11 A (Teyzemin Karne Harçlığı)
 - (miras/akraba) Halam ortak yazlığın takvimine her yaz kendini yazıyor → dedemin eski "sıra defteri" kuralı ona uygulanıyor — havuzda 29.11 B (Halamın Yazlık Takvimi; defter yerine halanın "önce büyükler" kuralı babaanne/Rıza Dede ile ona uygulanıyor, İrem)
 - (komşu) Komşu teyze kargolarımı teslim alıp açıyor → anlatıcının "meraklı komşuma" etiketli kutu planı ve apartman grubunda ifşa
 - (okul/veli) Okul aile birliği başkanı veli her kararı "oy birliğiyle" tek başına alıyor → veliler tüzüğü okuyup kendi kuralıyla oylama yapıyor — havuzda 30.11 B (Veli Başkanının Oy Birliği, İrem)
 - (düğün) Yengem kına gecesinde herkesin dansını puanlayıp jüri oldu → sıra kendisine gelince bütün masa puan kartı kaldırıyor — havuzda 28.11 B (Yengemin Kına Jürisi)
 
+- (aile/para) ✅ 04.12 A Babamın Kilometre Defteri: babam aile arabasına km ücreti + 'yazmayana 10 katı' → gizli salı balık yolculukları kendi defterinde
 ### ⟳ 29.11 haftalık eklemesi (10 tohum; çekirdek: somut nesne + ceza/para + otorite kendi kuralına takılır; §5b ve yasaklar geçerli)
 - (miras/akraba) Amcam dedemin ceviz ağacına kilit ve "kilosu 20 lira" tabelası astı → eski aile fotoğrafı ağacın amcadan yaşlı olduğunu gösterir, amcanın kendi kantar defteri ona uygulanır (İrem) — havuzda 01.12 A (Amcamın Ceviz Ağacı)
 - (iş yeri) Muhasebe şefi 30 liralık fişi "mürekkep mavi değil" diye altı kez reddetti → fiş kontrolü rotasyonla anlatıcıya geçer, şefin laminat listesi şefin kendi formlarına uygulanır — havuzda 01.12 B (Muhasebenin Eksik İmzası)
 - (aile/bayram) Anneannem bayram sofrasında "telefonlar sepete" kuralı koydu, çalmayan cezayı bulaşıkla öder → sepetten yükselen dizi müziği anneannemin tabletinden
 - (apartman/site) Yönetici "misafir aracı otoparkta en fazla 1 saat, sonra 200 lira" kuralı koydu → kendi kayınbiraderinin karavanı üç haftadır otoparkta; anlatıcı otopark defterini harfiyen tutar
 - (iş yeri) İK "masalarda kişisel eşya yok, temiz masa denetimi" getirdi → denetim günü tek dolu masa müdürünki (40 parça kupa/biblo), denetim fotoğrafları toplantıda yansıtılır
-- (okul) Müdür "zil çalmadan kimse sınıftan çıkmaz" dedi → zil bozuk, müdürün kendi veli toplantısı öğretmenler harfiyen uyduğu için zil beklerken uzar; çözüm hademenin el zili
+- (okul) [havuzda 05.12 A: Müdürün Zil Kuralı] Müdür "zil çalmadan kimse sınıftan çıkmaz" dedi → zil bozuk, müdürün kendi veli toplantısı öğretmenler harfiyen uyduğu için zil beklerken uzar; çözüm hademenin el zili
 - (akraba/para) Eniştem her aile yemeğinde "hesap benden" deyip kasada cüzdanını unutuyor → anlatıcı rezervasyonu onun "ben ayarlarım" sözüyle onun adına yaptırır, restoranın "rezervasyon sahibi öder" kuralı
-- (komşu) Bahçe katı komşusu apartmanın ortak bahçesini çitle "benim bahçem" yaptı → yönetim planındaki ortak alan maddesi + bahçede bütün apartmanın çay günü, çiti komşu kendisi söker
+- (komşu) [havuzda 05.12 B: Bahçe Katı Komşumun Çiti] Bahçe katı komşusu apartmanın ortak bahçesini çitle "benim bahçem" yaptı → yönetim planındaki ortak alan maddesi + bahçede bütün apartmanın çay günü, çiti komşu kendisi söker
 - (düğün — haftada en fazla 1) Kuzenim düğün grubunda "herkes bej giyecek" kıyafet kuralı koydu, kendisi beyazla geldi → gelin anlatıcı kuralın aynısını mikrofondan okutur, kuzen gecenin "bej" fotoğraf köşesine yerleştirilir
 - (okul/üniversite) Hoca "kaynakçasız ödev sıfır" dedi → kendi ders notlarında tek kaynak yok; sınıf hocanın kuralıyla ders notlarına kaynakça ekleyip teslim eder, hoca kendi notunu yeniden yazar
 

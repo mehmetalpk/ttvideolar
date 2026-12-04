@@ -1,0 +1,27 @@
+const KM4=['SALI: 120 KM ❓','SALI: 120 KM ❓','SALI: 120 KM ❓','SALI: 120 KM ❓'];
+const sofra=()=>{homeBay();feastTable(1330);};
+sc.push({a:0,f(t,T){x.save();shake(t,0,0.8,5);homeBay();x.save();zoom(540,950,1.04+0.04*t);cevdet(540,880,180,{shock:1,sad:0.3,brow:0.4,mouthOpen:0.4});feastTable(1330);ledger(830,1150,0.45,0.15,'KM DEFTERİ',['SALI: 120 KM']);x.restore();vignette(0.35);
+ hook([['BABAMIN KM DEFTERİ',98,'#fff'],['PAZAR SOFRASINDA',98,'#fff'],['OKUNDU! 📒',116,YEL]],270);copBadge(t,3,true);}});
+sc.push({a:mid(1),f(t,T){const w=W2(1,'Toplam');radial(540,900,1300,'#4a3a2a','#0e0a04');x.save();zoom(540,1000,0.95+0.05*t);ledger(540,1020,1.25,-0.03,'KM DEFTERİ',T>w-0.1?KM4.concat([['= 2.400 TL','#c0392b']]):KM4.slice(0,1+Math.floor(prog(T,st(1),w)*4)));x.restore();
+ B('4 SALI × 120 KM',290,100,'#fff',t);if(T>w-0.15)bigText('2.400 LİRA! 💸',540,420,120,'#ff5a5a',PP(T,1,'Toplam'),-0.03);}});
+sc.push({a:mid(2),f(t,T){x.save();shake(t,0,0.6,10);sofra();x.save();zoom(540,920,1.04+0.05*t);cevdet(540,900,205,{angry:0.9,brow:-0.4,mouthOpen:0.4});x.restore();x.restore();
+ bigText('"KİM BU KAÇAK?!" 😠',540,330,96,'#ff5a5a',prog(t,0,0.25),-0.03);}});
+sc.push({a:mid(3),f(t,T){homeBay();x.save();zoom(540,1050,1.0+0.05*t);feastTable(1330);olta(380,1050,0.9*back(prog(t,0,0.4)),0.9);boots(720,1180,0.7*back(prog(t,0.3,0.7)));x.restore();
+ B('MASAYA KOYDUM:',290,100,'#fff',t);bigText('OLTA 🎣 + ÇİZME 🥾',540,420,100,YEL,prog(t,0.3,0.6),-0.03);}});
+sc.push({a:mid(4),f(t,T){const w=W2(4,'balığa');x.save();shake(t,0,0.6,8);sofra();x.save();zoom(540,920,1.04+0.05*t);kevser(540,900,205,{angry:0.9,brow:-0.4,mouthOpen:0.5});x.restore();x.restore();
+ B('"HAYDAR!" 😱',290,120,'#ff5a5a',t);if(T>w-0.15)bigText('"GİZLİ BALIĞA MI?!" 🎣',540,430,88,YEL,PP(T,4,'balığa'),-0.03);}});
+sc.push({a:mid(5),f(t,T){const w=W2(5,'kokuyor');homeK();x.save();zoom(540,950,1.03+0.04*t);kevser(330,920,160,{brow:-0.3});fish(780,1000,1.0,0.1);x.strokeStyle='#ff2020';x.lineWidth=22;x.beginPath();x.arc(790,1000,190,0,7);x.moveTo(655,865);x.lineTo(925,1135);x.stroke();x.restore();
+ B('EVDE BALIK YASAK! 🚫',290,92,'#fff',t);if(T>w-0.15)bigText('"EV KOKUYOR!"',540,420,110,YEL,PP(T,5,'kokuyor'),-0.03);}});
+sc.push({a:mid(6),f(t,T){const w=W2(6,'Göl');sofra();x.save();zoom(540,920,1.06+0.05*t);cevdet(540,900,205,{sad:0.5,red:1,blush:true,brow:0.4,eyeOpen:0.8});x.restore();
+ B('BABAM KIZARDI 😳',290,100,'#fff',t);if(T>w-0.15)bigText('"GÖL 120 KM DE..."',540,420,100,YEL,PP(T,6,'Göl'),-0.03);}});
+sc.push({a:mid(7),f(t,T){const w=W2(7,'Yazmayana');radial(540,900,1300,'#2a4a6a','#04080f');x.save();zoom(540,900,1.06+0.04*t);burak(540,900,205,{smile:0.4,eyeOpen:0.6,brow:-0.2});x.restore();
+ B('"KURAL KURALDIR BABA."',290,86,'#fff',t);if(T>w-0.15)bigText('"YAZMAYANA 10 KATI!"',540,420,90,YEL,PP(T,7,'Yazmayana'),-0.03);}});
+sc.push({a:mid(8),f(t,T){const w=W2(8,'yirmi');radial(540,900,1300,'#4a3a2a','#0e0a04');x.save();zoom(540,1000,1.0+0.05*t);ledger(540,960,1.25,-0.03,'KM DEFTERİ',T>w-0.1?KM4.concat([['BABAM: 24.000 TL','#c0392b']]):KM4.concat(['BABAM: ...']));x.restore();
+ B('KENDİ ADINI YAZDI ✍️',290,92,'#fff',t);if(T>w-0.15)bigText('24.000 LİRA! 😂',540,420,116,'#ff5a5a',PP(T,8,'yirmi'),-0.03);}});
+sc.push({a:mid(9),f(t,T){const w=W2(9,'balık');lake();x.save();zoom(540,1000,1.02+0.04*t);cevdet(310,840,140,{smile:0.9});olta(480,860,0.6,0.5);kevser(580,880,115,{smile:0.8});burak(790,860,130,{smile:0.8});elifk(130,930,95,{smile:0.9});x.restore();
+ B('ERTESİ SALI: GÖL 🎣',290,96,'#fff',t);if(T>w-0.15)bigText('DEFTER = BALIK DEFTERİ 🐟',540,420,80,YEL,PP(T,9,'balık'),-0.03);}});
+sc.push({a:mid(10),f(t,T){radial(540,900,1300,'#3a2a5a','#08040f');x.save();zoom(540,900,1.06+0.04*t);burak(540,900,205,{smile:0.6,brow:0.2});x.restore();
+ B('SENCE BABAMA',290,100,'#fff',t);B('FAZLA MI YÜKLENDİM? 👇',420,86,YEL,t,0.3);}});
+sc.push({a:en(10)+0.1,noCap:true,f(t,T){garage();x.fillStyle='rgba(0,0,0,0.55)';x.fillRect(0,0,W,H);bigText('TAKİP ET',540,600,150,YEL,prog(t,0,0.25),-0.04);eyesIcon(540,820,1.0,T);followBtn(540,1000,T,1.3*back(prog(t,0.15,0.45)));}});
+setup(sc,TIM,en(10)+0.1+1.5);
+</script></body></html>

@@ -1,0 +1,23 @@
+const darkB=()=>{homeBay();x.fillStyle='rgba(0,0,0,0.55)';x.fillRect(0,0,W,H);};
+const OLD=['TENCERE: ...','HAVLU: ...','NEVRESİM: ...'];
+sc.push({a:0,f(t,T){x.save();shake(t,0,0.8,5);homeBay();x.save();zoom(540,950,1.04+0.04*t);fatma(420,850,165,{smile:0.7});sandik(540,1280,0.85,true,T);paper(790,1020,0.42,0.18,'ÇEYİZ LİSTESİ',['TENCERE: 5'],{old:true});x.restore();vignette(0.35);
+ hook([['KAYNANAMIN SANDIĞINDAN',84,'#fff'],['GÖRÜMCEMİN ÇEYİZ',98,'#fff'],['LİSTESİ ÇIKTI! 📜',104,YEL]],270);copBadge(t,2);}});
+sc.push({a:mid(1),f(t,T){homeBay();x.save();zoom(540,1000,1.0+0.04*t);paper(540,980,1.05,-0.03,'EKSİKLER',['TENCERE: 2','HAVLU: 4','NEVRESİM: 3','...']);x.restore();
+ B('BANA YAZDIĞI:',290,100,'#fff',t);bigText('40 KALEM EKSİK 📝',540,420,100,'#ff5a5a',prog(t,0.3,0.6),-0.03);}});
+sc.push({a:mid(2),f(t,T){const w=W2(2,'Kayboldu');homeBay();x.save();zoom(540,920,1.05+0.05*t);sevda(540,900,205,{smile:0.3,brow:0.5,eyeOpen:1.2,sweat:1});x.restore();
+ B('KENDİ LİSTESİ? 🤔',290,100,'#fff',t);if(T>w-0.15)bigText('"KAYBOLDU!" 😅',540,420,120,YEL,PP(T,2,'Kayboldu'),-0.03);}});
+sc.push({a:mid(3),f(t,T){const w=W2(3,'Sandığı'),w2=W2(3,'sararmış');homeBay();x.save();zoom(540,1000,1.0+0.04*t);fatma(300,900,160,{smile:0.8});sandik(680,1250,0.7,T>w-0.1,T);if(T>w2-0.1)paper(680,960,0.45*back(PP(T,3,'sararmış')),0.1,'ÇEYİZ',[],{old:true});x.restore();
+ B('KAYNANAM HİÇBİR ŞEY ATMAZ',290,76,'#fff',t);if(T>w-0.15)bigText('SANDIK AÇILDI! 📦',540,420,104,YEL,PP(T,3,'Sandığı'),-0.03);}});
+sc.push({a:mid(4),f(t,T){radial(540,900,1300,'#4a3a2a','#0e0a04');x.save();zoom(540,1000,1.0+0.05*t);paper(540,960,1.1,-0.03,'SEVDA - ÇEYİZ',OLD,{old:true,red:['██████ ███████','██████████']});magnifier(380+prog(t,0,1.5)*300,1290,0.8,-0.3);x.restore();
+ B('ALTINDA...',290,110,'#fff',t);bigText('KIRMIZI KALEMLE NOT! 🔴',540,420,84,'#ff5a5a',prog(t,0.3,0.6),-0.03);}});
+sc.push({a:mid(5),f(t,T){const w=W2(5,'Pazar');homeBay();x.save();zoom(540,920,1.05+0.04*t);fatma(540,900,200,{smile:0.6,eyeOpen:0.7,brow:0.3});x.restore();
+ B('GÖZLÜĞÜ YOK 👓❌',290,100,'#fff',t);if(T>w-0.15)bigText('"PAZAR SEN OKU KIZIM!"',540,420,88,YEL,PP(T,5,'Pazar'),-0.03);}});
+sc.push({a:mid(6),f(t,T){const w=W2(6,'kuralı');radial(540,900,1300,'#2a6a6a','#041010');x.save();zoom(540,900,1.06+0.04*t);gelin(540,900,205,{smile:0.45,eyeOpen:0.6,brow:-0.2});x.restore();
+ B('"İKİ LİSTE YAN YANA!" 📜📜',290,82,'#fff',t);if(T>w-0.15)bigText('"ÇEYİZ HERKESİN ÖNÜNDE SAYILIR."',540,420,64,YEL,PP(T,6,'kuralı'),-0.03);}});
+sc.push({a:mid(7),f(t,T){nightBg();x.save();zoom(540,1000,1.0+0.03*t);chatScr(540,860,0.9,'AİLE GRUBU',[{n:'Sevda',t:'Kahvaltı iptal mi? 🙄',p:prog(t,0,0.3)},{n:'Sevda',t:'Kahvaltı iptal mi??',p:prog(t,0.8,1.1)},{n:'Sevda',t:'İPTAL Mİ???',p:prog(t,1.6,1.9)}],T);x.restore();
+ B('SEVDA BÜTÜN GECE 📱',290,92,'#fff',t);}});
+sc.push({a:mid(8),f(t,T){x.save();shake(t,0.2,0.8,6);homeBay();x.save();zoom(540,1100,1.0+0.05*t);gelin(250,900,130,{smile:0.4});fatma(540,860,140,{smile:0.8});sevda(800,900,130,{sad:0.6,sweat:1});bayramTable(1250);teaGlass(300,1180,0.8);teaGlass(540,1180,0.8);teaGlass(780,1180,0.8);x.restore();x.restore();
+ bigText('KAHVALTI ☕',540,330,120,'#fff',prog(t,0,0.25),-0.03);bigText('İPTAL OLMADI!',540,470,120,YEL,prog(t,0.2,0.45),-0.03);}});
+sc.push({a:en(8)+0.1,noCap:true,f(t,T){devamiSaat(t,T,'FİNAL • 21:30 👀','BUGÜN',darkB);}});
+setup(sc,TIM,en(8)+0.1+2.8);
+</script></body></html>
