@@ -120,12 +120,14 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (iş yeri) Muhasebe şefi 30 liralık fişi "mürekkep mavi değil" diye altı kez reddetti → fiş kontrolü rotasyonla anlatıcıya geçer, şefin laminat listesi şefin kendi formlarına uygulanır — havuzda 01.12 B (Muhasebenin Eksik İmzası)
 - (aile/bayram) Anneannem bayram sofrasında "telefonlar sepete" kuralı koydu, çalmayan cezayı bulaşıkla öder → sepetten yükselen dizi müziği anneannemin tabletinden
 - (apartman/site) Yönetici "misafir aracı otoparkta en fazla 1 saat, sonra 200 lira" kuralı koydu → kendi kayınbiraderinin karavanı üç haftadır otoparkta; anlatıcı otopark defterini harfiyen tutar
-- (iş yeri) İK "masalarda kişisel eşya yok, temiz masa denetimi" getirdi → denetim günü tek dolu masa müdürünki (40 parça kupa/biblo), denetim fotoğrafları toplantıda yansıtılır
+- (iş yeri) [havuzda 06.12 A: Müdürümün Temiz Masa Denetimi] İK "masalarda kişisel eşya yok, temiz masa denetimi" getirdi → denetim günü tek dolu masa müdürünki (40 parça kupa/biblo), denetim fotoğrafları toplantıda yansıtılır
 - (okul) [havuzda 05.12 A: Müdürün Zil Kuralı] Müdür "zil çalmadan kimse sınıftan çıkmaz" dedi → zil bozuk, müdürün kendi veli toplantısı öğretmenler harfiyen uyduğu için zil beklerken uzar; çözüm hademenin el zili
 - (akraba/para) Eniştem her aile yemeğinde "hesap benden" deyip kasada cüzdanını unutuyor → anlatıcı rezervasyonu onun "ben ayarlarım" sözüyle onun adına yaptırır, restoranın "rezervasyon sahibi öder" kuralı
 - (komşu) [havuzda 05.12 B: Bahçe Katı Komşumun Çiti] Bahçe katı komşusu apartmanın ortak bahçesini çitle "benim bahçem" yaptı → yönetim planındaki ortak alan maddesi + bahçede bütün apartmanın çay günü, çiti komşu kendisi söker
 - (düğün — haftada en fazla 1) Kuzenim düğün grubunda "herkes bej giyecek" kıyafet kuralı koydu, kendisi beyazla geldi → gelin anlatıcı kuralın aynısını mikrofondan okutur, kuzen gecenin "bej" fotoğraf köşesine yerleştirilir
 - (okul/üniversite) Hoca "kaynakçasız ödev sıfır" dedi → kendi ders notlarında tek kaynak yok; sınıf hocanın kuralıyla ders notlarına kaynakça ekleyip teslim eder, hoca kendi notunu yeniden yazar
+
+- (aile/grup) [havuzda 06.12 B: Teyzemin Aile Grubu Cezası] Teyzem aile grubunda konu dışı mesaja 50 lira ceza koydu → kendi günaydın resimleri kendi defterinde (05.12 yedek görevi)
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
 KURAL: Bunlar sadece durum/çatışma tipidir. Kaynak hikâyelerin olay sırası, dönüşü, finali, isimleri, şehirleri KULLANILMAZ; üretici kendi karakteri, kendi planı ve kendi komik sonuyla baştan kurar. Kaynaktaki ağır öğeler (kilitleme, aç bırakma, şiddet, sahte görüntü, gizli kamera, aldatma) ASLA alınmaz; sadece hafif, komik çekirdek kalır.

@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-05 02:50)
+## Güncel durum (son güncelleme: 2026-12-05 04:05)
+- **Redditsel 05.12 03:55 YEDEK görevi:** ön kontrolde 05.12'nin 6 slotu üretici paketiyle dolu (A Müdürün Zil Kuralı, B Bahçe Katı Komşumun Çiti) → video üretilmedi. 06.12 için havuz boştu → üreticiyle 2 özgün seri yazıldı (Bekleyen başı): A Müdürümün Temiz Masa Denetimi (iş yeri, Emrullah, 10/10), B Teyzemin Aile Grubu Cezası (aile grubu, İrem, 10/10). Üretici paketi gelmezse 06.12 03:55 görevi bunları üretir.
 - **Alıcı görev 05.12 02:41 (medya a9cae42):** 20 video planlandı. Redditsel 05.12: A Müdürün Zil Kuralı P1–P3 (Emrullah, 10:30/11:30/15:30) + B Bahçe Katı Komşumun Çiti P1–P3 (İrem, 16:30/17:30/21:30). 05.12: Mitoloji 12:00/19:00, Tarih 14:00/21:00, Streamer Day 3 15:00, Geography 16:00/23:00, Story The Desk Limit 17:00/20:00/23:00. 06.12: Mitoloji 12:00/19:00, Osmanlısal Sinan P3 09:00. 07.12: İslamik Salih P3 16:00. Redditsel 06.12 paketi henüz yok. (04.12 21:43 turu medya bağlanamadığı için çalışamamıştı; bu turda sorun yok.)
 - **Metricool:** ücretli hesap, sınır yok. Brand ID'ler metricool_brandlar.md (Redditsel 8012068). MANUEL MOD bitti; görevler doğrudan planlar.
 - **Hesaplar:** Redditsel (ana, ~1.5K TikTok takipçi), Osmanlısal, İslamik, Psikolojik, Kriminal (IG KAPALI — hesaba girilemiyor), Parasal, Sanatsal, Sporsal, Motivasyonel, Yemeksel (TikTok yok). Hayatsal İPTAL.
@@ -85,6 +86,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-05 04:05 | 03:55 Redditsel görevi (Claude) | Ön kontrol: 05.12 iki hat dolu (üretici paketi) → üretim yok. 06.12 yedek senaryolar havuza: A Müdürümün Temiz Masa Denetimi (Emrullah), B Teyzemin Aile Grubu Cezası (İrem).
 - 2026-12-05 02:50 | planlama (otomatik) | medya a9cae42: 20 video planlandı (Redditsel 05.12 A+B, Mitoloji 05–06.12, Story/Streamer/Tarih/Geography 05.12, Osmanlısal 06.12, İslamik 07.12); uyarı: Redditsel P3 kapanış kartlarında "BEĞEN" yazıyor.
 - 2026-12-04 21:43 | planlama (otomatik) | Alıcı görev çalışamadı (medya deposu bağlanamadı: add_repo aracı yok); paket okunmadı, planlama yapılmadı; 05.12+ Redditsel slotları boş.
 - 2026-12-04 04:10 | 03:55 Redditsel görevi (Claude) | Ön kontrol: 04.12 iki hat BOŞ → yedek kural: 6 video üretildi/planlandı (A Babamın Kilometre Defteri 10:30/11:30/15:30 Emrullah; B Görümcemin Çeyiz Listesi 16:30/17:30/21:30 İrem; ikisi özgün). 05.12 için havuza 2 yedek senaryo (Müdürün Zil Kuralı / Bahçe Katı Komşumun Çiti). Not: ElevenLabs anahtarı TTS için çalışıyor (user_read izni yok, kredi okunamıyor).
