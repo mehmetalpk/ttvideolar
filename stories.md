@@ -180,3 +180,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-06 | Prometheus | mit | mitoloji/tek | Christian | 90.7 sn | 19:00 | 7006037917413818713 | mitoloji
 - 2026-12-06 | Mimar Sinan: Selimiye [Part 3 final] | tarih | osmanlı/seri | üretici | 26.4 sn | 09:00 | 8203355844373727086 | osmanlisal
 - 2026-12-07 | Hz. Salih ve Semud kavmi: üç gün sonra [Part 3 final] | kıssa | islamik/seri | üretici | 22.9 sn | 16:00 | 4998005595165182736 | islamik
+- 2026-12-06 | Saha Abisinin Dakika Defteri [Part 1] | özgün | mahalle/seri | Emrullah | 42.1 sn | 10:30 | -4003569915767405547 | A
+- 2026-12-06 | Saha Abisinin Dakika Defteri [Part 2] | özgün | mahalle/seri | Emrullah | 35.2 sn | 11:30 | -4483800150386261712 | A
+- 2026-12-06 | Saha Abisinin Dakika Defteri [Part 3] | özgün | mahalle/seri | Emrullah | 35.8 sn | 15:30 | 8628997636944447337 | A
+- 2026-12-06 | Teyzemin Aile Grubu Cezası [Part 1] | özgün | aile/seri | İrem | 36.7 sn | 16:30 | 3352080722278499347 | B
+- 2026-12-06 | Teyzemin Aile Grubu Cezası [Part 2] | özgün | aile/seri | İrem | 29.2 sn | 17:30 | -864851422243437818 | B
+- 2026-12-06 | Teyzemin Aile Grubu Cezası [Part 3] | özgün | aile/seri | İrem | 31.0 sn | 21:30 | 2189453638676204304 | B
+- 2026-12-06 | Greenland vs Africa (Mercator) | geography | geography/tek | Geography | 33.7 sn | 16:00 | 6688991742323609124 | geography
+- 2026-12-06 | France 12 time zones | geography | geography/tek | Geography | 32.3 sn | 23:00 | -3085667913340271715 | geography
+- 2026-12-06 | The Doormat Rule [Part 1] | özgün | story/seri | Story erkek | 73.0 sn | 17:00 | -4242272639628195016 | story
+- 2026-12-06 | The Doormat Rule [Part 2] | özgün | story/seri | Story erkek | 80.9 sn | 20:00 | 2008600923091388111 | story
+- 2026-12-06 | The Doormat Rule [Part 3] | özgün | story/seri | Story erkek | 79.6 sn | 23:00 | -3772378623944274034 | story
+- 2026-12-06 | Day 4 of 30 | özgün | streamer/seri | Lukas | 70.3 sn | 15:00 | 148843159247733148 | streamer
+- 2026-12-06 | Caesar's 445-day year | tarih | tarih/tek | Tarih | 47.0 sn | 14:00 | -5180370147168532286 | tarih
+- 2026-12-06 | Pont du Gard | tarih | tarih/tek | Tarih | 43.4 sn | 21:00 | -7034769670498990834 | tarih
+- 2026-12-07 | Arachne | mit | mitoloji/tek | Christian | 97.3 sn | 12:00 | -3247394836349236927 | mitoloji
+- 2026-12-07 | Cassandra | mit | mitoloji/tek | Christian | 92.5 sn | 19:00 | 4783876234821193519 | mitoloji
+- 2026-12-07 | Müteferrika matbaası | tarih | osmanlı/tek | üretici | 24.3 sn | 09:00 | 4990528422387204732 | osmanlisal
+- 2026-12-08 | Hz. İbrahim ve dört kuş | kıssa | islamik/tek | üretici | 26.5 sn | 16:00 | 984459605364459015 | islamik
