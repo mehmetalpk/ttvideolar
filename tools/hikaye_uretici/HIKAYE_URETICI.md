@@ -187,3 +187,7 @@ KURAL (§5b): sadece durum tipi; olay sırası, final, replik, nesne/eşya ayrı
 - Fiş defteri arkadaşı: Her ikramı not edip "borç" faturası çıkaran arkadaş; karşı hamle: öbürü kendi yaptığı işleri defterle karşılıyor, hesap sıfırlanıyor (aşağılama, ağır borç YOK; küçük ikramlar).
 - Randevuyu erteleyen: Karşı taraf hep "yarın görüşürüz" diyor, sonunda aynı yerde iki ayrı masada birbirini bekliyorlar (romantik/flört YOK; usta, kargo, ev/iş görüşmesi).
 - Her şeye annesine soran akraba/arkadaş: Her kararı telefonla annesine danışıyor; anne sonunda doğrudan toplantıya/sofraya katılıyor (komik, aşağılama YOK).
+
+- (okul/üniversite) ✅ havuzda 07.12 A: Hocamın Kaynakça Kuralı (06.12 yedek görevi)
+- (kaynana) ✅ havuzda 07.12 B: Kaynanamın Buzdolabı Kuralları (§10 evin kuralları listesi + madde 12 herkes için; 06.12 yedek görevi)
+- (iş yeri) Müdürümün Temiz Masa Denetimi İPTAL: 03.12 Temiz Masa Denetimi ile aynı konu
