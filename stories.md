@@ -198,3 +198,12 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-07 | Cassandra | mit | mitoloji/tek | Christian | 92.5 sn | 19:00 | 4783876234821193519 | mitoloji
 - 2026-12-07 | Müteferrika matbaası | tarih | osmanlı/tek | üretici | 24.3 sn | 09:00 | 4990528422387204732 | osmanlisal
 - 2026-12-08 | Hz. İbrahim ve dört kuş | kıssa | islamik/tek | üretici | 26.5 sn | 16:00 | 984459605364459015 | islamik
+- 2026-12-07 | Hocamın Kaynakça Kuralı P1 | özgün | Redditsel | Emrullah | 35 sn | 10:30 | 456709692 | hat A
+- 2026-12-07 | Hocamın Kaynakça Kuralı P2 | özgün | Redditsel | Emrullah | 33 sn | 11:30 | 456709718 | hat A
+- 2026-12-07 | Hocamın Kaynakça Kuralı P3 | özgün | Redditsel | Emrullah | 36,6 sn | 15:30 | 456709735 | hat A
+- 2026-12-07 | Kaynanamın Buzdolabı Kuralları P1 | özgün | Redditsel | İrem | 38,9 sn | 16:30 | 456709755 | hat B
+- 2026-12-07 | Kaynanamın Buzdolabı Kuralları P2 | özgün | Redditsel | İrem | 37,2 sn | 17:30 | 456709768 | hat B
+- 2026-12-07 | Kaynanamın Buzdolabı Kuralları P3 | özgün | Redditsel | İrem | 39,3 sn | 21:30 | 456709784 | hat B
+- 2026-12-07 | Streamer Day 5 of 30 | özgün | Streamer | Lukas | 68 sn | 15:00 | 456709801 | streamer
+- 2026-12-08 | V. Murad 93 günlük saltanat | tarih | Osmanlısal | TR | 25 sn | 09:00 | 456709819 | osmanlisal
+- 2026-12-09 | Hz. Musa'nın Tur buluşması | Kuran | İslamik | TR | 36 sn | 16:00 | 456709844 | islamik

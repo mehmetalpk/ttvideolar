@@ -61,3 +61,8 @@ Anahtar: tarih|hat|surum|commit-sha → sonuç. Alıcı görev bu listedeki tari
 - 2026-12-07|mitoloji|1|4e37daf → planlandı (Arachne 12:00, Cassandra 19:00, EDUCATION)
 - 2026-12-07|osmanlisal|1|4e37daf → planlandı (Müteferrika matbaası, 07.12 09:00)
 - 2026-12-08|islamik|1|4e37daf → planlandı (Hz. İbrahim ve dört kuş, 08.12 16:00)
+- 2026-12-07|A|1|676f24b → planlandı (Hocamın Kaynakça Kuralı P1–P3, 10:30/11:30/15:30)
+- 2026-12-07|B|1|676f24b → planlandı (Kaynanamın Buzdolabı Kuralları P1–P3, 16:30/17:30/21:30)
+- 2026-12-07|streamer|1|676f24b → planlandı (Day 5 of 30, 15:00, ENTERTAINMENT)
+- 2026-12-08|osmanlisal|1|676f24b → planlandı (V. Murad 93 gün, 08.12 09:00)
+- 2026-12-09|islamik|1|676f24b → planlandı (Hz. Musa Tur buluşması, 09.12 16:00)
