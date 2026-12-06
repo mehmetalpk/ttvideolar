@@ -161,6 +161,14 @@ Not: Tam metin burada tutulmaz (depo herkese açık); özet + kaynak yeterli, uy
 
 ## Bekleyen
 
+### SERİ (FORMAT 5 — KULLANICI ÖNCELİĞİ, 06.12 23:10: en yakın BOŞ hatta/slotta üretilsin; 3 part, İrem — aile/yenge): Yengem Ailenin Altınlarını Çaldı (suçlama → masum yenge lehine çözüm) — Kaynak: özgün (izleyici önerisi, sadece başlık fikri; metin tamamen özgün)
+- Anlatıcı: genç gelin/torun (İrem). Yenge: sakin, hazırlıklı (defter/fotoğraf). Aile: anneanne, hala, amca. Şehir/gerçek ad YOK. Şiddet ve gerçek hırsızlık cezası çizilmez.
+- PART 1 — Kanca: "Yengem ailenin altınlarını çaldı diye suçlandı." Anneannenin bilezikleri sandıktan kayıp; herkes yengeye bakar; yenge soğukkanlı. Cliff: yenge "Hepsini sayalım ama önce bir şey göstereceğim" der.
+- PART 2 — Kanca: "Aile yengemi sıktı, yengemin elinde defter vardı." Suçlama büyür; yengenin tarihli kaydı/fotoğrafı ortaya çıkar (altınlar ne zaman, kimde). Rakam: kaç bilezik, hangi gün. Cliff: anneanne sessizleşir.
+- PART 3 FİNAL — Kanca: "Altınlar yengemde değildi, ailedeydi." İfşa: altınlar bozdurulmuş/emanet verilmiş ya da unutulmuş yerde; aile herkesin önünde özür diler. Ders: önce sor, sonra suçla.
+- Puanlama (öneri): kanca 2 · haksızlık 2 · kanıt 2 · herkesin önünde ifşa 2 · aile/hayat 1 · rol tersine 1 → ~10/10. Tanınırlık testi: yapılmadı (üretici yapar).
+- Hashtag: #hikaye #aile #yenge #altın #komedi #çizgifilm #keşfet #fyp (Reddit satırı yok)
+
 ### SERİ (FORMAT 5 — 07.12 A hattı 10:30/11:30/15:30 saatli; 3 part, Emrullah — üniversite/sınıf): Hocamın Kaynakça Kuralı (komedi / hoca) — Kaynak: özgün (hikâye üretici; tohum 29.11 'kaynakçasız ödev sıfır → hocanın kendi ders notlarında tek kaynak yok' + §1 'otorite kendi kuralına takılır' + §9 'tutanak delisi hoca' + §1 'herkesin önünde kesin kanıt: slayt/jüri') — 06.12 03:55 yedek görevi
 - Anlatıcı: 21 yaşında 3. sınıf öğrencisi (Emrullah). Hoca: Doç. Dr. Ferit Bey (papyon, kırmızı kalem, "akademik namus" lafı). Bölüm başkanı Prof. Dr. Sevim Hanım (gümüş saçlı, sakin, gözlük zinciri). Sınıf arkadaşı Ece (sadece tepki). Üniversite/şehir adı YOK.
 - Görsel tırmanma/utanç anı: P2 sonunda 140 sayfalık ders notunun 312 sarı yapışkan notla kaplı hâli; P3'te dev slayt "KAYNAK: ?" + Ferit Bey'in kırmızı kalemi elinden düşer.
