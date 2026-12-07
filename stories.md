@@ -207,3 +207,26 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-07 | Streamer Day 5 of 30 | özgün | Streamer | Lukas | 68 sn | 15:00 | 456709801 | streamer
 - 2026-12-08 | V. Murad 93 günlük saltanat | tarih | Osmanlısal | TR | 25 sn | 09:00 | 456709819 | osmanlisal
 - 2026-12-09 | Hz. Musa'nın Tur buluşması | Kuran | İslamik | TR | 36 sn | 16:00 | 456709844 | islamik
+- 2026-12-07 | Geography Hawaii 2.400 mil | özgün | Geography | EN | 33 sn | 23:00 | 458238716 | geography
+- 2026-12-07 | The Thermostat Tax P3 final | özgün | Story | EN | 83 sn | 23:00 | 458238749 | story
+- 2026-12-08 | Müdürün Koku Cezası P1 | özgün | Redditsel | İrem/Emrullah | 41 sn | 10:30 | 458238783 | A
+- 2026-12-08 | Müdürün Koku Cezası P2 | özgün | Redditsel | Emrullah | 39 sn | 11:30 | 458238835 | A
+- 2026-12-08 | Müdürün Koku Cezası P3 | özgün | Redditsel | Emrullah | 34 sn | 15:30 | 458238854 | A
+- 2026-12-08 | Yengem Ailenin Altınlarını Çaldı P1 | özgün | Redditsel | İrem | 37 sn | 16:30 | 458238893 | B
+- 2026-12-08 | Yengem Ailenin Altınlarını Çaldı P2 | özgün | Redditsel | İrem | 35 sn | 17:30 | 458238926 | B
+- 2026-12-08 | Yengem Ailenin Altınlarını Çaldı P3 | özgün | Redditsel | İrem | 33 sn | 21:30 | 458238954 | B
+- 2026-12-08 | Geography US–Canada sınırı | özgün | Geography | EN | 29 sn | 16:00 | 458238993 | geography
+- 2026-12-08 | Geography çift kara kapalı | özgün | Geography | EN | 27 sn | 23:00 | 458239026 | geography
+- 2026-12-08 | Mitoloji Thor'un çekici | Norse | Mitoloji | EN | 98 sn | 12:00 | 458239064 | mitoloji
+- 2026-12-08 | Mitoloji Isis ve Ra | Mısır | Mitoloji | EN | 95 sn | 19:00 | 458239104 | mitoloji
+- 2026-12-08 | The Laundry Curfew P1 | özgün | Story | EN | 89 sn | 17:00 | 458239135 | story
+- 2026-12-08 | The Laundry Curfew P2 | özgün | Story | EN | 89 sn | 20:00 | 458239192 | story
+- 2026-12-08 | The Laundry Curfew P3 final | özgün | Story | EN | 89 sn | 23:00 | 458239316 | story
+- 2026-12-08 | Streamer Day 6 of 30 | özgün | Streamer | Lukas | 77 sn | 15:00 | 458239427 | streamer
+- 2026-12-08 | Tarih Pantheon T12 | özgün | Tarih | EN | 49 sn | 14:00 | 458239468 | tarih
+- 2026-12-08 | Tarih Trajan Sütunu T13 | özgün | Tarih | EN | 53 sn | 21:00 | 458239496 | tarih
+- 2026-12-09 | Yöneticimin Paket Ücreti P1 | özgün | Redditsel | İrem | 38 sn | 16:30 | 458239520 | B
+- 2026-12-09 | Yöneticimin Paket Ücreti P2 | özgün | Redditsel | İrem | 36 sn | 17:30 | 458239564 | B
+- 2026-12-09 | Yöneticimin Paket Ücreti P3 | özgün | Redditsel | İrem | 36 sn | 21:30 | 458239598 | B
+- 2026-12-09 | Sultan Abdülaziz 1867 Avrupa seyahati | tarih | Osmanlısal | TR | 29 sn | 09:00 | 458239637 | osmanlisal
+- 2026-12-10 | Hz. Lokman'ın oğluna öğütleri | Kuran | İslamik | TR | 30 sn | 16:00 | 458239680 | islamik
