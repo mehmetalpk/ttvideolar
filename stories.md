@@ -230,3 +230,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-09 | Yöneticimin Paket Ücreti P3 | özgün | Redditsel | İrem | 36 sn | 21:30 | 458239598 | B
 - 2026-12-09 | Sultan Abdülaziz 1867 Avrupa seyahati | tarih | Osmanlısal | TR | 29 sn | 09:00 | 458239637 | osmanlisal
 - 2026-12-10 | Hz. Lokman'ın oğluna öğütleri | Kuran | İslamik | TR | 30 sn | 16:00 | 458239680 | islamik
+- 2026-12-09 | Berberimin Konuşma Cezası P1 | özgün | Redditsel | Emrullah | 36 sn | 10:30 | 460102015 | A
+- 2026-12-09 | Berberimin Konuşma Cezası P2 | özgün | Redditsel | Emrullah | 34 sn | 11:30 | 460102030 | A
+- 2026-12-09 | Berberimin Konuşma Cezası P3 | özgün | Redditsel | Emrullah | 39 sn | 15:30 | 460102043 | A
+- 2026-12-10 | Babaannemin Misafir Ücreti P1 | özgün | Redditsel | İrem | 38 sn | 16:30 | 460102075 | B
+- 2026-12-10 | Babaannemin Misafir Ücreti P2 | özgün | Redditsel | İrem | 37 sn | 17:30 | 460102095 | B
+- 2026-12-10 | Babaannemin Misafir Ücreti P3 | özgün | Redditsel | İrem | 39 sn | 21:30 | 460102124 | B
+- 2026-12-09 | Geography Bolivya donanması | özgün | Geography | EN | 32 sn | 16:00 | 460102152 | geography
+- 2026-12-09 | Geography Gambiya | özgün | Geography | EN | 23 sn | 23:00 | 460102179 | geography
+- 2026-12-09 | Mitoloji Odin'in gözü | Norse | Mitoloji | EN | 93 sn | 12:00 | 460102201 | mitoloji
+- 2026-12-09 | Mitoloji Inanna'nın inişi | Sümer | Mitoloji | EN | 102 sn | 19:00 | 460102219 | mitoloji
+- 2026-12-09 | The Late Jar P1 | özgün | Story | EN | 81 sn | 17:00 | 460102241 | story
+- 2026-12-09 | The Late Jar P2 | özgün | Story | EN | 87 sn | 20:00 | 460102263 | story
+- 2026-12-09 | The Late Jar P3 final | özgün | Story | EN | 79 sn | 23:00 | 460102289 | story
+- 2026-12-09 | Streamer Day 7 of 30 | özgün | Streamer | Lukas | 67 sn | 15:00 | 460102319 | streamer
+- 2026-12-09 | Tarih Roma su kemerleri T14 | özgün | Tarih | EN | 46 sn | 14:00 | 460102337 | tarih
+- 2026-12-09 | Tarih Circus Maximus T15 | özgün | Tarih | EN | 43 sn | 21:00 | 460102353 | tarih
+- 2026-12-10 | Abdülmecid'in 1847 İrlanda bağışı | tarih | Osmanlısal | TR | 30 sn | 09:00 | 460102383 | osmanlisal
+- 2026-12-11 | Hz. Zekeriya'nın 3 gecelik sessizliği | Kuran | İslamik | TR | 32 sn | 16:00 | 460102412 | islamik

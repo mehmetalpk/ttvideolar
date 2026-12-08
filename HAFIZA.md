@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-08 21:41)
+## Güncel durum (son güncelleme: 2026-12-09 02:47)
+- **Alıcı görev 09.12 02:41 (medya 3d0acef): 18 video planlandı, atlanan yok.** Redditsel 09.12 A Berberimin Konuşma Cezası (09.12 artık 6/6 dolu → 03:55 yedek üretim gerekmez; Kayınpederimin Davetli Sınırı Bekleyen'de kalır) + 10.12 B Babaannemin Misafir Ücreti. 09.12: Geography x2, Mitoloji x2, Story The Late Jar P1–P3, Streamer Day 7, Tarih x2. 10.12 Osmanlısal; 11.12 İslamik. **10.12 Redditsel A BOŞ** (paket yok) → yedek için Kayınpederimin Davetli Sınırı uygun. 21:41 turundaki bağlantı sorunu bu turda yaşanmadı.
 - **Alıcı görev 08.12 21:41: ÇALIŞAMADI** — oturumda depo ekleme aracı yoktu, `medya` bağlanamadı; paket okunmadı, hiçbir şey planlanmadı. Bekleyen paketler sonraki başarılı turda işlenir (slotu geçenler planlanmaz).
 - **Redditsel 08.12 03:55 YEDEK görevi:** ön kontrolde 08.12'nin 6 slotu üretici paketiyle dolu (A Müdürün Koku Cezası, B Yengem Ailenin Altınlarını Çaldı) → video üretilmedi. 09.12: B Yöneticimin Paket Ücreti planlı; A BOŞ → Bekleyen'deki Kayınpederimin Davetli Sınırı (İrem) üretilir. 10.12 için havuz boş.
 - **Alıcı görev 07.12 21:45 (medya 8db339d):** 23 video planlandı. 07.12 23:00: Geography Hawaii, Story Thermostat Tax P3 (diğerlerinin slotu geçmişti; Tarih T10/T11 ve story_korku atlandı). 08.12: Redditsel A Müdürün Koku Cezası + B Yengem Ailenin Altınlarını Çaldı (havuzda Kullanıldı), Geography x2, Mitoloji x2, Story Laundry Curfew P1–P3, Streamer Day 6, Tarih x2. 09.12: Redditsel B Yöneticimin Paket Ücreti P1–P3, Osmanlısal Abdülaziz. 10.12 İslamik Lokman. Uyarı: Redditsel P3 açıklamalarında "Başından geçen bir olay mı var" CTA satırı (test 06.12 bitti, karar kullanıcıda); brand 8012683'te eski Yemeksel TR 08.12 09:00 taslağı duruyor (temizlenmeli). Kayınpederimin Davetli Sınırı havuzda Bekleyen.
@@ -98,6 +99,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-09 02:47 | planlama (otomatik) | medya 3d0acef: 18 video planlandı (Redditsel 09.12 A + 10.12 B; İngilizce hesaplar 09.12; Osmanlısal 10.12; İslamik 11.12); 10.12 Redditsel A boş
 - 2026-12-08 21:41 | planlama (otomatik) | medya deposu bağlanamadı (depo ekleme aracı yok); paket okunmadı, planlama yapılmadı
 - 2026-12-08 04:00 | yedek görev (otomatik) | 08.12 Redditsel 6/6 slot dolu → üretim yok; 09.12 A için Kayınpederimin Davetli Sınırı hazır, 10.12 havuz boş
 - 2026-12-07 21:50 | planlama (otomatik) | medya 8db339d: 23 video Metricool'a planlandı (07–10.12; Redditsel 08.12 A+B, 09.12 B; İngilizce hesaplar, Osmanlısal, İslamik); geçmiş slotlar ve story_korku atlandı
