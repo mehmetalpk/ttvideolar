@@ -248,3 +248,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-09 | Tarih Circus Maximus T15 | özgün | Tarih | EN | 43 sn | 21:00 | 460102353 | tarih
 - 2026-12-10 | Abdülmecid'in 1847 İrlanda bağışı | tarih | Osmanlısal | TR | 30 sn | 09:00 | 460102383 | osmanlisal
 - 2026-12-11 | Hz. Zekeriya'nın 3 gecelik sessizliği | Kuran | İslamik | TR | 32 sn | 16:00 | 460102412 | islamik
+- 2026-12-10 | Kayınpederimin Davetli Sınırı Part 1 | özgün | Redditsel | İrem | 38 sn | 10:30 | 461311326 | A
+- 2026-12-10 | Kayınpederimin Davetli Sınırı Part 2 | özgün | Redditsel | İrem | 35 sn | 11:30 | 461312555 | A
+- 2026-12-10 | Kayınpederimin Davetli Sınırı Part 3 | özgün | Redditsel | İrem | 29 sn | 15:30 | 461312587 | A
+- 2026-12-11 | Kuzenimin Veresiye Faizi Part 1 | özgün | Redditsel | Emrullah | 34 sn | 16:30 | 461312614 | B
+- 2026-12-11 | Kuzenimin Veresiye Faizi Part 2 | özgün | Redditsel | Emrullah | 30 sn | 17:30 | 461312660 | B
+- 2026-12-11 | Kuzenimin Veresiye Faizi Part 3 | özgün | Redditsel | Emrullah | 33 sn | 21:30 | 461312697 | B
+- 2026-12-10 | Geography G1 Diomede | özgün | Geography | EN | 27 sn | 16:00 | 461312755 | geography
+- 2026-12-10 | Geography G2 China time | özgün | Geography | EN | 28 sn | 23:00 | 461312792 | geography
+- 2026-12-10 | Mitoloji Loki's Treasures | mit | Mitoloji | EN | 113 sn | 12:00 | 461312838 | mitoloji
+- 2026-12-10 | Mitoloji Gilgamesh's Test | mit | Mitoloji | EN | 114 sn | 19:00 | 461312874 | mitoloji
+- 2026-12-10 | Story The Wi-Fi Toll P1 | özgün | Story | EN erkek | 85 sn | 17:00 | 461312903 | story
+- 2026-12-10 | Story The Wi-Fi Toll P2 | özgün | Story | EN erkek | 84 sn | 20:00 | 461312935 | story
+- 2026-12-10 | Story The Wi-Fi Toll P3 | özgün | Story | EN erkek | 80 sn | 23:00 | 461312956 | story
+- 2026-12-10 | Streamer Day 8 of 30 | özgün | Streamer | EN | 65 sn | 15:00 | 461312980 | streamer
+- 2026-12-10 | Tarih Pompeii thermopolia T16 | özgün | Tarih | EN | 42 sn | 14:00 | 461313012 | tarih
+- 2026-12-10 | Tarih Twelve Tables T17 | özgün | Tarih | EN | 50 sn | 21:00 | 461313044 | tarih
+- 2026-12-11 | Sultanahmet Camii'nin 6 minaresi | tarih | Osmanlısal | TR | 32 sn | 09:00 | 461313069 | osmanlisal
+- 2026-12-12 | Hira'da inen ilk 5 ayet | Kuran | İslamik | TR | 33 sn | 16:00 | 461313093 | islamik
