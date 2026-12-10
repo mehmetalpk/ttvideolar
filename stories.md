@@ -266,3 +266,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-10 | Tarih Twelve Tables T17 | özgün | Tarih | EN | 50 sn | 21:00 | 461313044 | tarih
 - 2026-12-11 | Sultanahmet Camii'nin 6 minaresi | tarih | Osmanlısal | TR | 32 sn | 09:00 | 461313069 | osmanlisal
 - 2026-12-12 | Hira'da inen ilk 5 ayet | Kuran | İslamik | TR | 33 sn | 16:00 | 461313093 | islamik
+- 2026-12-11 | Müdürümün Kahve Kartı Part 1 | özgün | Redditsel | Emrullah | 32 sn | 10:30 | 463209817 | A
+- 2026-12-11 | Müdürümün Kahve Kartı Part 2 | özgün | Redditsel | Emrullah | 34 sn | 11:30 | 463209839 | A
+- 2026-12-11 | Müdürümün Kahve Kartı Part 3 | özgün | Redditsel | Emrullah | 38 sn | 15:30 | 463209864 | A
+- 2026-12-12 | Servis Şoförümün Gecikme Cezası Part 1 | özgün | Redditsel | İrem | 40 sn | 16:30 | 463209884 | B
+- 2026-12-12 | Servis Şoförümün Gecikme Cezası Part 2 | özgün | Redditsel | İrem | 39 sn | 17:30 | 463209900 | B
+- 2026-12-12 | Servis Şoförümün Gecikme Cezası Part 3 | özgün | Redditsel | İrem | 37 sn | 21:30 | 463209918 | B
+- 2026-12-11 | Geography Africa vs Greenland | özgün | Geography | EN | 27 sn | 16:00 | 463210428 | geography
+- 2026-12-11 | Geography Key West–Cuba | özgün | Geography | EN | 24 sn | 23:00 | 463210444 | geography
+- 2026-12-11 | Mitoloji Tyr and Fenrir | özgün | Mitoloji | EN | 102 sn | 12:00 | 463210465 | mitoloji
+- 2026-12-11 | Mitoloji Thoth's Five Days | özgün | Mitoloji | EN | 91 sn | 19:00 | 463210481 | mitoloji
+- 2026-12-11 | Story The Guest Pass Part 1 | özgün | Story | EN | 71 sn | 17:00 | 463210498 | story
+- 2026-12-11 | Story The Guest Pass Part 2 | özgün | Story | EN | 72 sn | 20:00 | 463210517 | story
+- 2026-12-11 | Story The Guest Pass Part 3 | özgün | Story | EN | 77 sn | 23:00 | 463210540 | story
+- 2026-12-11 | Streamer Day 9 of 30 | özgün | Streamer | EN | 63 sn | 15:00 | 463210551 | streamer
+- 2026-12-11 | Tarih Roman courier service T18 | özgün | Tarih | EN | 45 sn | 14:00 | 463210565 | tarih
+- 2026-12-11 | Tarih Cloaca Maxima T19 | özgün | Tarih | EN | 44 sn | 21:00 | 463210587 | tarih
+- 2026-12-12 | Lady Montagu ve Edirne'deki çiçek yöntemi (1717) | tarih | Osmanlısal | TR | 30 sn | 09:00 | 463209932 | osmanlisal
+- 2026-12-13 | Hz. İbrahim'in 4 kuşu (Bakara 260) | Kuran | İslamik | TR | 31 sn | 16:00 | 463209955 | islamik
