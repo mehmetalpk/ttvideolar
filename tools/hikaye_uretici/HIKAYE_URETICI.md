@@ -144,7 +144,7 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (miras/akraba) Kayınbirader dedenin köy evine kilit takıp anahtarı akrabalara "gecelik 300 lira" kiralıyor → tapu babaannenin üstüne çıkıyor, babaanne birikmiş kirayı ondan istiyor
 - (apartman) Yönetici aidat borçlularının listesini asansöre astı, "utanan öder" → listeyi anlatıcı güncel tutar, en altta 4 aylık yöneticinin kendi dairesi
 - (apartman) Yönetici asansörü taşınmada koli başı 20 liraya bağladı → kendi kızı aynı binaya 63 koliyle taşınıyor, koli sayacı anlatıcıda
-- (iş yeri) Şirkete kahve kartı geldi, "günde 2 fincan, fazlası maaştan" → ay sonu kart dökümünde en çok fincan müdürün kartında (günde 14)
+- (iş yeri) Şirkete kahve kartı geldi, "günde 2 fincan, fazlası maaştan" → ay sonu kart dökümünde en çok fincan müdürün kartında (günde 14) — havuzda 11.12 A (Müdürümün Kahve Kartı)
 - (akraba/para) Kuzenim aile içi her borca "faiz" yazan defter tutuyor → dedemin eski defterinde kuzenin 15 yıllık bisiklet borcu, kendi faiz oranıyla
 - (bayram) Babaannem "el öpmeye geç gelen harçlıktan olur" dedi → kendisi bayram sabahı ağabeyinin (büyük dayı) el öpmesine geç kalıyor, büyük dayı aynı kuralı ona uygular
 - (komşu) Üst komşu "balkonumdan sarkan her çamaşır 50 lira" diye tutanak yazdı → kendi klimasının suyu aylardır anlatıcının balkonuna damlıyor; damla kovası litre litre ölçülür
