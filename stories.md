@@ -284,3 +284,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-11 | Tarih Cloaca Maxima T19 | özgün | Tarih | EN | 44 sn | 21:00 | 463210587 | tarih
 - 2026-12-12 | Lady Montagu ve Edirne'deki çiçek yöntemi (1717) | tarih | Osmanlısal | TR | 30 sn | 09:00 | 463209932 | osmanlisal
 - 2026-12-13 | Hz. İbrahim'in 4 kuşu (Bakara 260) | Kuran | İslamik | TR | 31 sn | 16:00 | 463209955 | islamik
+- 2026-12-12 | Üst Komşumun Çamaşır Cezası P1 | özgün | Redditsel | Emrullah | 43 sn | 10:30 | 464352033 | A
+- 2026-12-12 | Üst Komşumun Çamaşır Cezası P2 | özgün | Redditsel | Emrullah | 38 sn | 11:30 | 464352970 | A
+- 2026-12-12 | Üst Komşumun Çamaşır Cezası P3 | özgün | Redditsel | Emrullah | 40 sn | 15:30 | 464352999 | A
+- 2026-12-13 | Salon Sahibimin Havlu Cezası P1 | özgün | Redditsel | İrem | 44 sn | 16:30 | 464353023 | B
+- 2026-12-13 | Salon Sahibimin Havlu Cezası P2 | özgün | Redditsel | İrem | 39 sn | 17:30 | 464353037 | B
+- 2026-12-13 | Salon Sahibimin Havlu Cezası P3 | özgün | Redditsel | İrem | 38 sn | 21:30 | 464353055 | B
+- 2026-12-12 | Point Roberts exclave | özgün | Geography | EN | 29 sn | 16:00 | 464353074 | geography
+- 2026-12-12 | Texas vs France | özgün | Geography | EN | 19 sn | 23:00 | 464353109 | geography
+- 2026-12-12 | Adapa and the South Wind | mit | Mitoloji | EN | 100 sn | 12:00 | 464353135 | mitoloji
+- 2026-12-12 | Idun's Apples / Loki | mit | Mitoloji | EN | 106 sn | 19:00 | 464353163 | mitoloji
+- 2026-12-12 | The Tree Toll P1 | özgün | Story | EN | 77 sn | 17:00 | 464353199 | story
+- 2026-12-12 | The Tree Toll P2 | özgün | Story | EN | 88 sn | 20:00 | 464353234 | story
+- 2026-12-12 | The Tree Toll P3 | özgün | Story | EN | 81 sn | 23:00 | 464353258 | story
+- 2026-12-12 | Streamer Day 10 of 30 | özgün | Streamer | EN | 64 sn | 15:00 | 464353288 | streamer
+- 2026-12-12 | Tarih Colosseum T20 | özgün | Tarih | EN | 40 sn | 14:00 | 464353316 | tarih
+- 2026-12-12 | Tarih Appian Way T21 | özgün | Tarih | EN | 39 sn | 21:00 | 464353342 | tarih
+- 2026-12-13 | İbrahim Müteferrika ve ilk matbaa (1727) | tarih | Osmanlısal | TR | 23 sn | 09:00 | 464353362 | osmanlisal
+- 2026-12-14 | Bedir ve Enfal 9 | Kuran | İslamik | TR | 28 sn | 16:00 | 464353381 | islamik

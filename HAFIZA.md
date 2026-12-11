@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-11 04:00)
+## Güncel durum (son güncelleme: 2026-12-11 21:45)
+- **Alıcı görev 11.12 21:43 (medya cbf6776): 18 video planlandı, atlanan yok.** Redditsel 12.12 A Üst Komşumun Çamaşır Cezası P1–P3 (12.12 artık 6/6 dolu → 03:55 yedek üretim gerekmez; Kullanıldı'ya taşındı) + 13.12 B Salon Sahibimin Havlu Cezası P1–P3 (13.12 A hâlâ BOŞ). 12.12: Geography x2, Mitoloji x2, Story The Tree Toll P1–P3, Streamer Day 10, Tarih x2. 13.12 Osmanlısal (Müteferrika matbaa); 14.12 İslamik (Bedir/Enfal 9). Uyarı: Redditsel P3 açıklamalarında 'Başından geçen bir olay mı var' CTA satırı sürüyor (karar kullanıcıda). Motivasyonel paketi yok.
 - **Redditsel 11.12 03:55 günlük görevi:** ön kontrolde 11.12'nin 6 slotu dolu (A Müdürümün Kahve Kartı, B Kuzenimin Veresiye Faizi) → video üretilmedi. 12.12 B Servis Şoförümün Gecikme Cezası planlı; A BOŞ → üreticiyle yeni seri yazıldı: Üst Komşumun Çamaşır Cezası (apartman/balkon, Emrullah, 10/10, Bekleyen başı). 13.12 için Bekleyen'de seri yok.
 - **Alıcı görev 11.12 02:42 (medya 0e907af): 18 video planlandı, atlanan yok, uyarı yok.** Redditsel 11.12 A Müdürümün Kahve Kartı P1–P3 (11.12 artık 6/6 dolu → 03:55 yedek üretim gerekmez) + 12.12 B Servis Şoförümün Gecikme Cezası P1–P3 (12.12 A hâlâ BOŞ). 11.12: Geography x2, Mitoloji x2, Story The Guest Pass P1–P3, Streamer Day 9, Tarih x2. 12.12 Osmanlısal (Lady Montagu); 13.12 İslamik (Hz. İbrahim'in 4 kuşu). Motivasyonel paketi yok.
 - **Redditsel 10.12 03:55 günlük görevi:** ön kontrolde 10.12'nin 6 slotu dolu (A Kayınpederimin Davetli Sınırı, B Babaannemin Misafir Ücreti) → video üretilmedi. 11.12 B Kuzenimin Veresiye Faizi planlı; A BOŞ → üreticiyle yeni seri yazıldı: Müdürümün Kahve Kartı (iş yeri, Emrullah, 10/10, Bekleyen başı). 12.12 için Bekleyen'de seri yok.
@@ -104,6 +105,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-11 21:45 | planlama (otomatik) | medya cbf6776: 18 video planlandı (12.12 Redditsel A + EN hesaplar, 13.12 B + Osmanlısal, 14.12 İslamik), atlanan yok
 - 2026-12-11 04:00 | Redditsel günlük görev (otomatik) | 11.12 6/6 dolu → video üretilmedi; 12.12 A için Üst Komşumun Çamaşır Cezası (Emrullah, 10/10) havuza yazıldı; 12.12 B planlı (Servis Şoförümün Gecikme Cezası)
 - 2026-12-11 02:46 | planlama (otomatik) | medya 0e907af: 18 video planlandı (Redditsel 11.12 A Kahve Kartı + 12.12 B Servis Şoförü, Geography/Mitoloji/Story/Streamer/Tarih 11.12, Osmanlısal 12.12, İslamik 13.12); atlanan/uyarı yok
 - 2026-12-10 03:58 | Redditsel günlük görev (otomatik) | 10.12 6/6 dolu → video üretilmedi; 11.12 A için Müdürümün Kahve Kartı (Emrullah, 10/10) havuza yazıldı; 11.12 B planlı (Kuzenimin Veresiye Faizi)
