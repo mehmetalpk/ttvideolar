@@ -147,7 +147,7 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (iş yeri) Şirkete kahve kartı geldi, "günde 2 fincan, fazlası maaştan" → ay sonu kart dökümünde en çok fincan müdürün kartında (günde 14) — havuzda 11.12 A (Müdürümün Kahve Kartı)
 - (akraba/para) Kuzenim aile içi her borca "faiz" yazan defter tutuyor → dedemin eski defterinde kuzenin 15 yıllık bisiklet borcu, kendi faiz oranıyla
 - (bayram) Babaannem "el öpmeye geç gelen harçlıktan olur" dedi → kendisi bayram sabahı ağabeyinin (büyük dayı) el öpmesine geç kalıyor, büyük dayı aynı kuralı ona uygular
-- (komşu) Üst komşu "balkonumdan sarkan her çamaşır 50 lira" diye tutanak yazdı → kendi klimasının suyu aylardır anlatıcının balkonuna damlıyor; damla kovası litre litre ölçülür
+- (komşu) Üst komşu "balkonumdan sarkan her çamaşır 50 lira" diye tutanak yazdı → kendi klimasının suyu aylardır anlatıcının balkonuna damlıyor; damla kovası litre litre ölçülür — havuzda 12.12 A (Üst Komşumun Çamaşır Cezası)
 - (okul — haftada en fazla 1, para/not somut) Hoca "ödev 08:00'de, 1 dakika geç sıfır" dedi → kendi not girişini sistemde 3 gün geç yapıyor, bölüm onun kuralını kendi notlarına uygular
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
