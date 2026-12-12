@@ -302,3 +302,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-12 | Tarih Appian Way T21 | özgün | Tarih | EN | 39 sn | 21:00 | 464353342 | tarih
 - 2026-12-13 | İbrahim Müteferrika ve ilk matbaa (1727) | tarih | Osmanlısal | TR | 23 sn | 09:00 | 464353362 | osmanlisal
 - 2026-12-14 | Bedir ve Enfal 9 | Kuran | İslamik | TR | 28 sn | 16:00 | 464353381 | islamik
+- 2026-12-13 | Dayımın Köy Evi Kirası P1 | özgün | Redditsel | TR | 41 sn | 10:30 | 465481328 | A
+- 2026-12-13 | Dayımın Köy Evi Kirası P2 | özgün | Redditsel | TR | 38 sn | 11:30 | 465481342 | A
+- 2026-12-13 | Dayımın Köy Evi Kirası P3 | özgün | Redditsel | TR | 40 sn | 15:30 | 465481366 | A
+- 2026-12-13 | Geography Doubly landlocked G1 | özgün | Geography | EN | 26 sn | 16:00 | 465481384 | geography
+- 2026-12-13 | Geography Lesotho G2 | özgün | Geography | EN | 28 sn | 23:00 | 465481408 | geography
+- 2026-12-13 | Ra's Red Beer M1 | mit | Mitoloji | EN | 106 sn | 12:00 | 465481990 | mitoloji
+- 2026-12-13 | The Death of Baldr M2 | mit | Mitoloji | EN | 111 sn | 19:00 | 465482010 | mitoloji
+- 2026-12-13 | The Remote Fee P1 | özgün | Story | EN | 77 sn | 17:00 | 465482028 | story
+- 2026-12-13 | The Remote Fee P2 | özgün | Story | EN | 81 sn | 20:00 | 465482041 | story
+- 2026-12-13 | The Remote Fee P3 | özgün | Story | EN | 77 sn | 23:00 | 465482064 | story
+- 2026-12-13 | Streamer Day 11 of 30 | özgün | Streamer | EN | 61 sn | 15:00 | 465482089 | streamer
+- 2026-12-13 | Tarih Vigiles T22 | özgün | Tarih | EN | 42 sn | 14:00 | 465482099 | tarih
+- 2026-12-13 | Tarih Roman sea concrete T23 | özgün | Tarih | EN | 41 sn | 21:00 | 465482121 | tarih
+- 2026-12-14 | Kafecimin Laptop Cezası P1 | özgün | Redditsel | TR | 41 sn | 16:30 | 465482133 | B
+- 2026-12-14 | Kafecimin Laptop Cezası P2 | özgün | Redditsel | TR | 36 sn | 17:30 | 465482144 | B
+- 2026-12-14 | Kafecimin Laptop Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 465482169 | B
+- 2026-12-14 | 1829 Kıyafet Nizamnamesi ve fes | tarih | Osmanlısal | TR | 20 sn | 09:00 | 465482193 | osmanlisal
+- 2026-12-15 | Sevr Mağarası'nda 3 gece (Hicret) | Kuran | İslamik | TR | 25 sn | 16:00 | 465481421 | islamik
