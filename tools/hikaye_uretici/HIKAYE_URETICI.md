@@ -141,7 +141,7 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 ### ⟳ 06.12 haftalık eklemesi (10 tohum; çekirdek: aile/iş otoritesi + PARA/RAKAM kuralı + kendi kuralına takılır; §5b ve yasaklar geçerli; okul en fazla 1)
 - (iş yeri) Müdür açık ofiste yemek kokusuna 100 lira ceza koydu, "kokuyu ben tespit ederim" → koku defteri her cuma onun odasına çıkıyor (mikrodalgada balık) — havuzda 08.12 A (Müdürün Koku Cezası)
 - (düğün/aile) Kayınpeder "düğünü ben ödüyorum" deyip aile başı 4 davetli sınırı, fazlası kişi başı 750 lira koydu → kendi köyünden 3 otobüs; kapı listesini gelin salona teslim eder — havuzda 08.12 B (Kayınpederimin Davetli Sınırı)
-- (miras/akraba) Kayınbirader dedenin köy evine kilit takıp anahtarı akrabalara "gecelik 300 lira" kiralıyor → tapu babaannenin üstüne çıkıyor, babaanne birikmiş kirayı ondan istiyor
+- (miras/akraba) Kayınbirader dedenin köy evine kilit takıp anahtarı akrabalara "gecelik 300 lira" kiralıyor → tapu babaannenin üstüne çıkıyor, babaanne birikmiş kirayı ondan istiyor — havuzda 13.12 A (Dayımın Köy Evi Kirası; dayı + anneanne, kötü karakterin kendi defteri)
 - (apartman) Yönetici aidat borçlularının listesini asansöre astı, "utanan öder" → listeyi anlatıcı güncel tutar, en altta 4 aylık yöneticinin kendi dairesi
 - (apartman) Yönetici asansörü taşınmada koli başı 20 liraya bağladı → kendi kızı aynı binaya 63 koliyle taşınıyor, koli sayacı anlatıcıda
 - (iş yeri) Şirkete kahve kartı geldi, "günde 2 fincan, fazlası maaştan" → ay sonu kart dökümünde en çok fincan müdürün kartında (günde 14) — havuzda 11.12 A (Müdürümün Kahve Kartı)
