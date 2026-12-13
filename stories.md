@@ -320,3 +320,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-14 | Kafecimin Laptop Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 465482169 | B
 - 2026-12-14 | 1829 Kıyafet Nizamnamesi ve fes | tarih | Osmanlısal | TR | 20 sn | 09:00 | 465482193 | osmanlisal
 - 2026-12-15 | Sevr Mağarası'nda 3 gece (Hicret) | Kuran | İslamik | TR | 25 sn | 16:00 | 465481421 | islamik
+- 2026-12-14 | Kaynanamın Dakika Cezası P1 | özgün | Redditsel | TR | 43 sn | 10:30 | 466561528 | A
+- 2026-12-14 | Kaynanamın Dakika Cezası P2 | özgün | Redditsel | TR | 39 sn | 11:30 | 466561557 | A
+- 2026-12-14 | Kaynanamın Dakika Cezası P3 | özgün | Redditsel | TR | 38 sn | 15:30 | 466561605 | A
+- 2026-12-14 | Orpheus ve Eurydike | mitoloji | Mitoloji | EN | 96 sn | 12:00 | 466562399 | mitoloji
+- 2026-12-14 | Daedalus ve Icarus | mitoloji | Mitoloji | EN | 91 sn | 19:00 | 466562418 | mitoloji
+- 2026-12-14 | The Fridge Fee P1 | özgün | Story | EN | 66 sn | 17:00 | 466562278 | story
+- 2026-12-14 | The Fridge Fee P2 | özgün | Story | EN | 87 sn | 20:00 | 466562316 | story
+- 2026-12-14 | The Fridge Fee P3 | özgün | Story | EN | 72 sn | 23:00 | 466562338 | story
+- 2026-12-14 | Streamer Day 12 of 30 (kedi mikrofonu) | özgün | Streamer | EN | 61 sn | 15:00 | 466562451 | streamer
+- 2026-12-14 | Hadrian Duvarı (T24) | tarih | Tarih | EN | 36 sn | 14:00 | 466562484 | tarih
+- 2026-12-14 | Caracalla Hamamları (T25) | tarih | Tarih | EN | 40 sn | 21:00 | 466562498 | tarih
+- 2026-12-14 | Fransa 12 saat dilimi | geography | Geography | EN | 27 sn | 16:00 | 466562351 | geography
+- 2026-12-14 | Honolulu–San Francisco mesafesi | geography | Geography | EN | 25 sn | 23:00 | 466562373 | geography
+- 2026-12-15 | Halı Saha Sahibimin Forma Cezası P1 | özgün | Redditsel | TR | 41 sn | 16:30 | 466561635 | B
+- 2026-12-15 | Halı Saha Sahibimin Forma Cezası P2 | özgün | Redditsel | TR | 35 sn | 17:30 | 466561667 | B
+- 2026-12-15 | Halı Saha Sahibimin Forma Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 466561686 | B
+- 2026-12-15 | Süleymaniye 7 yılda (Sinan kalfalık eseri) | tarih | Osmanlısal | TR | 28 sn | 09:00 | 466561708 | osmanlisal
+- 2026-12-16 | Hudeybiye 1400 sahabi | siyer | İslamik | TR | 26 sn | 16:00 | 466561728 | islamik
