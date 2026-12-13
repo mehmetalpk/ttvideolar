@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-13 21:45)
+## Güncel durum (son güncelleme: 2026-12-13 21:55)
+- **Haftalık analiz 13.12 (raporlar/2026-12-13_haftalik.md):** FORMAT 5 3. hafta: 07–12.12 2,69M TikTok (448K/gün; olgun 07–10.12 352K/gün; 11–12.12 ⏳, 13.12 veri yok). Takipçi 11.254 → 14.449 (+3.195, ~533/gün, önceki ~546 → yatay); 12.12 tek gün +2.111 (hit günü). Takip/1.000 ~1,19 (hedef 1,8 değil). En iyi: Berber 539K (P1 369K), Babaanne Misafir 266K; ⏳ Çamaşır 508K, Kahve 401K, Servis 312K. En kötü: Koku 42K, Buzdolabı 59K (Yengem 74K, Veresiye 56K⏳). Ders: cezalanan şey izleyicinin her gün yaptığı sıradan davranış + küçük para + ironi; kural adıyla, ≤2 kişi. A ort. 305K vs B 143K ama A≈Emrullah/B≈İrem karışık. strateji.md + HIKAYE_URETICI.md güncellendi (puan 19–21, 10 tohum). Havuz Bekleyen 4 seri: Ameliyat (kullanıcı; 15.12 A boş hat), YENİ Manavımın Pazarlık Cezası (Emrullah), Terzimin Gecikme Cezası (İrem), Ev Arkadaşımın Duş Cezası (Emrullah).
 - **Alıcı görev 13.12 21:41 (medya 574453a): 18 video planlandı, atlanan yok, uyarı yok.** Redditsel 14.12 A Kaynanamın Dakika Cezası P1–P3 (14.12 artık 6/6 dolu; Kullanıldı'ya taşındı) + 15.12 B Halı Saha Sahibimin Forma Cezası P1–P3 (15.12 A hâlâ BOŞ, Bekleyen'de Ameliyat Parasını Oyuna Yatırdık var). 14.12: Geography x2, Mitoloji x2, Story The Fridge Fee P1–P3, Streamer Day 12, Tarih x2. 15.12 Osmanlısal (Süleymaniye); 16.12 İslamik (Hudeybiye). Motivasyonel paketi yok. Not: B2 yt_baslik pakette kesikti, kısaltılarak planlandı.
 - **Redditsel 13.12 03:55 günlük görevi:** ön kontrolde 13.12'nin 6 slotu dolu (A Dayımın Köy Evi Kirası, B Salon Sahibimin Havlu Cezası) → video üretilmedi. 14.12 B Kafecimin Laptop Cezası planlı; A BOŞ → üreticiyle yeni seri yazıldı: Kaynanamın Dakika Cezası (kaynana/bayram, İrem, 10/10, Bekleyen başı). 15.12 için Bekleyen'de seri yok.
 - **Alıcı görev 12.12 21:41 (medya c30ecc4): 18 video planlandı, atlanan yok.** Redditsel 13.12 A Dayımın Köy Evi Kirası P1–P3 (13.12 artık 6/6 dolu; Kullanıldı'ya taşındı) + 14.12 B Kafecimin Laptop Cezası P1–P3 (14.12 A hâlâ BOŞ). 13.12: Geography x2, Mitoloji x2, Story The Remote Fee P1–P3, Streamer Day 11, Tarih x2. 14.12 Osmanlısal (1829 fes); 15.12 İslamik (Sevr Mağarası). Uyarı: Redditsel P3'lerde 'Başından geçen bir olay mı var' CTA satırı sürüyor (karar kullanıcıda). Motivasyonel paketi yok.
@@ -66,6 +67,10 @@
 - **Otomatik görevler:** 03:55 Redditsel (FORMAT 5), 03:55 küçük hesaplar, Pazar 21:37 analiz (gorevler.md). Gece çalışması kullanıcının gündüz limitini korumak için.
 - **Arkadaş:** kendi Claude'uyla depo üzerinden yardım ediyor (collaborator izni 10 Kas 22:41; Claude'u 22:47'de bağlandı, protokolü okudu). Metricool'a planlamaz; MP4 + stok.md satırını stok/<hesap>/ altına push eder, gece görevi planlar.
 
+## Performans özeti (FORMAT 5 3. hafta 07–13.12 — raporlar/2026-12-13_haftalik.md)
+- 36 video 2,69M (6 gün, 448K/gün; olgun 07–10.12 352K/gün). Önceki hafta 30.11–06.12 olgun: 2,77M, 396K/gün. Takipçi +3.195 (~533/gün, yatay), %66'sı 12.12'de. 13.12 veri yok.
+- Hit kalıbı: gündelik davranışa küçük para cezası + ironi (Berber P1 369K, Çamaşır 278K⏳, Servis 232K⏳, Kahve 226K⏳, Babaanne 163K). Zayıf: kural adı yok / suçlama / 3 aktör. 12/12 özgün; B saati fark yaratmıyor.
+
 ## Performans özeti (FORMAT 5 2. hafta 29.11–05.12 — raporlar/2026-12-06_haftalik.md)
 - 41 video 2,57M (367K/gün; olgun 29.11–02.12 407K/gün, 68K/video). Takipçi +3.330 (~476/gün, yatay). 03–05.12 ⏳, 03.12 B P1 veri yok. 1. hafta olgun: 1,80M, 300K/gün.
 - P2/P1 olgun medyan ~%52 (5 seride P2 ≥ P1), P3/P1 ~%32. Özgün medyan ~187K > son Reddit (58K/40K). Para/rakamlı P1 kancası 5/5 ≥100K.
@@ -91,7 +96,7 @@
 - Üretim taşıma (BUGÜN başlıyor): başka Claude hesabı üretir (hikâyeyi de yazar), paketi git ile `mehmetalpk/medya` deposuna iter (protokol tools/uretici_hesap/README.md); bu hesap alıcı görevle planlar. Bekleyen (kullanıcı): medya deposunu oluştur (Public), yalnızca o depoya Contents RW yetkili ince ayarlı erişim anahtarı üret, üretici hesapta projeye zip + ElevenLabs/GitHub anahtarlarını ver. Üretici sandbox'ından github.com'a itiş çalışmazsa yedek: manuel (MP4'ler sohbetten) ya da Gmail. İlk paket gelince alıcı görevi uçtan uca izle. Yedek: 03:55 görevi boş hattı üretir (havuz.md üst notu).
 - Yeni çizim dili kararı (01/02/06): kullanıcı seçecek; seçilirse önce yazı tiplerini depoya al, sonra karakter/mekân kütüphanesi ve 1 haftalık deneme.
 - Getiri yolu: TikTok Creator Rewards TR'de yok görünüyor (TikTok Studio'dan teyit). Hedef getiri için YouTube Shorts ortaklığı eşikleri doğrulanacak; 'büyüme planı' sorgulaması (grill me) sürüyor, kararlar bitince özetlenecek.
-- 13 Ara analizinde: takip/1.000 izlenme (06.12: 1,30; hedef ≥1,8), B 16:30/17:30/21:30 düzeninin olgun verisi, 03.12 B Otopark P1 verisi, okul teması (07.12 Kaynakça) sonucu. Öneri bekliyor (kullanıcı kararı yok): P3 outrosu yarının serisini duyursun; okul/veli 2 hafta dinlensin.
+- 20 Ara analizinde: takip/1.000 izlenme (13.12: ~1,19; hedef ≥1,8), 13.12 Köy Evi/Salon Havlu verisi, Manav/Terzi/Duş (yeni kalıp: esnaf + gündelik davranış) sonucu. Öneriler bekliyor (kullanıcı kararı yok): kapakta büyük başlık + rakam zorunlu (kullanıcı gözlemi 13.12), 1 hafta ses çaprazlama (A İrem / B Emrullah), P3 outrosu yarının serisini duyursun, P3 kancası "kendi kuralına N lira ödedi" kopyası olmasın, P3 CTA satırı devam/bitir.
 - Redditsel profil fotoğrafı: arkadaş 2 ve 5'i beğendi, türevleri 6–10, turuncu zeminli 11–12 (marka/redditsel/). Son seçim bekleniyor (arkadaş + mehmetalp).
 - Saat testi (09:00 vs 16:00) sonucu → 30 Kas.
 - Kriminal Instagram'ı düzeltilecek (kullanıcı hesaba girince "Kriminal IG açıldı" diyecek).
@@ -109,6 +114,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-13 21:55 | haftalık analiz (otomatik) | FORMAT 5 3. hafta: 448K/gün (olgun 352K), takipçi ~533/gün yatay, 12.12 +2.111. En iyi Berber 539K, en kötü Koku 42K. strateji + üretici güncellendi (özdeşleşme bonusu, kural adı/≤2 kişi cezası, 10 tohum); havuza Manav/Terzi/Duş eklendi (Bekleyen 4). Öneriler karar değil.
 - 2026-12-13 21:45 | planlama (otomatik) | medya 574453a: 18 video planlandı (Redditsel 14.12 A + 15.12 B, EN hesaplar 14.12, Osmanlısal 15.12, İslamik 16.12)
 - 2026-12-13 19:58 | mehmetalp | İzleyici önerisi (ameliyat parası) özgün 3 parçalık seri olarak havuz.md Bekleyen en üstüne eklendi: "Ameliyat Parasını Oyuna Yatırdık" (uydurma isimler, şiddet/falcı yok, final = geri ödeme). Gönderene tarih verilmedi
 - 2026-12-13 04:00 | Redditsel günlük görev (otomatik) | 13.12 6/6 dolu → video üretilmedi; 14.12 A için Kaynanamın Dakika Cezası (İrem, 10/10) havuza yazıldı; 14.12 B planlı (Kafecimin Laptop Cezası)

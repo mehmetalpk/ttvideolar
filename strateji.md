@@ -5,53 +5,52 @@ Günlük görev bu dosyayı OKUR ve buradaki "Uygulanacak kurallar"a uyar. Hafta
 Not: havuz.md başındaki KULLANICI notları (şu an FORMAT 5, süre, outro, altyazı konumu, ses efekti yasağı, kanca kuralı) bu dosyadan ÖNCE gelir; çelişirse kullanıcı notu geçerlidir.
 
 ## Son güncelleme
-2026-12-06 (6. haftalık analiz — FORMAT 5 2. hafta 29.11–05.12. 03–05.12 videoları olgunlaşmadı ⏳, 06.12 videoları analitikte yok, 03.12 B P1 veri yok → hükümler 29.11–02.12 ile. Ayrıntı: raporlar/2026-12-06_haftalik.md.)
+2026-12-13 (7. haftalık analiz — FORMAT 5 3. hafta 07–13.12. 11–12.12 videoları olgunlaşmadı ⏳, 13.12 videoları ve takipçisi analitikte yok → hükümler 07–10.12 ile. Ayrıntı: raporlar/2026-12-13_haftalik.md.)
 
-## Veri özeti (Metricool TikTok, brand 8012068, 29.11–05.12, Europe/Istanbul, veri 06.12 gece çekildi)
-VERİ EKSİKLERİ: TKPO15 ort. izleme süresi ve TKPO13 tam izleme TÜM videolarda yine BOŞ. TKEV08 toplam farkıyla tutmuyor → takipçi artışı TKEV07 farkından. 05.12 takipçi tam 10.000 (yuvarlama olabilir).
+## Veri özeti (Metricool TikTok, brand 8012068, 07–13.12, Europe/Istanbul, veri 13.12 gece çekildi)
+VERİ EKSİKLERİ: TKPO15 ort. izleme süresi ve TKPO13 tam izleme TÜM videolarda yine BOŞ. 13.12 videoları ve 13.12 takipçisi yok. 03.12 B Otopark P1 hâlâ yok.
 
 | Yayın | Seri (hat) | Ses | P1 | P2 | P3 | Toplam | P2/P1 | P3/P1 |
 |---|---|---|---|---|---|---|---|---|
-| 29.11 A | Ev Sahibimin Çivi Yasağı | Emrullah | 165,4K | 83,9K | 32,4K | 281,6K | %51 | %20 |
-| 29.11 B 17/18/22 | Halamın Yazlık Takvimi | İrem | 138,0K | 172,0K | 48,4K | 358,5K | %125 | %35 |
-| 30.11 A | Üst Komşumun Sessizlik Tutanağı | Emrullah | 43,5K | 115,0K | 33,5K | 192,0K | %265 | %77 |
-| 30.11 B | Veli Başkanının Oy Birliği | İrem | 17,9K | 9,9K | 7,1K | 34,9K | %56 | %40 |
-| 01.12 A | Amcamın Ceviz Ağacı | İrem | 42,1K | 42,3K | 16,2K | 100,6K | %100 | %38 |
-| 01.12 B | Muhasebenin Eksik İmzası | Emrullah | 104,2K | 55,5K | 22,8K | 182,5K | %53 | %22 |
-| 02.12 A | Eniştemin Hesap Sözü | Emrullah | **212,7K** | 101,4K | 64,6K | **378,7K** | %48 | %30 |
-| 02.12 B | Anneannemin Telefon Sepeti | İrem | 65,8K | 19,3K | 13,2K | 98,2K | %29 | %20 |
-| 03.12 A ⏳ | Temiz Masa Denetimi | Emrullah | 24,2K | 14,1K | 9,9K | 48,2K | %58 | %41 |
-| 03.12 B ⏳ 16:30/17:30/21:30 | Otopark Defteri | İrem | veri yok | 16,4K | 7,7K | ≥24K | — | — |
-| 04.12 A ⏳ | Babamın Kilometre Defteri | Emrullah | 183,7K | 243,0K | 66,0K | 492,7K | %132 | %36 |
-| 04.12 B ⏳ | Görümcemin Çeyiz Listesi | İrem | 92,1K | 88,3K | 27,8K | 208,2K | %96 | %30 |
-| 05.12 A ⏳ | Müdürün Zil Kuralı | Emrullah | 44,5K | 20,8K | 8,3K | 73,6K | %47 | %19 |
-| 05.12 B ⏳ | Bahçe Katı Komşumun Çiti | İrem | 64,8K | 20,7K | 7,1K | 92,6K | %32 | %11 |
+| 07.12 A | Hocamın Kaynakça Kuralı (okul) | Emrullah | 62,9K | 76,1K | 21,4K | 160,4K | %121 | %34 |
+| 07.12 B | Kaynanamın Buzdolabı Kuralları | İrem | 28,5K | 21,4K | 9,1K | 59,0K | %75 | %32 |
+| 08.12 A | Müdürün Koku Cezası | İrem/Emrullah | 24,3K | 11,6K | 6,5K | **42,4K** | %48 | %27 |
+| 08.12 B | Yengem Ailenin Altınlarını Çaldı | İrem | 43,3K | 18,2K | 12,7K | 74,1K | %42 | %29 |
+| 09.12 A | Berberimin Konuşma Cezası | Emrullah | **369,5K** | 108,8K | 60,6K | **538,9K** | %29 | %16 |
+| 09.12 B | Yöneticimin Paket Ücreti | İrem | 49,5K | 26,4K | 12,3K | 88,3K | %53 | %25 |
+| 10.12 A | Kayınpederimin Davetli Sınırı (düğün) | İrem | 88,2K | 63,6K | 26,0K | 177,9K | %72 | %29 |
+| 10.12 B | Babaannemin Misafir Ücreti | İrem | 163,5K | 63,4K | 39,5K | 266,4K | %39 | %24 |
+| 11.12 A ⏳ | Müdürümün Kahve Kartı | Emrullah | 226,1K | 125,8K | 49,4K | 401,3K | %56 | %22 |
+| 11.12 B ⏳ | Kuzenimin Veresiye Faizi | ? | 26,4K | 16,4K | 13,2K | 56,0K | %62 | %50 |
+| 12.12 A ⏳ | Üst Komşumun Çamaşır Cezası | Emrullah | 278,4K | 168,3K | 61,3K | 508,1K | %60 | %22 |
+| 12.12 B ⏳ | Servis Şoförümün Gecikme Cezası | İrem | 232,1K | 62,1K | 18,1K | 312,3K | %27 | %8 |
+| 13.12 | Dayımın Köy Evi Kirası / Salon Sahibimin Havlu Cezası | — | veri yok | | | | | |
 
-- 29.11–05.12 (41 video): **2.566K ≈ 367K/gün** (olgun 29.11–02.12: **407K/gün**, video başı 68K). Takipçi 6.670 → ~10.000 (**+3.330, ~476/gün**), 1,30 takip / 1.000 izlenme.
-- Günlük: 29.11 640K · 30 227K · 01 283K · 02 477K · 03 72K⏳(P1 eksik) · 04 701K⏳ · 05 166K⏳. Takipçi/gün: +763 · +319 · +116 · +937 · +77 · +608 · +510.
+- 07–12.12 (36 video, 6 gün): **2.685K ≈ 448K/gün** (olgun 07–10.12: 352K/gün, video başı 59K). Önceki hafta 30.11–06.12 (artık olgun): 2.771K, 396K/gün.
+- Günlük: 07 219K · 08 117K · 09 627K · 10 444K · 11 457K⏳ · 12 820K⏳. Takipçi/gün: +91 · +21 · +284 · +448 · +240 · **+2.111** → 11.254 → 14.449 (+3.195, ~533/gün; önceki hafta ~546/gün).
 
-### FORMAT 5 testi — 2. hafta
-| Ölçüt | 16–21.11 FORMAT 4 (olgun) | 23–28.11 FORMAT 5 (artık olgun) | 29.11–02.12 (olgun) / 29.11–05.12 (tümü) |
+### FORMAT 5 testi — 3. hafta
+| Ölçüt | 16–21.11 FORMAT 4 | 30.11–06.12 (olgun) | 07–12.12 (11–12 ⏳) |
 |---|---|---|---|
-| Günlük izlenme | 241K | 300K | **407K** / 367K |
-| Video başı | 60K | 51K | **68K** / 63K |
-| Yeni takipçi/gün | 235 | ~477 | **~476** |
-| Takip / 1.000 izlenme | 0,98 | 1,85 | **1,30** |
-HÜKÜM: hacim izlenmede güçlü çalışıyor (FORMAT 4'ün 1,7 katı, sulanma yok). Takipçi artışı iki haftadır ~476/gün'de YATAY → darboğaz takip dönüşümü; sıçramalar yalnız hit günlerinde.
+| Günlük izlenme | 241K | 396K | **448K** (olgun 07–10: 352K) |
+| Yeni takipçi/gün | 235 | ~546 | **~533** |
+| Takip / 1.000 izlenme | 0,98 | 1,38 | ~1,19 (düşecek) |
+HÜKÜM: hacim çalışıyor, FORMAT 5 kalsın. Takipçi ~540/gün'de yatay ve neredeyse tamamen hit günlerinden (12.12 tek gün haftanın %66'sı). Hedef: haftada 2–3 P1 ≥200K hit.
 
-## Tür / seri performansı (29.11–05.12)
-- 14/14 özgün; olgun özgün medyan ~187K/seri vs son iki Reddit uyarlaması 58K / ~40K → **özgün > Reddit** (eğilim).
-- A vs B (olgun): A ort. 238K, B ort. 169K; içerik farkı baskın. B 03.12'den 16:30/17:30/21:30 → hepsi ⏳, hüküm yok.
-- Saatli düzen: olgun P2/P1 medyan ~%52, eşik %35 altı yalnız Anneanne %29 → 1 saat kuralı tutuyor. 5 seride P2 ≥ P1. P3/P1 olgun medyan ~%32 (eski %17–19 olgunlaşmamış veriydi).
-- Ses: Emrullah olgun ort. 259K, İrem 148K; İrem'in zayıfları içerik kaynaklı (Veli, Anneanne), Yazlık 359K İrem → ses kuralı değişmez.
-- Tema: aile + PARA en güçlü (Enişte 379K, Kilometre 493K⏳, Çivi 282K); aile büyüğü kendi kuralına takılır güçlü (Hala 359K). OKUL 3/3 zayıf (Veli 35K, Tavuk 42K, Zil 74K⏳). Komşu/apartman karışık. Düğün: kına/dans zayıf, çeyiz listesi 208K⏳.
+## Tür / seri performansı (07–13.12)
+- 12/12 özgün (Reddit yok → kıyas yok). Olgun özgün medyan ~124K/seri; varyans büyük (3 hit, 4 zayıf).
+- A vs B: A ort. ~305K, B ~143K. B saati (16:30 vs eski 17/18/22) fark yaratmıyor (~167K vs ~173K). A ≈ Emrullah, B ≈ İrem → hat ile ses karışık, ayrı hüküm yok.
+- Saatli düzen: olgun P2/P1 medyan ~%50, P3/P1 ~%28 (önceki haftayla aynı); hit P1'lerde P2/P1 düşük (%27–29) normal.
+- Tema: mahalle esnafı + gündelik davranış (Berber 539K, Servis 312K⏳) ve apartman/iş yeri + gündelik alışkanlık + para (Çamaşır 508K⏳, Kahve 401K⏳) en güçlü; aile büyüğü + para iyi (Babaanne 266K). Zayıf: kural adı söylenmeyen kaynana (Buzdolabı 59K), suçlama/altın (Yengem 74K), 3 kişilik aile borcu (Veresiye 56K⏳), yönetici (Paket 88K), Koku Cezası 42K (kalıba uyuyor ama çöktü → kapak/görsel kontrol).
 
-## Gözlemler (06.12)
-- ≥100K P1'lerin hepsinde para/rakam ya da ölçülebilir kayıp var (hesap, kilometre ücreti, depozito/çivi, yazın tamamı, 30 liralık fiş). ≤45K P1'ler soyut paradoks ("tek başına oy birliği"), zararsız kural ("akşam ondan sonra sesi yasakladı"), okul ya da köy/uzak nesne ("ceviz ağacına fiyat etiketi").
-- P2 ≥ P1 olan P2 kancaları: rol tersine + somut kanıt ("Sessizlik kuralını koyan komşu gece koşu bandına çıktı", "arabası her salı 120 kilometre kayboluyordu", "ağaç amcamdan yaşlı çıktı"). Anlatıcının eylemiyle açılan P2 yalnız kötü karakterin KENDİ kuralıyla ise tutuyor ("Halamın kuralıyla yazlığa babaannemi yazdım" %125); öznesiz/belirsiz P2 çöküyor ("Sepetin içinden dizi müziği yükseldi" %29).
-- "Sizin ailede de … var mı?" / "Sence kim haklı?" soruları en çok yorumu getiriyor (Enişte 205, Bahçe P2 234).
+## Gözlemler (13.12)
+- ≥150K P1'lerin hepsinde cezalanan şey izleyicinin her gün yaptığı sıradan davranış + küçük para (konuşmak 50₺, çamaşır 50₺, geç kalmak 20₺, 3. kahve 40₺, gecelik 100₺) ve ironi P1'den belli (en çok konuşan berber, geç kalan şoför).
+- ≤45K P1'ler: kural adı yok ("kuralı çiğneyene 9 kişilik kahvaltı cezası"), suçlama ("7 bileziği yengemden istedi"), 3 aktör ("Kuzenim dedemin veresiye defterine faiz yazdı"), Koku (istisna).
+- Kullanıcı gözlemi (13.12, onay bekliyor): kapağında büyük başlık + rakam olmayan seriler zayıf.
+- Yorum: P2 sorusu en çok yorumu getiriyor (Çamaşır P2 359, Servis P2 168); P1 daha çok paylaşım (Berber P1 145).
 
 ## Önceki haftalar özeti
+- 29.11–05.12 (FORMAT 5 2. hafta; 06.12 analizi): olgun 407K/gün, +3.330 takipçi (~476/gün), 1,30 takip/1.000. En iyi Kilometre 579K (olgun), Enişte 396K, Yazlık 359K; zayıf Veli 37K, Otopark ≥27K, Temiz Masa 53K. Para/rakamlı P1 kancası 5/5 ≥100K; okul 3/3 zayıf. Ayrıntı raporlar/2026-12-06_haftalik.md. (06.12: Teyzemin Aile Grubu 404K, Saha Abisi 186K.)
 - 23–28.11 (FORMAT 5 1. hafta, 35 video; OLGUN veriyle yeniden 06.12: 1.802K, 300K/gün, video başı 51K, ~477 takipçi/gün): Miras 494K, Çay Cezası 322K, Terlik 203K, Karne 195K, Kombi 193K; zayıf Tavuk 42K, Rüzgâr (Reddit) 58K, Nişanlı 62K, Düğün 65K, Kına 84K. Ayrıntı raporlar/2026-11-29_haftalik.md.
 - 16–21.11 (FORMAT 4, 24 video; OLGUN veriyle yeniden: 1.447K, 241K/gün, +1.412 takipçi ~235/gün): Hoca 651K (P1 377K, 48 sn), Kek 368K, Tuvalet 186K, Kar 76K, Amca 28K (zayıf); HK S3 P6–P12 2–14K → uzun sezon çöker. Ayrıntı raporlar/2026-11-22_haftalik.md.
 - 08–14.11: 19 video 373,8K izlenme, +~540 takipçi; Park P1 138,6K (83 sn); parkur zayıf (kaldırıldı).
@@ -123,3 +122,7 @@ Veri: Metricool TikTok 1–12 Kas. YouTube verisi HATALI (kullanıcı 12 Kas) �
 - ⟳ (06.12) ÖNERİ (kullanıcı kararı değil): okul/veli teması 2 hafta dinlensin (FORMAT 5'te 3/3 zayıf: 35K, 42K, 74K⏳). Düğün: kına/dans/jüri yok; çeyiz/takı/davetli LİSTESİ + para olursa haftada 1 serbest (Çeyiz 208K⏳).
 - ⟳ (06.12) ÖNERİ (kullanıcı kararı değil): takip dönüşümü düştü (1,85 → 1,30/1.000 izlenme) → P3 outrosu/açıklaması yarının serisini somut adıyla duyursun ("Yarın 10:30: …"); 13.12'de takip/1.000 izlenme ölçülsün (hedef ≥1,8). 1 saatlik P1→P2 aralığı yeterli (P2/P1 medyan ~%52), 2 saate çıkarma.
 - ⟳ (06.12) P1/P2 soru satırı tercihen kimlik/katılım sorusu: "Sizin ailede de … var mı?" ya da "Sence kim haklı?" (en yüksek yorum).
+- ⟳ (13.12) P1'de cezalanan davranış izleyicinin HER GÜN yaptığı sıradan şey olsun (konuşmak, çamaşır asmak, geç kalmak, kahve, misafirlik) + küçük para; ironi P1'den sezilsin (en çok konuşan berber). Gerekçe: bu hafta ≥150K P1'lerin 5/5'i bu kalıpta (163–369K).
+- ⟳ (13.12) P1 kancasında kural ADIYLA söylenir ("kuralı çiğneyene" değil "çamaşır asana"), en çok 2 kişi (kötü karakter + anlatıcı/kurban), çekirdek kural/ceza olur (suçlama/kayıp eşya değil). Gerekçe: Buzdolabı 28K, Veresiye 26K⏳, Yengem 43K.
+- ⟳ (13.12) Mekân önceliği: mahalle esnafı (berber, servis, manav, terzi, kafe), apartman komşusu + para, iş yeri gündelik alışkanlık, aile büyüğü + para. Yönetici/site ve okul ikinci planda (Paket 88K, Otopark zayıf; Kaynakça 160K).
+- ⟳ (13.12) ÖNERİ (kullanıcı kararı değil): 1 hafta sesleri çaprazla (B'ye Emrullah, A'ya İrem) → A/B farkı sesten mi saatten mi ölçülsün. Kapakta büyük başlık + rakam (kullanıcı gözlemi 13.12) onaylanırsa zorunlu kural olsun. P3 kancası "kendi kuralına N lira ödedi" kopyası yerine görsel/sosyal sonuç (kalıp yorgunluğu riski: 12/12 seri aynı iskelet).
