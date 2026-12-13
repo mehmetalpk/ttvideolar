@@ -174,6 +174,15 @@ Not: Tam metin burada tutulmaz (depo herkese açık); özet + kaynak yeterli, uy
 > GÜNCELLEME (4 Kas 16:55): İki kapanış cümlesi AYRI ekranlarda değil, TEK EKRANDA arka arkaya: üstte "3K BEĞENİ = PART <n>" + kalp, altta "YORUMLARA "HATIRLAT" YAZ 💬" balonu; iki ses klibi arasında ~0.1 sn boşluk. Kapanış toplam ~6.5 sn.
 
 ## Bekleyen
+
+### SERİ (FORMAT 5 — kullanıcı onayı 13.12 19:58; en yakın boş hat; 3 part, Emrullah — arkadaşlar/aile): Ameliyat Parasını Oyuna Yatırdık — Kaynak: özgün (izleyici önerisi, sadece fikir; gerçek isimler KULLANILMAZ, metin tamamen özgün)
+- Anlatıcı: lise çağı değil, genç yetişkin anlatıcı geçmişi anlatır ("3 yıl önce"). Arkadaş: Kerem (uydurma ad). Kerem'in annesi. Para birimi TL. Şehir yok.
+- KESİNLİKLE YOK: şiddet (parmak kırma vb.), falcı/hurafe, çocuğa fiziksel ceza, kumar özendirme. Oyun parası = "oyun içi alışveriş".
+- PART 1 — Kanca: "Arkadaşım bize 8.000 lira verdi, 'oyuna yatırın' dedi." Kapak: "8.000 ₺ OYUNA GİTTİ". Biz parayı söylendiği gibi yatırıyoruz, hesap yapıp gülüyoruz. Cliff: bir hafta sonra Kerem kapıya çıkmıyor; annesi "cezalı" diyor.
+- PART 2 — Kanca: "O 8.000 lira babasının ameliyat parasıymış." Kapak: yeni rakam/ters köşe (ör. "AMELİYATA 9 GÜN VARDI"). Evde para aranıyor, Kerem "bilmiyorum" diyor, biz korkuyoruz; kimin ne yaptığı netleşiyor. Cliff: annesi bizi de çağırıyor.
+- PART 3 FİNAL — Kanca: "Kerem 8.000 lirayı 5 ayda geri ödedi." Herkesin önünde itiraf; ceza = 3 ay dışarı yok + harçlıktan/iş yerinde çalışarak geri ödeme (rakamlı defter); ameliyat ertelenmeden aile/biz yardım ediyoruz. Ders: oyun içi harcama ve dürüstlük. Kapanışta hafif mizah.
+- Kapak kuralı: her partta büyük başlık + rakam.
+- Hashtag: #hikaye #arkadaş #aile #oyun #komedi #çizgifilm #keşfet #fyp (Reddit satırı yok)
 ### SERİ (FORMAT 5 — 14.12 A hattı 10:30/11:30/15:30 saatli; 3 part, İrem — kaynana/bayram): Kaynanamın Dakika Cezası (komedi / aile büyüğü–para) — Kaynak: özgün (hikâye üretici; tohum 06.12 'büyük, el öpmeye geç geleni cezalandırır → kendisi kendi büyüğüne geç kalır, aynı kural ona uygulanır' + §1 'otorite kendi kuralına takılır' + §2 'kaynana–gelin, görümce kayırması, bayram ziyareti, aile grubu' + §1 'herkesin önünde kesin kanıt: kapı defteri') — 13.12 günlük görev
 - Anlatıcı: 30'larında gelin (İrem; omuz hizası kestane saç tek parça, bordo kazak, elinde küçük spiralli defter). Kaynana: Nermin Hanım (60'lar, kabarık fönlü saç, mor tayyör, kolunda kalın altın saat, elinde kırmızı "BAYRAM KUMBARASI"). Görümce: Sevda (30'lar, güneş gözlüğü kafasında, hep telefonda; sadece tepki). Büyük teyze: Saadet Hanım (75, kaynananın ablası, gri topuz, ince gözlük, bastonlu, sakin ve otoriter). Kocam (sadece tepki, sessiz). Marka/kurum adı YOK.
 - Görsel tırmanma/utanç anı: P2 sonunda büyük teyze kapıda kumbarayı kaynanaya uzatır, duvar saatinde dev "12:47"; P3'te teyze defteri yüksek sesle okur, ekranda dev "47 × 10 = 470 ₺"; kaynananın fönü kapı rüzgârında dağılır, altın saati kumbaranın yanına bırakır.
