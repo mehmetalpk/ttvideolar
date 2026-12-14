@@ -338,3 +338,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-15 | Halı Saha Sahibimin Forma Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 466561686 | B
 - 2026-12-15 | Süleymaniye 7 yılda (Sinan kalfalık eseri) | tarih | Osmanlısal | TR | 28 sn | 09:00 | 466561708 | osmanlisal
 - 2026-12-16 | Hudeybiye 1400 sahabi | siyer | İslamik | TR | 26 sn | 16:00 | 466561728 | islamik
+- 2026-12-15 | Ameliyat Parasını Oyuna Yatırdık P1 | özgün | Redditsel | TR | 40 sn | 10:30 | 468229196 | A
+- 2026-12-15 | Ameliyat Parasını Oyuna Yatırdık P2 | özgün | Redditsel | TR | 29 sn | 11:30 | 468229242 | A
+- 2026-12-15 | Ameliyat Parasını Oyuna Yatırdık P3 | özgün | Redditsel | TR | 37 sn | 15:30 | 468229272 | A
+- 2026-12-15 | Tarih T26 Sezar ordusu her gece kale (58 BC) | tarih | Tarih | EN | 34 sn | 14:00 | 468230414 | tarih
+- 2026-12-15 | Streamer Day 13 of 30 | özgün | Streamer | EN | 66 sn | 15:00 | 468230373 | streamer
+- 2026-12-15 | Geography Russia-Alaska 2.4 mil | coğrafya | Geography | EN | 28 sn | 16:00 | 468230169 | geography
+- 2026-12-15 | The Gnome Fine P1 | özgün | Story | EN | 79 sn | 17:00 | 468230255 | story
+- 2026-12-15 | The Gnome Fine P2 | özgün | Story | EN | 79 sn | 20:00 | 468230301 | story
+- 2026-12-15 | Tarih T27 Pantheon kubbesi | tarih | Tarih | EN | 41 sn | 21:00 | 468230456 | tarih
+- 2026-12-15 | The Gnome Fine P3 | özgün | Story | EN | 91 sn | 23:00 | 468230329 | story
+- 2026-12-15 | Geography China tek saat dilimi | coğrafya | Geography | EN | 25 sn | 23:00 | 468230208 | geography
+- 2026-12-16 | Abdülaziz 1867 Avrupa seyahati | tarih | Osmanlısal | TR | 24 sn | 09:00 | 468230500 | osmanlisal
+- 2026-12-16 | Manavımın Pazarlık Cezası P1 | özgün | Redditsel | TR | 36 sn | 16:30 | 468229305 | B
+- 2026-12-16 | Manavımın Pazarlık Cezası P2 | özgün | Redditsel | TR | 36 sn | 17:30 | 468229344 | B
+- 2026-12-16 | Manavımın Pazarlık Cezası P3 | özgün | Redditsel | TR | 39 sn | 21:30 | 468229367 | B
+- 2026-12-17 | Hz. Musa Tur'da 40 gece (A'râf 142) | kuran kıssası | İslamik | TR | 26 sn | 16:00 | 468230534 | islamik
