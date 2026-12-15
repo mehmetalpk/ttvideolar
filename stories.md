@@ -354,3 +354,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-16 | Manavımın Pazarlık Cezası P2 | özgün | Redditsel | TR | 36 sn | 17:30 | 468229344 | B
 - 2026-12-16 | Manavımın Pazarlık Cezası P3 | özgün | Redditsel | TR | 39 sn | 21:30 | 468229367 | B
 - 2026-12-17 | Hz. Musa Tur'da 40 gece (A'râf 142) | kuran kıssası | İslamik | TR | 26 sn | 16:00 | 468230534 | islamik
+- 2026-12-16 | Terzimin Gecikme Cezası P1 | özgün | Redditsel | TR | 41 sn | 10:30 | 469964112 | A
+- 2026-12-16 | Terzimin Gecikme Cezası P2 | özgün | Redditsel | TR | 31 sn | 11:30 | 469964144 | A
+- 2026-12-16 | Terzimin Gecikme Cezası P3 | özgün | Redditsel | TR | 38 sn | 15:30 | 469964175 | A
+- 2026-12-16 | Tarih T28 Caesar 445 günlük yıl | tarih | Tarih | EN | 40 sn | 14:00 | 469964567 | tarih
+- 2026-12-16 | Tarih T29 Pont du Gard | tarih | Tarih | EN | 37 sn | 21:00 | 469964607 | tarih
+- 2026-12-16 | Greenland vs Africa (Mercator) | coğrafya | Geography | EN | 32 sn | 16:00 | 469964302 | geography
+- 2026-12-16 | Bolivia donanması | coğrafya | Geography | EN | 35 sn | 23:00 | 469964340 | geography
+- 2026-12-16 | Streamer Day 14 of 30 | özgün | Streamer | EN | 66 sn | 15:00 | 469964539 | streamer
+- 2026-12-16 | The Stapler Fee P1 | özgün | Story | EN | 73 sn | 17:00 | 469964383 | story
+- 2026-12-16 | The Stapler Fee P2 | özgün | Story | EN | 76 sn | 20:00 | 469964439 | story
+- 2026-12-16 | The Stapler Fee P3 | özgün | Story | EN | 74 sn | 23:00 | 469964483 | story
+- 2026-12-17 | Hicaz Demiryolu 1900 | tarih | Osmanlısal | TR | 25 sn | 09:00 | 469964634 | osmanlisal
+- 2026-12-17 | Ev Arkadaşımın Duş Cezası P1 | özgün | Redditsel | TR | 36 sn | 16:30 | 469964198 | B
+- 2026-12-17 | Ev Arkadaşımın Duş Cezası P2 | özgün | Redditsel | TR | 31 sn | 17:30 | 469964237 | B
+- 2026-12-17 | Ev Arkadaşımın Duş Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 469964268 | B
+- 2026-12-18 | Hz. Davud 99 koyun davası (Sad 21–25) | kuran kıssası | İslamik | TR | 33 sn | 16:00 | 469964671 | islamik
