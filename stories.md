@@ -370,3 +370,16 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-17 | Ev Arkadaşımın Duş Cezası P2 | özgün | Redditsel | TR | 31 sn | 17:30 | 469964237 | B
 - 2026-12-17 | Ev Arkadaşımın Duş Cezası P3 | özgün | Redditsel | TR | 37 sn | 21:30 | 469964268 | B
 - 2026-12-18 | Hz. Davud 99 koyun davası (Sad 21–25) | kuran kıssası | İslamik | TR | 33 sn | 16:00 | 469964671 | islamik
+- 2026-12-17 | Müdürümün Ceket Cezası P1 | özgün | Redditsel | TR | 34 sn | 10:30 | 471650298 | A
+- 2026-12-17 | Müdürümün Ceket Cezası P2 | özgün | Redditsel | TR | 37 sn | 11:30 | 471650327 | A
+- 2026-12-17 | Müdürümün Ceket Cezası P3 | özgün | Redditsel | TR | 33 sn | 15:30 | 471650356 | A
+- 2026-12-17 | Geography Angola / Cabinda | özgün | Geography | EN | 28 sn | 16:00 | 471650386 | geography
+- 2026-12-17 | Geography US–Canada sınır uzunluğu | özgün | Geography | EN | 23 sn | 23:00 | 471650452 | geography
+- 2026-12-17 | The Elevator Fee P1 | özgün | Story | EN | 64 sn | 17:00 | 471650495 | story
+- 2026-12-17 | The Elevator Fee P2 | özgün | Story | EN | 75 sn | 20:00 | 471650550 | story
+- 2026-12-17 | The Elevator Fee P3 | özgün | Story | EN | 69 sn | 23:00 | 471650587 | story
+- 2026-12-17 | Streamer Day 15 of 30 | özgün | Streamer | EN | 65 sn | 15:00 | 471650631 | streamer
+- 2026-12-17 | Tarih Roma AD 117 T30 | özgün | Tarih | EN | 37 sn | 14:00 | 471650679 | tarih
+- 2026-12-17 | Tarih Circus Maximus T31 | özgün | Tarih | EN | 36 sn | 21:00 | 471650709 | tarih
+- 2026-12-18 | Takiyüddin Rasathanesi 1577 | tarih | Osmanlısal | TR | 31 sn | 09:00 | 471650738 | osmanlisal
+- 2026-12-19 | Hz. Lokman'ın 4 öğüdü (Lokman 13–19) | kuran kıssası | İslamik | TR | 35 sn | 16:00 | 471650756 | islamik
