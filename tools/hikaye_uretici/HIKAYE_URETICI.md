@@ -164,7 +164,7 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (ev arkadaşı) Ev arkadaşım duşta 10 dakikayı geçene dakika başı 5 lira koydu → kendisi müzikle 47 dakika; mutfak saati + kapı listesi — havuzda (Ev Arkadaşımın Duş Cezası)
 - (apartman) Alt kat komşusu "saat 22'den sonra çamaşır makinesi 100 lira" tutanağı yazdı → kendi kurutma makinesi her gece 23:40'ta; apartman grubunda saatli titreşim kaydı değil, kapıcının ortak elektrik sayacı defteri
 - (aile/bayram) Halam bayramda "telefona bakarak el öpene harçlık yok" dedi → kendisi el öpülürken görüntülü konuşmada; çocukların harçlık defteri ona uygulanır (çocuk yalnız tepki, yük yok)
-- (iş yeri) Şef "mesai bitmeden ceket giyene 50 lira" kuralı koydu → kendisi her gün 17:40'ta montlu asansörde; kartlı geçiş kaydı aylık toplantıda okunur
+- (iş yeri) Şef "mesai bitmeden ceket giyene 50 lira" kuralı koydu → kendisi her gün 17:40'ta montlu asansörde; kartlı geçiş kaydı aylık toplantıda okunur — havuzda 17.12 A (Müdürümün Ceket Cezası, İrem; kart kaydı yerine müdürün istediği liste + 18:00'de toplu ceket)
 - (miras/akraba) Büyük amca dedenin bağının üzümünü "kasası 200 lira" diye akrabaya satıyor → tapudaki ortak hisse + kendi kasa defteri, bağ bozumu sofrasında hesap
 - (aile/para) Ablam evdeki ortak Wi-Fi'ye "dizi izleyen ayda 150 lira öder" dedi → modemin aylık dökümünde en çok gigabayt kendi tabletinde (teknoloji hafif, kişi 2)
 - (düğün — haftada en fazla 1) Kuzenim düğün grubunda "fotoğrafçıya geç kalan kendi fotoğrafını öder, kare başı 30 lira" yazdı → kendi gelin alma kareleri 2 saat gecikiyor, fotoğrafçı faturayı kuralına göre keser
