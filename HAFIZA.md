@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-16 21:50)
+## Güncel durum (son güncelleme: 2026-12-17 04:05)
+- **Redditsel 17.12 03:55 günlük görevi:** ön kontrolde 17.12'nin 6 slotu dolu (A Müdürümün Ceket Cezası, B Ev Arkadaşımın Duş Cezası) → video üretilmedi. 18.12 A ve B BOŞ → üreticiyle 2 yeni özgün seri yazıldı (Bekleyen başı): A Taksicimin Kapı Cezası (taksi/durak, Emrullah, 10/10), B Eltimin Şarj Cezası (aile apartmanı, İrem, 10/10). Üretici paketi gelmezse 18.12 03:55 görevi bunları üretir. 19.12 için Bekleyen'de seri yok.
 - **Alıcı görev 16.12 21:41 (medya bf1c282): 13 video planlandı, atlanan yok.** Redditsel 17.12 A Müdürümün Ceket Cezası P1–P3 (17.12 artık 6/6 dolu; Kullanıldı'ya taşındı); 17.12: Geography x2, Story The Elevator Fee P1–P3, Streamer Day 15, Tarih x2 (T30–T31); 18.12 Osmanlısal (Takiyüddin); 19.12 İslamik (Lokman). Olası tekrar konu: US–Canada sınırı, Circus Maximus, Lokman'ın öğütleri. Redditsel 18.12 için Bekleyen'de seri yok. Mitoloji ve Motivasyonel paketi yok.
 - **Redditsel 16.12 03:55 günlük görevi:** ön kontrolde 16.12'nin 6 slotu dolu (A Terzimin Gecikme Cezası, B Manavımın Pazarlık Cezası) → video üretilmedi. 17.12 B Ev Arkadaşımın Duş Cezası planlı; A BOŞ → üreticiyle yeni seri yazıldı: Müdürümün Ceket Cezası (iş yeri, İrem, 10/10, Bekleyen başı). 18.12 için Bekleyen'de seri yok.
 - **Alıcı görev 15.12 21:41 (medya 2b3d620): 16 video planlandı, atlanan yok, uyarı yok.** Redditsel 16.12 A Terzimin Gecikme Cezası P1–P3 (16.12 artık 6/6 dolu) + 17.12 B Ev Arkadaşımın Duş Cezası P1–P3 (ikisi Kullanıldı'ya taşındı; 17.12 A BOŞ). 16.12: Tarih x2 (T28–T29), Streamer Day 14, Geography x2, Story The Stapler Fee P1–P3; 17.12 Osmanlısal (Hicaz Demiryolu); 18.12 İslamik (Hz. Davud 99 koyun). Redditsel Bekleyen'de (yeni) seri kalmadı. Mitoloji ve Motivasyonel paketi yok.
@@ -120,6 +121,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-17 04:05 | otomatik görev (Redditsel günlük) | 17.12 slotları dolu, video üretilmedi; 18.12 için 2 seri havuza yazıldı: A Taksicimin Kapı Cezası (Emrullah), B Eltimin Şarj Cezası (İrem)
 - 2026-12-16 21:50 | planlama (otomatik) | medya bf1c282: 13 video planlandı (Redditsel 17.12 A, EN hesaplar 17.12, Osmanlısal 18.12, İslamik 19.12), atlanan yok; 3 olası tekrar konu
 - 2026-12-16 04:05 | otomatik görev (Redditsel günlük) | 16.12 slotları dolu, video üretilmedi; 17.12 A için Müdürümün Ceket Cezası (İrem) havuza yazıldı, 17.12 B Duş zaten planlı
 - 2026-12-15 21:50 | planlama (otomatik) | medya 2b3d620: 16 video planlandı (Redditsel 16.12 A + 17.12 B, EN hesaplar 16.12, Osmanlısal 17.12, İslamik 18.12), atlanan yok
