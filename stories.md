@@ -383,3 +383,18 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-17 | Tarih Circus Maximus T31 | özgün | Tarih | EN | 36 sn | 21:00 | 471650709 | tarih
 - 2026-12-18 | Takiyüddin Rasathanesi 1577 | tarih | Osmanlısal | TR | 31 sn | 09:00 | 471650738 | osmanlisal
 - 2026-12-19 | Hz. Lokman'ın 4 öğüdü (Lokman 13–19) | kuran kıssası | İslamik | TR | 35 sn | 16:00 | 471650756 | islamik
+- 2026-12-18 | Taksicimin Kapı Cezası P1 | özgün | Redditsel | TR | 42 sn | 10:30 | 473329261 | A
+- 2026-12-18 | Taksicimin Kapı Cezası P2 | özgün | Redditsel | TR | 35 sn | 11:30 | 473329282 | A
+- 2026-12-18 | Taksicimin Kapı Cezası P3 | özgün | Redditsel | TR | 40 sn | 15:30 | 473329302 | A
+- 2026-12-18 | Eltimin Şarj Cezası P1 | özgün | Redditsel | TR | 38 sn | 16:30 | 473329333 | B
+- 2026-12-18 | Eltimin Şarj Cezası P2 | özgün | Redditsel | TR | 38 sn | 17:30 | 473329355 | B
+- 2026-12-18 | Eltimin Şarj Cezası P3 | özgün | Redditsel | TR | 38 sn | 21:30 | 473329386 | B
+- 2026-12-18 | Geography Alaska 180. meridyen | coğrafya | Geography | EN | 34 sn | 16:00 | 473329416 | geography
+- 2026-12-18 | Geography Nepal UTC+5:45 | coğrafya | Geography | EN | 28 sn | 23:00 | 473329445 | geography
+- 2026-12-18 | Story The Wi-Fi Toll P1 (yeni sürüm) | özgün | Story | EN | 64 sn | 17:00 | 473329481 | story
+- 2026-12-18 | Story The Wi-Fi Toll P2 (yeni sürüm) | özgün | Story | EN | 64 sn | 20:00 | 473329517 | story
+- 2026-12-18 | Story The Wi-Fi Toll P3 (yeni sürüm) | özgün | Story | EN | 79 sn | 23:00 | 473329543 | story
+- 2026-12-18 | Tarih T32 Trajan Sütunu | tarih | Tarih | EN | 44 sn | 14:00 | 473329572 | tarih
+- 2026-12-18 | Tarih T33 Roma postası | tarih | Tarih | EN | 36 sn | 21:00 | 473329597 | tarih
+- 2026-12-19 | Osmanlı'da ilk telgraf hatları 1855 | tarih | Osmanlısal | TR | 28 sn | 09:00 | 473329630 | osmanlisal
+- 2026-12-20 | Mâide 21–26: 40 yıl yasak toprak | kuran kıssası | İslamik | TR | 36 sn | 16:00 | 473329666 | islamik
