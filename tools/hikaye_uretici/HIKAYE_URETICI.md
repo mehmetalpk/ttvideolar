@@ -171,6 +171,9 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (okul — haftada en fazla 1, para somut) Okul kantincisi "bozuk para getirmeyene 5 lira üstü yok" kuralı koydu → kendi kasası bozuk paraya kilitli; öğrenci konseyi bozuk para kumbarasıyla kuralını uygular (öğretmen değil esnaf otoritesi)
 - (esnaf/ulaşım) Taksici kapıyı çarpana 50 lira ceza koydu, hakem torpidodaki yaylı köpek → kendisi bir yolculukta 9 kez çarpıyor, bütün durak önünde köpek kafa sallıyor — havuzda 18.12 A (Taksicimin Kapı Cezası, Emrullah)
 - (akraba/para) Elti evinde telefon şarj edene 20 lira ceza koydu → scooter'ı 14 gündür anlatıcının prizinde; aile kabloyu takip ediyor — havuzda 18.12 B (Eltimin Şarj Cezası, İrem)
+- (mahalle esnafı) Fırıncı ekmeği sıkana 10 lira ceza koydu → kendisi "taze mi?" sorusuna her ekmeği sıkarak cevap veriyor (23 çentik), cumartesi sırasında muhtar önünde canlı tekrar — havuzda 19.12 A (Fırıncımın Ekmek Cezası, Emrullah)
+- (kaynana/aile) Kaynana çayı yarım bırakana 10 lira ceza koydu → bitmeden tazeleyip ceza kesiyor, kendisi 12 bardağı ruj iziyle yarım bırakıyor; bayram salonunda tepsi — havuzda 19.12 B (Kaynanamın Yarım Çay Cezası, İrem)
+- NOT: Yönetici koli/asansör tohumu 09.12 Yöneticimin Paket Ücreti'ne çok yakın → kullanma.
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
 KURAL: Bunlar sadece durum/çatışma tipidir. Kaynak hikâyelerin olay sırası, dönüşü, finali, isimleri, şehirleri KULLANILMAZ; üretici kendi karakteri, kendi planı ve kendi komik sonuyla baştan kurar. Kaynaktaki ağır öğeler (kilitleme, aç bırakma, şiddet, sahte görüntü, gizli kamera, aldatma) ASLA alınmaz; sadece hafif, komik çekirdek kalır.
