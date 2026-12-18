@@ -398,3 +398,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-18 | Tarih T33 Roma postası | tarih | Tarih | EN | 36 sn | 21:00 | 473329597 | tarih
 - 2026-12-19 | Osmanlı'da ilk telgraf hatları 1855 | tarih | Osmanlısal | TR | 28 sn | 09:00 | 473329630 | osmanlisal
 - 2026-12-20 | Mâide 21–26: 40 yıl yasak toprak | kuran kıssası | İslamik | TR | 36 sn | 16:00 | 473329666 | islamik
+- 2026-12-19 | Fırıncımın Ekmek Cezası Part 1 | özgün | komedi | İrem/Emrullah | 42 sn | 10:30 | 474945776 | A
+- 2026-12-19 | Fırıncımın Ekmek Cezası Part 2 | özgün | komedi | Emrullah | 37 sn | 11:30 | 474945798 | A
+- 2026-12-19 | Fırıncımın Ekmek Cezası Part 3 | özgün | komedi | Emrullah | 39 sn | 15:30 | 474945817 | A
+- 2026-12-19 | Kaynanamın Yarım Çay Cezası Part 1 | özgün | komedi | İrem | 40 sn | 16:30 | 474945841 | B
+- 2026-12-19 | Kaynanamın Yarım Çay Cezası Part 2 | özgün | komedi | İrem | 34 sn | 17:30 | 474945864 | B
+- 2026-12-19 | Kaynanamın Yarım Çay Cezası Part 3 | özgün | komedi | İrem | 38 sn | 21:30 | 474945887 | B
+- 2026-12-19 | Belgium enclaves in Netherlands (Baarle) | geography | Geography | EN | 27 sn | 16:00 | 474945912 | geography
+- 2026-12-19 | Russia 11 time zones | geography | Geography | EN | 27 sn | 23:00 | 474945930 | geography
+- 2026-12-19 | The Lobby Package Fine Part 1 | özgün | Story | EN | 83 sn | 17:00 | 474945957 | story
+- 2026-12-19 | The Lobby Package Fine Part 2 | özgün | Story | EN | 87 sn | 20:00 | 474945985 | story
+- 2026-12-19 | The Lobby Package Fine Part 3 | özgün | Story | EN | 85 sn | 23:00 | 474946004 | story
+- 2026-12-19 | Day 16 of 30 (Mochi named 3 bosses) | özgün | Streamer | EN | 61 sn | 15:00 | 474946027 | streamer
+- 2026-12-19 | Tarih T34 Caracalla Fermanı AD 212 | tarih | Tarih | EN | 38 sn | 14:00 | 474946046 | tarih
+- 2026-12-19 | Tarih T35 Herkül Kulesi | tarih | Tarih | EN | 41 sn | 21:00 | 474946069 | tarih
+- 2026-12-20 | Müteferrika Matbaası 1729 | tarih | Osmanlısal | TR | 24 sn | 09:00 | 474946096 | osmanlisal
+- 2026-12-21 | Hz. Zekeriya'ya 3 gecelik alamet (Meryem 7–11) | kuran kıssası | İslamik | TR | 33 sn | 16:00 | 474946131 | islamik
