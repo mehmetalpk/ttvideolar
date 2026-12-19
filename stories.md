@@ -414,3 +414,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-19 | Tarih T35 Herkül Kulesi | tarih | Tarih | EN | 41 sn | 21:00 | 474946069 | tarih
 - 2026-12-20 | Müteferrika Matbaası 1729 | tarih | Osmanlısal | TR | 24 sn | 09:00 | 474946096 | osmanlisal
 - 2026-12-21 | Hz. Zekeriya'ya 3 gecelik alamet (Meryem 7–11) | kuran kıssası | İslamik | TR | 33 sn | 16:00 | 474946131 | islamik
+- 2026-12-20 | Dönercimin Telefon Cezası Part 1 | özgün | komedi | Emrullah | 36 sn | 10:30 | 476185577 | A
+- 2026-12-20 | Dönercimin Telefon Cezası Part 2 | özgün | komedi | Emrullah | 37 sn | 11:30 | 476186218 | A
+- 2026-12-20 | Dönercimin Telefon Cezası Part 3 | özgün | komedi | Emrullah | 39 sn | 15:30 | 476186245 | A
+- 2026-12-20 | Kayınpederimin Kumanda Cezası Part 1 | özgün | komedi | İrem | 39 sn | 16:30 | 476186265 | B
+- 2026-12-20 | Kayınpederimin Kumanda Cezası Part 2 | özgün | komedi | İrem | 33 sn | 17:30 | 476186286 | B
+- 2026-12-20 | Kayınpederimin Kumanda Cezası Part 3 | özgün | komedi | İrem | 39 sn | 21:30 | 476186308 | B
+- 2026-12-20 | Geography: Detroit–Windsor (güneyde Kanada) | geography | Geography | EN | 33 sn | 16:00 | 476186336 | geography
+- 2026-12-20 | Geography: Montana vs Japonya | geography | Geography | EN | 34 sn | 23:00 | 476186352 | geography
+- 2026-12-20 | Mitoloji: Orpheus | mitoloji | Christian | EN | 98 sn | 12:00 | 476186372 | mitoloji
+- 2026-12-20 | Mitoloji: Icarus | mitoloji | Christian | EN | 99 sn | 19:00 | 476186394 | mitoloji
+- 2026-12-20 | The Café Timer Fine Part 1 | özgün | komedi | Story erkek | 83 sn | 17:00 | 476186884 | story
+- 2026-12-20 | The Café Timer Fine Part 2 | özgün | komedi | Story erkek | 93 sn | 20:00 | 476186904 | story
+- 2026-12-20 | The Café Timer Fine Part 3 | özgün | komedi | Story erkek | 81 sn | 23:00 | 476186924 | story
+- 2026-12-20 | Streamer Day 17 of 30 | özgün | Lukas | EN | 68 sn | 15:00 | 476186946 | streamer
+- 2026-12-20 | Tarih T36 Hadrian Duvarı AD 122 | tarih | Tarih | EN | 46 sn | 14:00 | 476186964 | tarih
+- 2026-12-20 | Tarih T37 Caracalla Hamamları AD 216 | tarih | Tarih | EN | 38 sn | 21:00 | 476186987 | tarih
+- 2026-12-21 | V. Murad 93 günlük saltanat | tarih | Osmanlısal | TR | 24 sn | 09:00 | 476187010 | osmanlisal
+- 2026-12-22 | Sevr Mağarası'nda 3 gece (Tevbe 40) | kuran kıssası | İslamik | TR | 23 sn | 16:00 | 476187039 | islamik
