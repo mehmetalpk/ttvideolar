@@ -173,6 +173,8 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (akraba/para) Elti evinde telefon şarj edene 20 lira ceza koydu → scooter'ı 14 gündür anlatıcının prizinde; aile kabloyu takip ediyor — havuzda 18.12 B (Eltimin Şarj Cezası, İrem)
 - (mahalle esnafı) Fırıncı ekmeği sıkana 10 lira ceza koydu → kendisi "taze mi?" sorusuna her ekmeği sıkarak cevap veriyor (23 çentik), cumartesi sırasında muhtar önünde canlı tekrar — havuzda 19.12 A (Fırıncımın Ekmek Cezası, Emrullah)
 - (kaynana/aile) Kaynana çayı yarım bırakana 10 lira ceza koydu → bitmeden tazeleyip ceza kesiyor, kendisi 12 bardağı ruj iziyle yarım bırakıyor; bayram salonunda tepsi — havuzda 19.12 B (Kaynanamın Yarım Çay Cezası, İrem)
+- (mahalle esnafı) Dönerci dükkânda telefonla konuşana 10 lira ceza koydu → kendisi kulaklıkla bir öğlede 14 kez konuşuyor (maç, halı saha); notlar kavanozda, çırak okur — havuzda 20.12 A (Dönercimin Telefon Cezası, Emrullah)
+- (aile/büyük) Kayınpeder kumandaya dokunana 20 lira ceza koydu → kendisi bir maçta 41 kez kanal değiştiriyor; gazete çetelesi, bayram akşamı canlı tekrar — havuzda 20.12 B (Kayınpederimin Kumanda Cezası, İrem)
 - NOT: Yönetici koli/asansör tohumu 09.12 Yöneticimin Paket Ücreti'ne çok yakın → kullanma.
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
