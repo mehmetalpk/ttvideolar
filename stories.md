@@ -432,3 +432,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-20 | Tarih T37 Caracalla Hamamları AD 216 | tarih | Tarih | EN | 38 sn | 21:00 | 476186987 | tarih
 - 2026-12-21 | V. Murad 93 günlük saltanat | tarih | Osmanlısal | TR | 24 sn | 09:00 | 476187010 | osmanlisal
 - 2026-12-22 | Sevr Mağarası'nda 3 gece (Tevbe 40) | kuran kıssası | İslamik | TR | 23 sn | 16:00 | 476187039 | islamik
+- 2026-12-21 | Bakkalımın Dolap Cezası Part 1 | özgün | Emrullah | TR | 40 sn | 10:30 | 477347841 | A
+- 2026-12-21 | Bakkalımın Dolap Cezası Part 2 | özgün | Emrullah | TR | 39 sn | 11:30 | 477347859 | A
+- 2026-12-21 | Bakkalımın Dolap Cezası Part 3 | özgün | Emrullah | TR | 36 sn | 15:30 | 477347876 | A
+- 2026-12-21 | Ablamın Dizi Cezası Part 1 | özgün | İrem | TR | 39 sn | 16:30 | 477347899 | B
+- 2026-12-21 | Ablamın Dizi Cezası Part 2 | özgün | İrem | TR | 30 sn | 17:30 | 477347923 | B
+- 2026-12-21 | Ablamın Dizi Cezası Part 3 | özgün | İrem | TR | 39 sn | 21:30 | 477347951 | B
+- 2026-12-21 | Geography Brazil–Fransa sınırı (Guyana) | özgün | Geography | EN | 34 sn | 16:00 | 477348549 | geography
+- 2026-12-21 | Geography Şili 2.650 mil uzun/110 mil geniş | özgün | Geography | EN | 33 sn | 23:00 | 477348565 | geography
+- 2026-12-21 | Mitoloji Persephone (nar) | mit | Christian | EN | 95 sn | 12:00 | 477348587 | mitoloji
+- 2026-12-21 | Mitoloji Pandora (küp) | mit | Christian | EN | 104 sn | 19:00 | 477348610 | mitoloji
+- 2026-12-21 | Story The Cake Tax Part 1 | özgün | Story kadın | EN | 79 sn | 17:00 | 477348646 | story
+- 2026-12-21 | Story The Cake Tax Part 2 | özgün | Story kadın | EN | 90 sn | 20:00 | 477348662 | story
+- 2026-12-21 | Story The Cake Tax Part 3 | özgün | Story kadın | EN | 93 sn | 23:00 | 477348687 | story
+- 2026-12-21 | Streamer Day 18 of 30 | özgün | Lukas | EN | 69 sn | 15:00 | 477348714 | streamer
+- 2026-12-21 | Tarih T38 Pantheon kubbesi AD 125 | tarih | Tarih | EN | 45 sn | 14:00 | 477348728 | tarih
+- 2026-12-21 | Tarih T39 Kolezyum AD 80 | tarih | Tarih | EN | 37 sn | 21:00 | 477348748 | tarih
+- 2026-12-22 | Süleymaniye 7 yılda biten cami (1557) | tarih | Osmanlısal | TR | 22 sn | 09:00 | 477348762 | osmanlisal
+- 2026-12-23 | Hz. İbrahim'in 4 kuşu (Bakara 260) | kuran kıssası | İslamik | TR | 28 sn | 16:00 | 477348785 | islamik
