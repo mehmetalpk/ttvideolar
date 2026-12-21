@@ -450,3 +450,21 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-21 | Tarih T39 Kolezyum AD 80 | tarih | Tarih | EN | 37 sn | 21:00 | 477348748 | tarih
 - 2026-12-22 | Süleymaniye 7 yılda biten cami (1557) | tarih | Osmanlısal | TR | 22 sn | 09:00 | 477348762 | osmanlisal
 - 2026-12-23 | Hz. İbrahim'in 4 kuşu (Bakara 260) | kuran kıssası | İslamik | TR | 28 sn | 16:00 | 477348785 | islamik
+- 2026-12-22 | Amcamın Üzüm Kasası Part 1 | özgün | komedi | Emrullah | 37 sn | 10:30 | 479095120 | A
+- 2026-12-22 | Amcamın Üzüm Kasası Part 2 | özgün | komedi | Emrullah | 38 sn | 11:30 | 479095171 | A
+- 2026-12-22 | Amcamın Üzüm Kasası Part 3 | özgün | komedi | Emrullah | 40 sn | 15:30 | 479095225 | A
+- 2026-12-22 | Kaynanamın Takı Çantası Part 1 | Reddit ilhamı | komedi | İrem | 36 sn | 16:30 | 479095279 | B
+- 2026-12-22 | Kaynanamın Takı Çantası Part 2 | Reddit ilhamı | komedi | İrem | 34 sn | 17:30 | 479095314 | B
+- 2026-12-22 | Kaynanamın Takı Çantası Part 3 | Reddit ilhamı | komedi | İrem | 39 sn | 21:30 | 479095364 | B
+- 2026-12-22 | Geography Australia vs lower 48 | özgün | Geography | EN | 34 sn | 16:00 | 479095408 | geography
+- 2026-12-22 | Geography Kiribati 4 hemispheres | özgün | Geography | EN | 34 sn | 23:00 | 479095452 | geography
+- 2026-12-22 | Sisyphus | mit | mitoloji/tek | Christian | 94 sn | 12:00 | 479095520 | mitoloji
+- 2026-12-22 | Prometheus | mit | mitoloji/tek | Christian | 92 sn | 19:00 | 479095571 | mitoloji
+- 2026-12-22 | The Label War Part 1 | özgün | Story | EN | 99 sn | 17:00 | 479095611 | story
+- 2026-12-22 | The Label War Part 2 | özgün | Story | EN | 102 sn | 20:00 | 479095641 | story
+- 2026-12-22 | The Label War Part 3 | özgün | Story | EN | 101 sn | 23:00 | 479095671 | story
+- 2026-12-22 | Streamer Day 19 of 30 | özgün | Streamer | EN | 64 sn | 15:00 | 479095727 | streamer
+- 2026-12-22 | Tarih T40 Vindolanda doğum günü daveti | tarih | Tarih | EN | 46 sn | 14:00 | 479095765 | tarih
+- 2026-12-22 | Tarih T41 On İki Levha | tarih | Tarih | EN | 48 sn | 21:00 | 479095813 | tarih
+- 2026-12-23 | 1718 çiçek aşısı (Edirne mektubu) | tarih | Osmanlısal | TR | 34 sn | 09:00 | 479095856 | osmanlisal
+- 2026-12-24 | Hz. Hacer'in Safa-Merve 7 turu | hadis/kuran | İslamik | TR | 36 sn | 16:00 | 479095896 | islamik
