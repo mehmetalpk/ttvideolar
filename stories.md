@@ -468,3 +468,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-22 | Tarih T41 On İki Levha | tarih | Tarih | EN | 48 sn | 21:00 | 479095813 | tarih
 - 2026-12-23 | 1718 çiçek aşısı (Edirne mektubu) | tarih | Osmanlısal | TR | 34 sn | 09:00 | 479095856 | osmanlisal
 - 2026-12-24 | Hz. Hacer'in Safa-Merve 7 turu | hadis/kuran | İslamik | TR | 36 sn | 16:00 | 479095896 | islamik
+- 2026-12-23 | Ev Arkadaşımın Etiket Kuralı Part 1 | özgün | Redditsel | İrem | 43 sn | 10:30 | 481035160 | A
+- 2026-12-23 | Ev Arkadaşımın Etiket Kuralı Part 2 | özgün | Redditsel | İrem | 36 sn | 11:30 | 481035199 | A
+- 2026-12-23 | Ev Arkadaşımın Etiket Kuralı Part 3 | özgün | Redditsel | İrem | 38 sn | 15:30 | 481035231 | A
+- 2026-12-23 | Yöneticimin Koridor Kuralı Part 1 | özgün | Redditsel | Emrullah | 38 sn | 16:30 | 481035268 | B
+- 2026-12-23 | Yöneticimin Koridor Kuralı Part 2 | özgün | Redditsel | Emrullah | 39 sn | 17:30 | 481035304 | B
+- 2026-12-23 | Yöneticimin Koridor Kuralı Part 3 | özgün | Redditsel | Emrullah | 40 sn | 21:30 | 481035335 | B
+- 2026-12-23 | Geography Monaco vs Central Park | geography | Geography | EN | 23 sn | 16:00 | 481035376 | geography
+- 2026-12-23 | Geography Büsingen | geography | Geography | EN | 30 sn | 23:00 | 481035414 | geography
+- 2026-12-23 | Story The Wi-Fi Jar P1 | özgün | Story | EN | 90 sn | 17:00 | 481035462 | story
+- 2026-12-23 | Story The Wi-Fi Jar P2 | özgün | Story | EN | 99 sn | 20:00 | 481035514 | story
+- 2026-12-23 | Story The Wi-Fi Jar P3 | özgün | Story | EN | 98 sn | 23:00 | 481035565 | story
+- 2026-12-23 | Streamer Day 20 of 30 | özgün | Streamer | EN | 65 sn | 15:00 | 481035629 | streamer
+- 2026-12-23 | Tarih T42 Frontinus 9 su kemeri | tarih | Tarih | EN | 50 sn | 14:00 | 481035699 | tarih
+- 2026-12-23 | Tarih T43 Golden Milestone | tarih | Tarih | EN | 39 sn | 21:00 | 481035745 | tarih
+- 2026-12-24 | 1582 Sünnet Şenliği 52 gün | tarih | Osmanlısal | TR | 29 sn | 09:00 | 481035799 | osmanlisal
+- 2026-12-25 | Tebük'ten geri kalan 3 sahabi (Tevbe 118) | hadis/kuran | İslamik | TR | 33 sn | 16:00 | 481035843 | islamik
