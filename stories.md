@@ -484,3 +484,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-23 | Tarih T43 Golden Milestone | tarih | Tarih | EN | 39 sn | 21:00 | 481035745 | tarih
 - 2026-12-24 | 1582 Sünnet Şenliği 52 gün | tarih | Osmanlısal | TR | 29 sn | 09:00 | 481035799 | osmanlisal
 - 2026-12-25 | Tebük'ten geri kalan 3 sahabi (Tevbe 118) | hadis/kuran | İslamik | TR | 33 sn | 16:00 | 481035843 | islamik
+- 2026-12-24 | Patronun Yeğeninin Dosyaları P1 | özgün | Redditsel | Emrullah | 35 sn | 10:30 | 482949528 | A
+- 2026-12-24 | Patronun Yeğeninin Dosyaları P2 | özgün | Redditsel | Emrullah | 32 sn | 11:30 | 482949550 | A
+- 2026-12-24 | Patronun Yeğeninin Dosyaları P3 | özgün | Redditsel | Emrullah | 38 sn | 15:30 | 482949593 | A
+- 2026-12-24 | Kardeşimin Kıyafet Kirası P1 | özgün | Redditsel | İrem | 40 sn | 16:30 | 482949635 | B
+- 2026-12-24 | Kardeşimin Kıyafet Kirası P2 | özgün | Redditsel | İrem | 38 sn | 17:30 | 482949696 | B
+- 2026-12-24 | Kardeşimin Kıyafet Kirası P3 | özgün | Redditsel | İrem | 38 sn | 21:30 | 482949744 | B
+- 2026-12-24 | Geography Kazakhstan vs Texas | tarih | Geography | EN | 33 sn | 16:00 | 482949826 | geography
+- 2026-12-24 | Geography Llívia | tarih | Geography | EN | 30 sn | 23:00 | 482949894 | geography
+- 2026-12-24 | The Thermostat Ledger P1 | özgün | Story | EN | 68 sn | 17:00 | 482949959 | story
+- 2026-12-24 | The Thermostat Ledger P2 | özgün | Story | EN | 69 sn | 20:00 | 482950015 | story
+- 2026-12-24 | The Thermostat Ledger P3 | özgün | Story | EN | 76 sn | 23:00 | 482950061 | story
+- 2026-12-24 | Streamer Day 21 of 30 | özgün | Streamer | EN | 65 sn | 15:00 | 482950105 | streamer
+- 2026-12-24 | Tarih T44 Roma gece kampı | tarih | Tarih | EN | 36 sn | 14:00 | 482950165 | tarih
+- 2026-12-24 | Tarih T45 Roma liman betonu | tarih | Tarih | EN | 40 sn | 21:00 | 482950227 | tarih
+- 2026-12-25 | Abdülaziz 1867 Avrupa seyahati 46 gün | tarih | Osmanlısal | TR | 28 sn | 09:00 | 482950266 | osmanlisal
+- 2026-12-26 | Hz. Musa 40 gece (A'râf 142) | hadis/kuran | İslamik | TR | 31 sn | 16:00 | 482950291 | islamik
