@@ -500,3 +500,15 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-24 | Tarih T45 Roma liman betonu | tarih | Tarih | EN | 40 sn | 21:00 | 482950227 | tarih
 - 2026-12-25 | Abdülaziz 1867 Avrupa seyahati 46 gün | tarih | Osmanlısal | TR | 28 sn | 09:00 | 482950266 | osmanlisal
 - 2026-12-26 | Hz. Musa 40 gece (A'râf 142) | hadis/kuran | İslamik | TR | 31 sn | 16:00 | 482950291 | islamik
+- 2026-12-25 | Panama Kanalı (Pasifik Atlantik'in doğusunda) | geography | Geography | EN | 30 sn | 16:00 | 484643049 | geography
+- 2026-12-25 | Kanada kıyı şeridi | geography | Geography | EN | 34 sn | 23:00 | 484643072 | geography
+- 2026-12-25 | Arachne P1 | mitoloji | Mitoloji (Ember) | EN | 94 sn | 12:00 | 484643122 | mitoloji
+- 2026-12-25 | Cassandra P1 | mitoloji | Mitoloji (Ember) | EN | 92 sn | 19:00 | 484643146 | mitoloji
+- 2026-12-25 | The Lease Shelf Part 1 | story | Story | EN | 78 sn | 17:00 | 484643188 | story
+- 2026-12-25 | The Lease Shelf Part 2 | story | Story | EN | 78 sn | 20:00 | 484643216 | story
+- 2026-12-25 | The Lease Shelf Part 3 | story | Story | EN | 91 sn | 23:00 | 484643245 | story
+- 2026-12-25 | Streamer Day 22 of 30 | streamer | Streamer (Lukas) | EN | 63 sn | 15:00 | 484643278 | streamer
+- 2026-12-25 | Tarih T46 Circus Maximus | tarih | Tarih | EN | 37 sn | 14:00 | 484643323 | tarih
+- 2026-12-25 | Tarih T47 Caracalla Hamamları | tarih | Tarih | EN | 43 sn | 21:00 | 484643369 | tarih
+- 2026-12-26 | Kaime 1840 ilk kâğıt para | tarih | Osmanlısal | TR | 20 sn | 09:00 | 484643412 | osmanlisal
+- 2026-12-27 | Bedir'de 313 kişi (Enfâl 9) | hadis/kuran | İslamik | TR | 23 sn | 16:00 | 484643466 | islamik
