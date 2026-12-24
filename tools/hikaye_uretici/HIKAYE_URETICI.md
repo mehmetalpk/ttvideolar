@@ -198,7 +198,7 @@ Seri dengesi: her 3 seriden 1'i kadın anlatıcı (İrem). Aynı gün iki seri a
 - (bayram/yenge — TERS KÖŞE) Yengem bayram sofrasına "ev yapımı olmayan tatlı konmaz" kuralı koydu → kendi baklavasının tepsi altından hazır kutu çıkar (marka yok), kutuyu çöpte kendi oğlu bulur
 - (kardeş — SATIŞ/KİRA) Kız kardeşim dolabımdaki kıyafetleri arkadaşlarına günlüğü 100 liraya kiralıyordu → arkadaşlarının fotoğraflarında benim kazağım; kendi "kira defteri" anneme teslim — havuzda 24.12 B (Kardeşimin Kıyafet Kirası, İrem; 'bir ay giyilmeyen ortaktır' kuralı + kendi 14 etiketli kıyafeti + yılbaşı sofrası)
 - (okul — TOPLAMA; haftada en fazla 1, öğrenci–öğrenci) Sınıf başkanı yıl sonu gezisi kumbarasını "ben saklarım" dedi, harcayana makbuz istedi → kendi makbuz defterinde 14 kantin tostu; sınıf toplantısında kumbara sayımı
-- (kaynana/gelin — LİSTE) Kaynanam her gelişinde 14 maddelik "eksikler" listesi bırakıyor → gelin aynı listeyi bayram ziyaretinde kaynananın evine uygular, kayınpeder maddeleri tek tek işaretler (Buzdolabı dersi: kural adıyla, rakamlı, kaynana kibirli)
+- (kaynana/gelin — LİSTE) Kaynanam her gelişinde 14 maddelik "eksikler" listesi bırakıyor → gelin aynı listeyi bayram ziyaretinde kaynananın evine uygular, kayınpeder maddeleri tek tek işaretler (Buzdolabı dersi: kural adıyla, rakamlı, kaynana kibirli) — havuzda 25.12 B (Kaynanamın Eksik Listesi, İrem; kendi evinde 11/14 tik + kayınpeder sofrada okur)
 
 ## 8. İzleyici-hikâyesi kanalından SOYUT durumlar (22 Kas; "akraba terörü" bölümü, 46 dk)
 KURAL: Bunlar sadece durum/çatışma tipidir. Kaynak hikâyelerin olay sırası, dönüşü, finali, isimleri, şehirleri KULLANILMAZ; üretici kendi karakteri, kendi planı ve kendi komik sonuyla baştan kurar. Kaynaktaki ağır öğeler (kilitleme, aç bırakma, şiddet, sahte görüntü, gizli kamera, aldatma) ASLA alınmaz; sadece hafif, komik çekirdek kalır.
@@ -255,7 +255,7 @@ KURAL (§5b): sadece durum tipi; olay sırası, final, replik, nesne/eşya ayrı
 - Kelime karışıklığı sofrası: Yeni biri (yeni gelen, damat, öğrenci) bir kelimeyi yanlış anlıyor, sofrada herkes başka bir şey sanıyor; ifşa: kelimenin gerçek anlamı (§9 "kelime yanlış anlaşılması" ile aynı aile; eşleştir).
 - Aksesuar arızası: En kötü anda dağılan takı/ayakkabı tabanı/toka vb.; arkadaşların kurtarma operasyonu (vücut/hastalık/engel alayı YOK).
 ### Arkadaş / akraba / para
-- Fiş defteri arkadaşı: Her ikramı not edip "borç" faturası çıkaran arkadaş; karşı hamle: öbürü kendi yaptığı işleri defterle karşılıyor, hesap sıfırlanıyor (aşağılama, ağır borç YOK; küçük ikramlar).
+- Fiş defteri arkadaşı: Her ikramı not edip "borç" faturası çıkaran arkadaş; karşı hamle: öbürü kendi yaptığı işleri defterle karşılıyor, hesap sıfırlanıyor (aşağılama, ağır borç YOK; küçük ikramlar). — havuzda 25.12 A (Arkadaşımın Çay Defteri, Emrullah; onun saat ücretiyle karşı defter + dört defter)
 - Randevuyu erteleyen: Karşı taraf hep "yarın görüşürüz" diyor, sonunda aynı yerde iki ayrı masada birbirini bekliyorlar (romantik/flört YOK; usta, kargo, ev/iş görüşmesi).
 - Her şeye annesine soran akraba/arkadaş: Her kararı telefonla annesine danışıyor; anne sonunda doğrudan toplantıya/sofraya katılıyor (komik, aşağılama YOK).
 
