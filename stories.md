@@ -512,3 +512,19 @@ Her satır: tarih | Türkçe başlık | kaynak (subreddit / link) | anlatıcı
 - 2026-12-25 | Tarih T47 Caracalla Hamamları | tarih | Tarih | EN | 43 sn | 21:00 | 484643369 | tarih
 - 2026-12-26 | Kaime 1840 ilk kâğıt para | tarih | Osmanlısal | TR | 20 sn | 09:00 | 484643412 | osmanlisal
 - 2026-12-27 | Bedir'de 313 kişi (Enfâl 9) | hadis/kuran | İslamik | TR | 23 sn | 16:00 | 484643466 | islamik
+- 2026-12-26 | Arkadaşımın Çay Defteri Part 1 | özgün | Redditsel | TR | 32 sn | 10:30 | 485865172 | A
+- 2026-12-26 | Arkadaşımın Çay Defteri Part 2 | özgün | Redditsel | TR | 34 sn | 11:30 | 485865192 | A
+- 2026-12-26 | Arkadaşımın Çay Defteri Part 3 | özgün | Redditsel | TR | 38 sn | 15:30 | 485865214 | A
+- 2026-12-26 | Kaynanamın Eksik Listesi Part 1 | özgün | Redditsel | TR | 34 sn | 16:30 | 485865236 | B
+- 2026-12-26 | Kaynanamın Eksik Listesi Part 2 | özgün | Redditsel | TR | 32 sn | 17:30 | 485865259 | B
+- 2026-12-26 | Kaynanamın Eksik Listesi Part 3 | özgün | Redditsel | TR | 37 sn | 21:30 | 485865274 | B
+- 2026-12-26 | Geography China tek saat dilimi | geography | Geography | EN | 37 sn | 16:00 | 485865308 | geography
+- 2026-12-26 | Geography Diomede Adaları | geography | Geography | EN | 33 sn | 23:00 | 485865333 | geography
+- 2026-12-26 | Mitoloji Thor'un gelin duvağı | mitoloji | Mitoloji | EN | 100 sn | 12:00 | 485865361 | mitoloji
+- 2026-12-26 | Mitoloji Inanna 7 kapı | mitoloji | Mitoloji | EN | 98 sn | 19:00 | 485865397 | mitoloji
+- 2026-12-26 | Story The Leftover Toll Part 1 | özgün | Story | EN | 82 sn | 17:00 | 485865417 | story
+- 2026-12-26 | Story The Leftover Toll Part 2 | özgün | Story | EN | 82 sn | 20:00 | 485865433 | story
+- 2026-12-26 | Story The Leftover Toll Part 3 | özgün | Story | EN | 86 sn | 23:00 | 485865477 | story
+- 2026-12-26 | Streamer Day 23 of 30 | streamer | Streamer | EN | 63 sn | 15:00 | 485865504 | streamer
+- 2026-12-26 | Tarih T48 Trajan Sütunu | tarih | Tarih | EN | 46 sn | 14:00 | 485865534 | tarih
+- 2026-12-26 | Tarih T49 Hadrian Duvarı | tarih | Tarih | EN | 42 sn | 21:00 | 485865564 | tarih
