@@ -1,0 +1,11 @@
+[surprised] Kayınpederim buzdolabındaki listeyi sofrada yüksek sesle okudu.
+[reading] "Perde ütüsüz. Tuzluk yarım. Havlular katlanmamış..."
+[nervous] Kaynanam kıpkırmızı oldu: "Bu kimin işi?"
+[calm] "Sizin usulünüz anneciğim. Liste neyse, ev odur."
+[calm] Mavi dosyayı açtım: dokuz pazar, yüz yirmi altı madde.
+[laughs] Kayınpederim güldü: "Hanım, otuz yıldır benim çoraplarıma bile liste yazarsın."
+[laughs] Masa kahkahadan çınladı.
+[warm] Kayınpederim doğum günü dileğini söyledi: "Liste yazan, önce kendi buzdolabına assın."
+[amused] Kaynanam pastayı keserken tuzluğunu doldurdu.
+[warm] Ertesi pazar geldi, kırmızı kalemi çıkardı, tek madde yazdı: "Çay güzel olmuş."
+[curious] Sizin evde de liste tutan bir kaynana var mı?

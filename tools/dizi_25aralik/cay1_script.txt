@@ -1,0 +1,11 @@
+[annoyed] Arkadaşım ısmarladığı otuz yedi çayın faturasını bana kesti.
+[casual] Burak her çayda "Benden!" der, sonra kulağındaki kalemle deftere bir çizgi atardı.
+[surprised] Yıl sonu telefonuma bir mesaj düştü.
+[reading] "Yıl sonu kapanışı. Otuz yedi çay, dört simit, bir tost: beş yüz yirmi lira."
+[smug] "Hesap hesaptır kardeşim."
+[confused] Yazdım: "Ama ben de sana..."
+[smug] Cevap geldi: "Yazılmadıysa olmamıştır. Benim defterim, benim fiyatım."
+[smug] "Bu arada saatim beş yüz lira."
+[calm] "Peki. Yazılı olan olmuştur."
+[mischievous] O gece galeriyi açtım: Burak'ın taşınma günü. Dördüncü kat, asansör yok, yirmi üç koli.
+[determined] Kalemi aldım.

@@ -1,0 +1,11 @@
+[amused] Burak'ın kendi fiyatıyla bana dört bin beş yüz lira borcu çıktı.
+[casual] Arkadaşım ısmarladığı çayların faturasını bana kesmişti.
+[determined] Ben de bir defter açtım. Onun fiyatıyla.
+[reading] Taşınma, altı saat: üç bin lira.
+[reading] Gece üçte havalimanı, iki kez: bin lira.
+[reading] Laptopunu kurmak, bir saat: beş yüz.
+[proud] Her satırın yanında tarihli bir fotoğraf.
+[casual] Yılbaşından önce Onur'un evinde sofra kurduk.
+[annoyed] Burak herkesin tabağının yanına birer fatura bıraktı: "Yıl sonu, herkes borcunu kapatsın."
+[mischievous] Onur, Ece ve Selin bana baktı. Dün akşam gruba tek cümle yazmıştım: "Siz de yazın. Onun fiyatıyla."
+[dramatic] Burak "Ödeme nakit ya da havale" derken, masanın altından ilk defter çıktı.

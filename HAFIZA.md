@@ -1,7 +1,8 @@
 # ORTAK HAFIZA — …sal Hikayeler
 (Kural: CLAUDE.md. Her oturum başında oku, her üretim mesajından sonra güncelle ve push et.)
 
-## Güncel durum (son güncelleme: 2026-12-24 21:50)
+## Güncel durum (son güncelleme: 2026-12-25 04:10)
+- **Redditsel 25.12 03:55 günlük görevi: ÇALIŞAMADI — ElevenLabs kredisi bitti.** Ön kontrolde 25.12 iki hat BOŞTU (üretici paketi yok). 6 seslendirme metni yazıldı (tools/dizi_25aralik/) ama TTS kota hatası verdi → 25.12 Redditsel videosu YOK. Arkadaşımın Çay Defteri (A) + Kaynanamın Eksik Listesi (B) 26.12'ye kaydı (Bekleyen başı). Bekleyen (kullanıcı): ElevenLabs kredisini yenile; kredi gelmezse 26.12 de üretilemez. 27.12 için ek seri yok.
 - **Alıcı görev 24.12 21:41 (medya 51ece45): 12 video planlandı, atlanan yok.** 25.12: Geography x2 (Panama Kanalı 16:00, Kanada kıyısı 23:00), Mitoloji x2 (Arachne 12:00, Cassandra 19:00), Story The Lease Shelf P1–P3 (17/20/23), Streamer Day 22 (15:00), Tarih T46–T47 (14:00/21:00); 26.12 Osmanlısal Kaime 09:00; 27.12 İslamik Bedir 16:00. Redditsel A/B paketi yok (25.12 A/B için 03:55 görevi üretir). Uyarı yok (kare kontrolü yapılmadı; validate.py hepsi TAMAM).
 - **Redditsel 24.12 03:55 günlük görevi:** ön kontrolde 24.12'nin 6 slotu dolu (A Patronun Yeğeninin Dosyaları 10:30/11:30/15:30, B Kardeşimin Kıyafet Kirası 16:30/17:30/21:30; hepsi PENDING) → video üretilmedi. 25.12 A ve B BOŞ → üreticiyle 2 yeni özgün seri yazıldı (Bekleyen başı, ikisi de ceza DIŞI kanca, esnaf yok): A Arkadaşımın Çay Defteri (arkadaş grubu, Emrullah, FATURA/HESAP, 10/10), B Kaynanamın Eksik Listesi (kaynana/gelin, İrem, LİSTE, 10/10). Üretici paketi gelmezse 25.12 03:55 görevi bunları üretir. 26.12 için Bekleyen'de seri yok.
 - **Alıcı görev 23.12 21:41 (medya fcff1da): 16 video planlandı, atlanan yok.** Redditsel 24.12 A Patronun Yeğeninin Dosyaları P1–P3 (10:30/11:30/15:30) + B Kardeşimin Kıyafet Kirası P1–P3 (16:30/17:30/21:30) (24.12 artık 6/6 dolu; havuzda Kullanıldı'ya taşındı; Bekleyen'de Redditsel serisi kalmadı → 25.12 için gece/yedek görevi yazar). 24.12: Geography x2 (Kazakhstan vs Texas, Llívia), Story The Thermostat Ledger P1–P3, Streamer Day 21, Tarih T44–T45; 25.12 Osmanlısal (Abdülaziz 1867); 26.12 İslamik (Hz. Musa 40 gece). Uyarı yok. Mitoloji 24.12 paketi yok.
@@ -119,6 +120,7 @@
 - 12 Kas Metricool raporu (1–12 Kas, PDF): raporlar/2026-11-12_metricool_analiz.pdf · özet raporlar/2026-11-12_metricool_analiz.md (YouTube bölümleri geçersiz).
 
 ## Açık konular
+- ElevenLabs kredisi bitti (25.12): yenilenmeden Redditsel ve diğer seslendirmeli hesaplar üretilemez.
 - 04.12 Redditsel üretici paketi neden planlanmadı? (03.12 21:41 alıcı turu Redditsel 04.12'yi işlemedi; medya deposu/üretici görevi kontrol edilmeli.) 04.12'yi 03:55 yedek görevi doldurdu.
 - Üretim taşıma (BUGÜN başlıyor): başka Claude hesabı üretir (hikâyeyi de yazar), paketi git ile `mehmetalpk/medya` deposuna iter (protokol tools/uretici_hesap/README.md); bu hesap alıcı görevle planlar. Bekleyen (kullanıcı): medya deposunu oluştur (Public), yalnızca o depoya Contents RW yetkili ince ayarlı erişim anahtarı üret, üretici hesapta projeye zip + ElevenLabs/GitHub anahtarlarını ver. Üretici sandbox'ından github.com'a itiş çalışmazsa yedek: manuel (MP4'ler sohbetten) ya da Gmail. İlk paket gelince alıcı görevi uçtan uca izle. Yedek: 03:55 görevi boş hattı üretir (havuz.md üst notu).
 - Yeni çizim dili kararı (01/02/06): kullanıcı seçecek; seçilirse önce yazı tiplerini depoya al, sonra karakter/mekân kütüphanesi ve 1 haftalık deneme.
@@ -141,6 +143,7 @@
 - 2026-11-30 21:50 | mehmetalp | Karar: Yemeksel için yeni brand açılmayacak (8012683 Yemeksel adıyla Geography hesabını taşımaya devam eder; diğer 4 yeni hesap da eski brand adlarıyla kalır). Yemeksel TR üretimi/planlaması DURDURULDU (hesaplar.json). Motivasyonel IG bağlanmayacak. ElevenLabs anahtarı yenilenmeyecek. Arkadaşın Claude promptunu kullanıcı kendisi hatırlatıp verecek.
 - 2026-11-30 22:05 | mehmetalp | Genel kontrol: 10 brand taraması temiz (alıcı 21:43 çalıştı; Osmanlısal P3 03.12, İslamî P3 04.12, Motivasyonel P1 05.12, Streamer Day1 01.12 15:00, Redditsel 01.12 6 video doğru slotlarda; 27 Türkçe taslak yerinde). Küçük eksikler: İslamî P3 açıklamada "Kaynak:" satırı yok, G2 açıklamaları tek satır; Yemeksel brand yok; Motivasyonel IG yok.
 ## Karar günlüğü (en yeni en üstte)
+- 2026-12-25 04:10 | mehmetalp (03:55 görevi) | 25.12 Redditsel: iki hat boş ama ElevenLabs kredisi bitti → video yok; metinler tools/dizi_25aralik/, iki seri 26.12'ye kaydı.
 - 2026-12-24 21:50 | planlama (otomatik) | medya 51ece45: 12 video planlandı (25.12 Geography/Mitoloji/Story/Streamer/Tarih, 26.12 Osmanlısal, 27.12 İslamik); atlanan yok
 - 2026-12-24 04:10 | otomatik görev (Redditsel günlük) | 24.12 slotları dolu, video üretilmedi; 25.12 için 2 yeni seri yazıldı (A Arkadaşımın Çay Defteri/Emrullah, B Kaynanamın Eksik Listesi/İrem); 26.12 için seri yok
 - 2026-12-23 21:45 | planlama (otomatik) | medya fcff1da: 16 video planlandı (24.12 Redditsel A/B + Geography/Story/Streamer/Tarih, 25.12 Osmanlısal, 26.12 İslamik); atlanan yok

@@ -1,0 +1,12 @@
+[excited] Masaya dört defter kondu, hepsi Burak'ın fiyatıyla.
+[reading] Onur okudu: "Düğün takımını ütüledim, iki saat: bin lira."
+[reading] Ece: "Sunumunu düzelttim, beş saat."
+[reading] Selin: "Kedine bir hafta baktım."
+[calm] En son ben, Burak'ın kendi mesajını okudum: "Benim defterim, benim fiyatım. Saatim beş yüz lira."
+[dramatic pause] Burak hesap makinesine baktı.
+[laughs] Kendi fiyatıyla masaya on bir bin iki yüz lira borçluydu.
+[laughs] Masa kahkahadan çınladı.
+[warm] Burak faturaları topladı, defterine yazdı: "Hesap hesaptır. Akşamın bütün yemeği benden."
+[warm] Ertesi sabah gruba altı çay fotoğrafı attı: "Benden. Yazmıyorum."
+[mischievous] Ben de yazdım: "Ben de yazmadım. Sadece fotoğrafını çektim."
+[curious] Sizin arkadaş grubunda her şeyi hesaba yazan biri var mı?
