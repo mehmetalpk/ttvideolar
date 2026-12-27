@@ -1,0 +1,10 @@
+[shocked] Yengemin kendi elimle dediği revaninin kutusu çöpten çıktı.
+[fast] Yengem annemin baklavasını hazır diye çöpe dökmüştü.
+[surprised] Baklavanın altında beyaz bir pastane kutusu vardı.
+[reading] Etikette: "Revani, bir tepsi, sekiz yüz elli lira." Tarih bugün.
+[calm] Hiçbir şey demedim. Kutuyu katlayıp montumun içine koydum.
+[whispers] Annemi aradım: "İkinci tepsiyi getir."
+[sweet] Sofraya döndüm: "Yenge, madem bu sofraya hazır girmez, herkes tatlısının tarifini anlatsın."
+[smug] Yengem gururla: "Tabii, ilk ben anlatırım."
+[smug] "Önce üç yumurta, bir su bardağı şeker."
+[mischievous] Montumun fermuarını açtım.

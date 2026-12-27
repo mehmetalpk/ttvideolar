@@ -1,0 +1,10 @@
+[angry] Yengem annemin ev baklavasını hazır diye çöpe döktü.
+[sad] Annem yılbaşı yemeği için gece ikiye kadar kırk kat yufka açtı.
+[smug] Yengemin kuralı belli: "Bu sofraya hazır tatlı girmez. Ben her şeyi kendi elimle yaparım."
+[smug] Tepsiye baktı: "Bu fabrika işi Hatice, belli."
+[annoyed] Mutfağa götürdü, tepsiyi çöp poşetine boşalttı.
+[sad] Annem sustu, gözleri doldu. Amcam salondaydı, görmedi.
+[calm] Ben sakin: "Peki yenge. Bu sofraya hazır tatlı girmez."
+[smug] Yengem övündü: "Ben kendi elimle revani yaptım."
+[mischievous] Çöpü dışarı çıkarmaya gönüllü oldum.
+[curious] Poşet ağırdı. Dibinde bir şey hışırdadı.

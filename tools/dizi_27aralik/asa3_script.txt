@@ -1,0 +1,12 @@
+[dramatic] Komşum kendi dilekçesini apartman toplantısında okumak zorunda kaldı.
+[angry] Gülay Hanım bağırdı: "Yönetici beni asansörsüz bıraktı!"
+[calm] Dilekçeyi uzattım: "Okur musunuz?"
+[nervous] Okudu: "Asansörü kullanmıyorum, katımda durmasına gerek yok."
+[serious] Kapıcı defterini açtı: "Otuz bir kez, Gülay Hanım."
+[laughs] Bütün hol güldü.
+[calm] Durak ancak yeni dilekçe ve üç aylık aidatla açılır, dedim.
+[sighs] Gülay Hanım üç ayı tek seferde ödedi.
+Kendi eliyle yazdı: "Asansörü kullanıyorum."
+[amused] Ertesi hafta gruba yazdı: "Asansör bugün çok hızlı geldi, yöneticiye teşekkürler."
+[warm] Cevap yazdım: "Rica ederim, merdiven de sağlık."
+[curious] Sizin apartmanda da kullanmadığı şeyin parasını vermeyen biri var mı?

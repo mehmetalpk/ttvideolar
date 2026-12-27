@@ -1,0 +1,10 @@
+[surprised] Asansör artık sadece komşumun katında durmuyor.
+[fast] Komşum binmediği asansörün aidatını ödemiyordu.
+[calm] Usta dilekçeye göre ikinci kat durağını kapattı.
+[reading] Tuşun üstüne bant: "Bu katta durmaz."
+[calm] Çizelgeye yazdım: "Gülay Hanım, dilekçesiyle muaf."
+[shocked] O akşam grupta ilk mesaj: "Asansör katımda durmuyor!"
+[amused] Sonra merdivenden sesler geldi: iki damacana, üç market poşeti.
+[serious] Kapıcı Remzi Efendi defterini açtı: "Gülay Hanım bu ay otuz bir kez binmiş."
+[amused] "Ben yazıyorum, damacana taşıyorum diye."
+[determined] Gülay Hanım gruba yazdı: "Acil toplantı!" Klasörümü aldım.

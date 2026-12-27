@@ -1,0 +1,13 @@
+[dramatic] Yengem revani tarifini anlatırken kutusu masaya kondu.
+[smug] "Bir su bardağı irmik, hepsi kendi elimle."
+[calm] Kutuyu sessizce masaya koydum.
+[reading] Amcam gözlüğünü taktı, okudu: "Revani, bir tepsi, sekiz yüz elli lira. Bugünün tarihi."
+[panicked] Yengem kızardı: "O kutu başkasının!"
+[calm] "Çöpünüzden çıktı yenge. Annemin baklavasının altından."
+[serious] Amcam yengemin kuralını tekrarladı: "Bu sofraya hazır tatlı girmez."
+Revaniyi kendi eliyle mutfağa götürdü.
+[warm] Tam o sırada kapı çaldı. Annem ikinci tepsiyle geldi, kırk kat.
+[warm] Amcam ilk dilimi anneme kesti.
+[amused] Ertesi sabah yengem anneme yazdı: "Kırk katı bana da öğretir misin?"
+[laughs] Annem cevap verdi: "Gece ikide başlıyoruz."
+[curious] Sizin ailede de her şeye kendi elimle diyen biri var mı?
